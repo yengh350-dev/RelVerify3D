@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-03",
+  "systemVersion": "4.2",
+  "tool": "built-in imagegen",
+  "image": "RelVerify3D-系统全景介绍.png",
+  "width": 1024,
+  "height": 1536,
+  "sha256": "3c9cc7dfd4ace97a991200d4a140abbf313c0f03d663e23b597a6ece98192459",
+  "prompt": "RelVerify3D-系统总览-图片提示词.txt",
+  "sourceScreenshots": [
+    "RelVerify3D-v4.2-仓储总览.png",
+    "RelVerify3D-v4.2-工业车间.png",
+    "RelVerify3D-v4.2-精密工位.png"
+  ],
+  "description": "AI-composed system overview infographic using existing software screenshots as visual references; interface insets may be reconstructed or resampled. Current and planned capabilities are explicitly distinguished."
+}

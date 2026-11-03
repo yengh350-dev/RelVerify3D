@@ -1,0 +1,368 @@
+{
+  "repo": "https://github.com/Daffan/the-barn-challenge",
+  "commit": "bf5a226f6088ec96bf0d2dbee3253a8ea6119b83",
+  "maps": [
+    {
+      "map": 0,
+      "path": "training/raw/world_0.world",
+      "sha256": "a7a8129423b0b8fcb20b042646e929115b7dba18215f1c99ff8fa1adaec42d5c",
+      "bytes": 443924
+    },
+    {
+      "map": 5,
+      "path": "training/raw/world_5.world",
+      "sha256": "659b123ed98f38e33db1b1dd45c8c11893cc13a4d2b106445435000ccb2b1c66",
+      "bytes": 397526
+    },
+    {
+      "map": 10,
+      "path": "training/raw/world_10.world",
+      "sha256": "d7f8a7af941f74c2f526768b5843dc38076fb14e22527617c1ead9063b35ff2f",
+      "bytes": 673805
+    },
+    {
+      "map": 15,
+      "path": "training/raw/world_15.world",
+      "sha256": "15b0923c06958571acfab7826788ead43ddf7c9cc8e5ef5cd0a4a07a8f7b445d",
+      "bytes": 418616
+    },
+    {
+      "map": 20,
+      "path": "training/raw/world_20.world",
+      "sha256": "f5d61ea057e349c209ae5dd5066d9a9fb63f1da4f626b48bf80f1415f3a36e09",
+      "bytes": 384872
+    },
+    {
+      "map": 25,
+      "path": "training/raw/world_25.world",
+      "sha256": "11b37a44bc154cf5348e2de202dc3b38de7afa25a6116dad58a6ffa6a60dc583",
+      "bytes": 397526
+    },
+    {
+      "map": 30,
+      "path": "training/raw/world_30.world",
+      "sha256": "22201c60928f95651f4a17b8363519cb78ff02ec1fb8603dcdb957a73cf1bdeb",
+      "bytes": 538829
+    },
+    {
+      "map": 35,
+      "path": "training/raw/world_35.world",
+      "sha256": "e5c8f0d004af54653fa82e7149189870f5b37b7c81da252a08839e5b2b6fffbc",
+      "bytes": 452360
+    },
+    {
+      "map": 40,
+      "path": "training/raw/world_40.world",
+      "sha256": "417880e64a436193d87dfa5547b3ccbe7c34e4ec38e25d8de3deefc02df889f7",
+      "bytes": 416507
+    },
+    {
+      "map": 45,
+      "path": "training/raw/world_45.world",
+      "sha256": "d99b879bc3793f07365474a20c1b7d4b63a50bbf9281c59c8046223af15111a3",
+      "bytes": 454469
+    },
+    {
+      "map": 50,
+      "path": "training/raw/world_50.world",
+      "sha256": "66f2d135b14c4574ee8edb87f8a0475cff1123eca846a086e93bbfdb18c89f24",
+      "bytes": 420725
+    },
+    {
+      "map": 55,
+      "path": "training/raw/world_55.world",
+      "sha256": "41263599ba4f2b08320d0e22b5291bd0a867775a50d2a3c60a7222275068806a",
+      "bytes": 479777
+    },
+    {
+      "map": 60,
+      "path": "training/raw/world_60.world",
+      "sha256": "cbf7f7dc24703f34fc4370bc08015060721d97ef7974a67b7551956003803366",
+      "bytes": 408071
+    },
+    {
+      "map": 65,
+      "path": "training/raw/world_65.world",
+      "sha256": "cba290a32079f5bc4c28f23027d11f7dfef4175c63adc67fe6634d79d2649b31",
+      "bytes": 471341
+    },
+    {
+      "map": 70,
+      "path": "training/raw/world_70.world",
+      "sha256": "033a354c0c36da4f48b5125d4b47a0503ff894f002523ea051e162eed687f009",
+      "bytes": 559919
+    },
+    {
+      "map": 75,
+      "path": "training/raw/world_75.world",
+      "sha256": "9a2ee51bd0430bc68b7a3e8f3028eecf789dc842ec9e65d4d4cb3c32132c4977",
+      "bytes": 443924
+    },
+    {
+      "map": 80,
+      "path": "training/raw/world_80.world",
+      "sha256": "af2ddccf04b56671d4aa882f660f7df03d51eeaff5f8ba8ca06ccaa9a19ba5e9",
+      "bytes": 616862
+    },
+    {
+      "map": 85,
+      "path": "training/raw/world_85.world",
+      "sha256": "9c181b17270f991ff7105800fdee056dec9ee576571e6fa5ee6e944cb196d570",
+      "bytes": 715985
+    },
+    {
+      "map": 90,
+      "path": "training/raw/world_90.world",
+      "sha256": "b775e39b31114f463f692b74c49bd17743e5268e16875ec4e1e4d60614a359c8",
+      "bytes": 401744
+    },
+    {
+      "map": 95,
+      "path": "training/raw/world_95.world",
+      "sha256": "98b87897c742d3d7f13f36acaeb024452447bbcc390c27a276032b68788d5126",
+      "bytes": 549374
+    },
+    {
+      "map": 100,
+      "path": "training/raw/world_100.world",
+      "sha256": "588beb7218242f40ed487aba58d3f4cb8e76d857bc6c33b657cc5c7cfce3edc7",
+      "bytes": 524066
+    },
+    {
+      "map": 105,
+      "path": "training/raw/world_105.world",
+      "sha256": "ce9e4e72b9793684459c6f327ac115e879de05ceac297c18d5e312f9b5975287",
+      "bytes": 625298
+    },
+    {
+      "map": 110,
+      "path": "training/raw/world_110.world",
+      "sha256": "4d6e40c2f98d29d88c7ace7b93545fd36b25d2d262b76c9f0347cd8a54f336f0",
+      "bytes": 431270
+    },
+    {
+      "map": 115,
+      "path": "training/raw/world_115.world",
+      "sha256": "beb7d776d13e3aaf73946d9c0deddbc1e9a996752b6207c8d79020a07eed064a",
+      "bytes": 684350
+    },
+    {
+      "map": 120,
+      "path": "training/raw/world_120.world",
+      "sha256": "ee2cc4fbcb0c7fa5e46923e3c632d0fa04b931ec158d19b6bcd35f9b93863828",
+      "bytes": 711767
+    },
+    {
+      "map": 125,
+      "path": "training/raw/world_125.world",
+      "sha256": "119a5716efc040a1be8d26a7658095e53f2bfeab30975b2f898c62168f4f4a3b",
+      "bytes": 671696
+    },
+    {
+      "map": 130,
+      "path": "training/raw/world_130.world",
+      "sha256": "e915e0f7b99cae2a89fc2265b8635525bc136100abdf3c9119d8439702413587",
+      "bytes": 443924
+    },
+    {
+      "map": 135,
+      "path": "training/raw/world_135.world",
+      "sha256": "ab731ae2e11e0a786a605b5df5899b0e26dcfbde42405e94db78aa009a383f26",
+      "bytes": 429161
+    },
+    {
+      "map": 140,
+      "path": "training/raw/world_140.world",
+      "sha256": "e02c991f7e0320ace2479c737a6976338e842e9b30e1fdd03ec8bed2de959f07",
+      "bytes": 635843
+    },
+    {
+      "map": 145,
+      "path": "training/raw/world_145.world",
+      "sha256": "c61b0458f21f20ddb5833ada971271128e4304ea8d92bda654af4c061be829be",
+      "bytes": 519848
+    },
+    {
+      "map": 150,
+      "path": "training/raw/world_150.world",
+      "sha256": "dd8c150a239701172c21b267add3bf924b98937e5a29df32072f1bd13ce9680d",
+      "bytes": 618971
+    },
+    {
+      "map": 155,
+      "path": "training/raw/world_155.world",
+      "sha256": "0711a1d27aa3806397cc08cc0618f9f92a0a2fa55ec21c1e28c2cba142245250",
+      "bytes": 656933
+    },
+    {
+      "map": 160,
+      "path": "training/raw/world_160.world",
+      "sha256": "a72d90c5c75bf8ad9f6260ca33bfa3d38b4ace25bba802791f1efc0aed9e702c",
+      "bytes": 764492
+    },
+    {
+      "map": 165,
+      "path": "training/raw/world_165.world",
+      "sha256": "22f28318fcb618af4c61fc7d35dc0b5345e86006f6685982082bccabee424de2",
+      "bytes": 730748
+    },
+    {
+      "map": 170,
+      "path": "training/raw/world_170.world",
+      "sha256": "3a233cba7b5dd09a0543291313bda7b74b0fec60daf92e27d67208bbafc2ecb9",
+      "bytes": 673805
+    },
+    {
+      "map": 175,
+      "path": "training/raw/world_175.world",
+      "sha256": "e6edeb9cc2f27e5691e032a31da11ca04d8ae33527f713cfab86982469f122b5",
+      "bytes": 665369
+    },
+    {
+      "map": 180,
+      "path": "training/raw/world_180.world",
+      "sha256": "aed833da4047c6282469d7a1be249d7f0bae475a3f25587bf066174f1d79d7e0",
+      "bytes": 618971
+    },
+    {
+      "map": 185,
+      "path": "training/raw/world_185.world",
+      "sha256": "59fb46bcd36bc605f050c5cb98a103fb94756caba63fc77fc467debeab647927",
+      "bytes": 551483
+    },
+    {
+      "map": 190,
+      "path": "training/raw/world_190.world",
+      "sha256": "1f0561f6b6ea324e282550ac79af2746dfb8f1ea22b12e833fa0f36a86258fd6",
+      "bytes": 610535
+    },
+    {
+      "map": 195,
+      "path": "training/raw/world_195.world",
+      "sha256": "7512db380584e6e2a0186bf9315e7f723428efb7b2b6c4677ed7ed80e93f274e",
+      "bytes": 519848
+    },
+    {
+      "map": 200,
+      "path": "training/raw/world_200.world",
+      "sha256": "b8505927fbc8c5509c0c5c47a5272bb1b3eab8e12ca23eec3950e424d2ad6fa6",
+      "bytes": 739184
+    },
+    {
+      "map": 205,
+      "path": "training/raw/world_205.world",
+      "sha256": "8b582d6bbddcf7083ce85258e5cd12c4a6515e101ab3915e79f9b14b02f6216b",
+      "bytes": 614753
+    },
+    {
+      "map": 210,
+      "path": "training/raw/world_210.world",
+      "sha256": "dff71cd124873f63b36111c2ec5a6bd4e00faf16ffd99a396261b36c3cdcdddf",
+      "bytes": 711767
+    },
+    {
+      "map": 215,
+      "path": "training/raw/world_215.world",
+      "sha256": "d6d486896b819f048e249236c6d0ccf1c803972e16aa825b23f9e00c2e5c2e52",
+      "bytes": 583118
+    },
+    {
+      "map": 220,
+      "path": "training/raw/world_220.world",
+      "sha256": "a6c18437f5a9cc48c4307b782ed0d90fa6e0c2da20d2bb2861aed44edc156165",
+      "bytes": 570464
+    },
+    {
+      "map": 225,
+      "path": "training/raw/world_225.world",
+      "sha256": "1b9bc07c29846fc3f3fecaadaf8689bc8cd9790731190d240e959b4e3bec2e1b",
+      "bytes": 616862
+    },
+    {
+      "map": 230,
+      "path": "training/raw/world_230.world",
+      "sha256": "e19f7720c8ca3ccee7d556909ec056d602eebd8477ed58d8719ca11f4a110229",
+      "bytes": 718094
+    },
+    {
+      "map": 235,
+      "path": "training/raw/world_235.world",
+      "sha256": "e332dad8b8ab59f66ff59acb2ec63718ddec6557f9782969d65e30d22d574481",
+      "bytes": 699113
+    },
+    {
+      "map": 240,
+      "path": "training/raw/world_240.world",
+      "sha256": "4e58a599211caa94bbc8a6b1bd732fb94bcf65b24f37ee4b00abea4043a985d8",
+      "bytes": 460796
+    },
+    {
+      "map": 245,
+      "path": "training/raw/world_245.world",
+      "sha256": "6e56fc5badc6b497f17fa8233b94a7b00c60931db120f872fcae6cd256a58daa",
+      "bytes": 540938
+    },
+    {
+      "map": 250,
+      "path": "training/raw/world_250.world",
+      "sha256": "e21e954a9e33926bcb094f953886d8c521da0fbc8abadbd34b29ba4c9bda47be",
+      "bytes": 772928
+    },
+    {
+      "map": 255,
+      "path": "training/raw/world_255.world",
+      "sha256": "f1a9070bfab7a64982410f46255fd1b488a4e4a5057f1b6ed65bd551cb70879d",
+      "bytes": 667478
+    },
+    {
+      "map": 260,
+      "path": "training/raw/world_260.world",
+      "sha256": "aba5322a7131437a6e157cf922f9f5205e966c85877b0b3cef13e0a426f6c381",
+      "bytes": 699113
+    },
+    {
+      "map": 265,
+      "path": "training/raw/world_265.world",
+      "sha256": "4c74fa9ca41e3ae4992898f25f5bcfabef81262e8415ac18bc52a7ab5d04474f",
+      "bytes": 734966
+    },
+    {
+      "map": 270,
+      "path": "training/raw/world_270.world",
+      "sha256": "20ab97fae68fae59aeab49d8109439112ed18ebe996572270a404349b10a65fa",
+      "bytes": 471341
+    },
+    {
+      "map": 275,
+      "path": "training/raw/world_275.world",
+      "sha256": "bd7ab065d9a1caf1aa11245c814c3bdc9bad9ec323adeaca66d87b8060847f4f",
+      "bytes": 555701
+    },
+    {
+      "map": 280,
+      "path": "training/raw/world_280.world",
+      "sha256": "80209faff1bae4c40ecb8c664e209c8ed395526934281126d0749012842c98fb",
+      "bytes": 621080
+    },
+    {
+      "map": 285,
+      "path": "training/raw/world_285.world",
+      "sha256": "43c3ef76577df7ee286fb4c3f211b1b258204801bc64bdf17b2d554e83d27730",
+      "bytes": 756056
+    },
+    {
+      "map": 290,
+      "path": "training/raw/world_290.world",
+      "sha256": "5c28dc1c39b8ad2596f3a429e882ce77af459e74c05a239e50ed668ad162607a",
+      "bytes": 551483
+    },
+    {
+      "map": 295,
+      "path": "training/raw/world_295.world",
+      "sha256": "81b30342636ddfba923c0d0a0fe4d288d86a445c7eceb457b77f22716dc2299c",
+      "bytes": 578900
+    }
+  ],
+  "license": "MIT repository LICENSE; included",
+  "derivation": "Parse SDF world cylinder centers, project to 30x64 .15m cells. No official BARN score claimed."
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/web/src/industrial-scene.css",
+    "line": 14,
+    "snippet": "font-size: 11px is off the DESIGN.md type ramp",
+    "ignoreValue": "11px"
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/web/src/industrial-scene.css",
+    "line": 17,
+    "snippet": "Undocumented color #405b69 is outside DESIGN.md colors",
+    "ignoreValue": "#405b69"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/web/src/industrial-scene.css",
+    "line": 34,
+    "snippet": "font-size: 10px is off the DESIGN.md type ramp",
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/dist/scene-materials.js",
+    "line": 38,
+    "snippet": "Undocumented color #2b3037 is outside DESIGN.md colors",
+    "ignoreValue": "#2b3037"
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/dist/industrial-actors.js",
+    "line": 27,
+    "snippet": "Undocumented color #dce0da is outside DESIGN.md colors",
+    "ignoreValue": "#dce0da"
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/work/relverify3d-deep-optimization/dist/industrial-workcell.js",
+    "line": 26,
+    "snippet": "Undocumented color #e1e5dd is outside DESIGN.md colors",
+    "ignoreValue": "#e1e5dd"
+  }
+]

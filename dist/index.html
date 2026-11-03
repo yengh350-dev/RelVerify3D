@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="RelVerify3D 工程工作台：米制三维场景、机器人任务、空间测量、运动记录与可复现的 CPU 路径成本模型。">
+ <meta name="theme-color" content="#1d2532"><title>RelVerify3D · 空间任务与工程验证</title>
+ <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./missions.css"><link rel="stylesheet" href="./engineering.css">
+ <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/","three/examples/jsm/":"./vendor/three/addons/","@sparkjsdev/spark":"./vendor/spark/spark.module.js"}}</script>
+</head>
+<body>
+ <!-- THESIS: A metrology workbench links a metric scene, selected object, task and execution evidence in one operable workspace.
+ OWN-WORLD: Industrial inspection software. Graphite navigation; porcelain controls; concrete and metal in the world. Blue actions/routes, amber motion/caution, green only for passed states. Quantities use tabular figures.
+ STORY: Choose a scene and device, inspect geometry, measure two points, edit a task, execute and export reproducible evidence.
+ FIRST VIEWPORT: Compact grouped header, 244px task/parameter control, dominant PBR warehouse viewport with interactive XYZ orientation, ground ruler and layered annotations, 264px object/mission inspector. Run controls sit with the task. Signature: selecting a physical rack shows its dimensions and reference coordinates beside its actual geometry.
+ FORM: Grounded candidate 3, industrial metrology inspection desk; seed fd313968. Code-led operate mode. User authorized system-wide redesign and code reuse.
+ FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance -->
+ <a class="skip-link" href="#main-content">跳到工作区内容</a>
+ <header class="app-header">
+  <a class="brand" href="#lab" aria-label="RelVerify3D 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 28V7m0 21h22M8 28 24 12M5 10l3-3 3 3M27 25l3 3-3 3M19 12h5v5"/></svg><span>RelVerify<span class="brand-3d">3D</span><small>空间任务与工程验证</small></span></a>
+  <nav class="main-nav" aria-label="工作区"><div class="nav-group"><button data-page="missions" class="nav-button">任务执行</button><button data-page="lab" class="nav-button">空间复核</button><button data-page="assets" class="nav-button">三维资产</button></div><div class="nav-group"><button data-page="learning" class="nav-button">数据训练</button><button data-page="experiments" class="nav-button">策略对照</button><button data-page="method" class="nav-button">研究说明</button></div></nav>
+  <div class="header-actions"><span class="local-status"><i></i>本地计算</span><button class="icon-button" data-action="save" aria-label="保存当前工作区" title="保存到此浏览器"><span data-icon="save"></span></button><button class="icon-button" data-action="help" aria-label="使用帮助"><span data-icon="help"></span></button><button class="secondary compact" data-action="export-menu"><span data-icon="download"></span><span>导出</span></button></div>
+ </header>
+ <main id="main-content" tabindex="-1">
+  <section id="mission-page" class="mission-workspace" hidden aria-label="具身任务工作台"></section>
+  <section id="learning-page" class="document-page learning-page" hidden></section>
+  <section id="workspace" class="workspace" aria-label="三维空间工作区">
+   <aside id="task-panel" class="task-panel panel"></aside>
+   <section class="visual-panel">
+    <div id="stage-toolbar" class="stage-toolbar"></div>
+    <div class="stage-wrap"><div id="scene-container" class="scene-container"></div><div id="stage-caption" class="stage-caption"></div><div class="camera-tools"><button class="icon-button" data-action="reset-camera" title="重置视角" aria-label="重置视角"><span data-icon="home"></span></button><button class="icon-button" data-action="top-camera" title="俯视图" aria-label="切换俯视图"><span data-icon="top"></span></button><button class="icon-button" data-action="snapshot" title="导出场景图片" aria-label="导出场景图片"><span data-icon="camera"></span></button><button class="icon-button" data-action="fullscreen" title="全屏场景" aria-label="全屏场景"><span data-icon="expand"></span></button></div><div class="orientation"><span class="north">−Z 北</span><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><path d="M23 36V7m0 0-4 6m4-6 4 6M12 29h23m0 0-5-4m5 4-5 4"/><text x="36" y="31">X</text><text x="6" y="40">Z</text></svg></div><div id="render-stats" class="render-stats">正在建立三维场景…</div><div id="canvas-error" hidden class="canvas-error" role="alert"></div></div>
+    <div id="timeline" class="timeline"></div>
+   </section>
+   <aside id="evidence-panel" class="evidence-panel panel" aria-label="复核证据"></aside>
+  </section>
+  <section id="experiments-page" class="document-page" hidden></section>
+  <section id="method-page" class="document-page" hidden></section>
+ </main>
+ <footer class="app-footer"><span><b>RelVerify3D</b> 工程研究版 v3.0</span><span id="footer-state">受控合成场景 · 无需训练 GPU 或付费 API</span><button class="text-button" data-page="method">方法与数据来源 <span data-icon="arrow"></span></button></footer>
+ <div id="toast" class="toast" role="status" aria-live="polite"></div>
+ <dialog id="dialog"><div id="dialog-body"></div><button class="dialog-close icon-button" data-action="close-dialog" aria-label="关闭"><span data-icon="close"></span></button></dialog>
+ <input id="scene-file" type="file" accept=".json,application/json" hidden><input id="asset-file" type="file" accept=".glb,.ply,.splat,.spz,.ksplat,.sog" hidden><input id="run-file" type="file" accept=".json,application/json" hidden>
+ <script type="module" src="./app.js"></script>
+</body>
+</html>

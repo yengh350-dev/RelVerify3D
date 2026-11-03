@@ -1,0 +1,61 @@
+
+> relverify3d@3.0.0 test
+> node --loader ./tests/local-three-loader.mjs --test tests/*.test.mjs
+
+(node:23629) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Chinese relation parser identifies target and both anchors (0.851625ms)
+✔ English and Chinese proximity agree (0.282958ms)
+✔ Unsupported relation inputs receive useful validation (0.065833ms)
+✔ Between excludes degenerate anchors and outer points (0.081417ms)
+✔ Actual target swap changes geometric truth (0.313167ms)
+✔ No fresh observations cannot yield a verified result (0.766875ms)
+✔ Planner decisions use the same belief regardless of hidden changes (2.4785ms)
+✔ Simulated occlusion decreases target visibility (0.134ms)
+✔ Observation writes only objects admitted by the sensor (1.722416ms)
+✔ Budget and view uniqueness are enforced (0.649041ms)
+✔ Anchor changes are found as new observed evidence (3.729125ms)
+✔ Removed known target never gets a false fresh confirmation (3.865208ms)
+✔ Multiple matches remain ambiguous rather than arbitrary certainty (0.136833ms)
+✔ Scene JSON rejects invalid bounds and duplicate identities (0.344167ms)
+✔ Seeded experiments repeat identical episode predictions (21.930167ms)
+✔ CSV escapes quoted strings and preserves unicode (0.154083ms)
+✔ Minimal imported scenes survive all preset changes (0.154625ms)
+(node:23630) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ binary heap preserves priority for 1000 shuffled entries (0.808583ms)
+✔ A* finds detour and every returned segment passes continuous envelope checks (4.035917ms)
+✔ blocked task returns readable failure (0.136625ms)
+✔ full obstacle wall has no corner-cutting escape (3.246625ms)
+✔ swept checks catch tunneling across a small obstacle (0.159291ms)
+✔ drone clearance handles height and overhead detour (3.756792ms)
+✔ four-axis analytic inverse and forward agree on all authored targets (0.1745ms)
+✔ bicycle straight and bounded steering produce finite consistent poses (0.375916ms)
+✔ pause prevents state advancement and fixed dt clamps oversized requests (0.616208ms)
+✔ static robot mission finishes while maintaining envelope and acceleration (0.740792ms)
+✔ arm mission reaches every target through deterministic kinematic interpolation (1.088917ms)
+✔ training maps do not leak across split IDs and weights are finite (3.449083ms)
+✔ exact bicycle arc is invariant to integration step subdivision (0.108041ms)
+✔ dynamic actors are checked during stationary as well as moving steps (0.106459ms)
+✔ default moving-obstacle warehouse completes with no observed overlap (62.663375ms)
+(node:23631) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ actual renderer obstacle meshes stay inside their declared planner AABBs (21.7955ms)
+✔ all drone renderer vertices including rotating propellers fit the spherical navigation proxy (11.208833ms)
+(node:23632) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 3D metrology includes height, known 3-4-12 triangle and consistent AABB dimensions (0.61375ms)
+✔ displayed nearest-envelope distance matches conservative planner in all navigation domains (0.645ms)
+✔ arm stages move the real payload, pause freezes it, release remains at T2 and checks remain unmodelled (2.377917ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.508292

@@ -1,0 +1,16 @@
+[
+{"id":"barn","name":"BARN Challenge","domain":"导航","status":"installed","description":"60 张官方合成世界与投影栅格；本地 CPU 路径成本训练已完成。","license":"MIT repository; verify data terms","url":"https://github.com/Daffan/the-barn-challenge","size":"60 张地图","use":"窄通道规划 / 成本模型","evidence":"dist/data/barn-maps.json + training/raw"},
+{"id":"replica","name":"Replica","domain":"三维空间","status":"catalog","description":"高质量室内三维重建、几何与语义，需通过官方入口下载。","license":"Replica dataset license","url":"https://github.com/facebookresearch/Replica-Dataset","size":"官方资源","use":"室内场景与语义验证"},
+{"id":"scannet","name":"ScanNet","domain":"三维空间","status":"catalog","description":"真实 RGB-D 扫描和三维语义标注。需接受数据使用协议。","license":"Terms of use / request access","url":"http://www.scan-net.org/","size":"需申请","use":"实例与语义分割"},
+{"id":"hm3d","name":"HM3D","domain":"三维空间","status":"catalog","description":"大规模室内扫描环境。Habitat 仿真资源，依官方访问条件。","license":"HM3D terms","url":"https://aihabitat.org/datasets/hm3d/","size":"官方资源","use":"具身导航与场景理解"},
+{"id":"habitat","name":"Habitat-Lab","domain":"导航","status":"catalog","description":"具身任务训练和评估框架，代码许可不等于场景数据许可。","license":"MIT code; separate datasets","url":"https://github.com/facebookresearch/habitat-lab","size":"代码框架","use":"导航任务与策略训练"},
+{"id":"gibson","name":"iGibson","domain":"机器人","status":"catalog","description":"可交互环境与移动操作，需对应物理引擎和资产。","license":"Code / assets separate","url":"https://github.com/StanfordVL/iGibson","size":"代码框架","use":"交互与物理验证"},
+{"id":"kitti","name":"KITTI","domain":"无人车","status":"catalog","description":"真实道路多传感器数据，适合定位和三维感知基线。","license":"CC BY-NC-SA 3.0; official terms","url":"https://www.cvlibs.net/datasets/kitti/","size":"官方资源","use":"三维目标 / 里程计"},
+{"id":"nuscenes","name":"nuScenes","domain":"无人车","status":"catalog","description":"多模态自动驾驶数据，需要注册并确认用途许可。","license":"nuScenes terms","url":"https://www.nuscenes.org/","size":"需注册","use":"检测 / 跟踪 / 时序分析"},
+{"id":"waymo","name":"Waymo Open Dataset","domain":"无人车","status":"catalog","description":"驾驶感知和行为轨迹资源。依官方访问和许可条件使用。","license":"Waymo dataset license","url":"https://waymo.com/open/","size":"官方资源","use":"驾驶感知与运动预测"},
+{"id":"tartanair","name":"TartanAir","domain":"无人机","status":"catalog","description":"合成视觉里程计和多模态环境数据。","license":"Official dataset terms","url":"https://theairlab.org/tartanair-dataset/","size":"官方资源","use":"飞行定位 / 深度"},
+{"id":"airsim","name":"AirSim","domain":"无人机","status":"catalog","description":"无人机与车辆仿真参考项目，接入前核对当前维护状态。","license":"MIT code","url":"https://github.com/microsoft/AirSim","size":"代码框架","use":"飞行动力学参考"},
+{"id":"rlbench","name":"RLBench","domain":"机械臂","status":"catalog","description":"操作任务与轨迹生成框架，需 CoppeliaSim 等运行环境。","license":"MIT code; runtime terms separate","url":"https://github.com/stepjam/RLBench","size":"代码框架","use":"机械臂任务与学习"},
+{"id":"robomimic","name":"robomimic","domain":"机械臂","status":"catalog","description":"机器人模仿学习框架和数据入口。","license":"MIT framework / dataset terms","url":"https://github.com/ARISE-Initiative/robomimic","size":"代码框架","use":"操作轨迹 / 模仿学习"},
+{"id":"oxe","name":"Open X-Embodiment","domain":"机器人","status":"catalog","description":"跨机器人数据资源；每个子数据集适用独立许可。","license":"Per-dataset terms","url":"https://github.com/google-deepmind/open_x_embodiment","size":"多源资源","use":"跨具身策略研究"}
+]

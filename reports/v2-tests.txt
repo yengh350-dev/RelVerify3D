@@ -1,0 +1,40 @@
+✔ Chinese relation parser identifies target and both anchors (0.935833ms)
+✔ English and Chinese proximity agree (0.3135ms)
+✔ Unsupported relation inputs receive useful validation (0.081875ms)
+✔ Between excludes degenerate anchors and outer points (0.109708ms)
+✔ Actual target swap changes geometric truth (0.363667ms)
+✔ No fresh observations cannot yield a verified result (0.860792ms)
+✔ Planner decisions use the same belief regardless of hidden changes (2.659167ms)
+✔ Simulated occlusion decreases target visibility (0.192875ms)
+✔ Observation writes only objects admitted by the sensor (1.834041ms)
+✔ Budget and view uniqueness are enforced (0.601208ms)
+✔ Anchor changes are found as new observed evidence (3.029542ms)
+✔ Removed known target never gets a false fresh confirmation (4.154666ms)
+✔ Multiple matches remain ambiguous rather than arbitrary certainty (0.123875ms)
+✔ Scene JSON rejects invalid bounds and duplicate identities (0.314041ms)
+✔ Seeded experiments repeat identical episode predictions (23.202334ms)
+✔ CSV escapes quoted strings and preserves unicode (0.175875ms)
+✔ Minimal imported scenes survive all preset changes (0.217541ms)
+✔ binary heap preserves priority for 1000 shuffled entries (0.799458ms)
+✔ A* finds detour and every returned segment passes continuous envelope checks (4.7105ms)
+✔ blocked task returns readable failure (0.190125ms)
+✔ full obstacle wall has no corner-cutting escape (3.355208ms)
+✔ swept checks catch tunneling across a small obstacle (0.134875ms)
+✔ drone clearance handles height and overhead detour (3.517333ms)
+✔ four-axis analytic inverse and forward agree on all authored targets (0.18175ms)
+✔ bicycle straight and bounded steering produce finite consistent poses (0.392166ms)
+✔ pause prevents state advancement and fixed dt clamps oversized requests (0.603292ms)
+✔ static robot mission finishes while maintaining envelope and acceleration (0.807458ms)
+✔ arm mission reaches every target through deterministic kinematic interpolation (0.940917ms)
+✔ training maps do not leak across split IDs and weights are finite (3.317875ms)
+✔ exact bicycle arc is invariant to integration step subdivision (0.100791ms)
+✔ dynamic actors are checked during stationary as well as moving steps (0.100958ms)
+✔ default moving-obstacle warehouse completes with no observed overlap (65.109792ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.471583

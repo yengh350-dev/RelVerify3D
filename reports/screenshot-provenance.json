@@ -1,0 +1,12 @@
+{
+  "captured_on": "2026-10-07",
+  "origin": "Actual local app browser screenshots; no generated mockup imagery",
+  "files": [
+    {"path":".impeccable/review/desktop.png","surface":"Spatial lab, actual WebGL room and verified evidence"},
+    {"path":".impeccable/review/mobile.png","surface":"390px viewport, full page mobile flow"},
+    {"path":".impeccable/review/splats.png","surface":"Actual Spark decode/render of procedural room-gaussians.splat"},
+    {"path":".impeccable/review/experiments.png","surface":"Current 60 episodes x 5 strategies, budget 4, seed 2026; after stopping correction"}
+  ],
+  "model_assets": "See THIRD_PARTY.md and dist/assets/third-party-manifest.json",
+  "synthetic_samples": "Procedural CC0 point and Gaussian samples, not photo-trained reconstruction"
+}

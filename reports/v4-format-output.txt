@@ -1,0 +1,21 @@
+server/auth.mjs 21ms
+server/db.mjs 7ms
+server/index.mjs 34ms
+server/jobs.mjs 3ms
+server/recover-password.mjs 2ms
+server/worker.mjs 2ms
+web/src/api.ts 23ms
+web/src/App.tsx 131ms
+web/src/components/AnimatedContent.tsx 5ms
+web/src/components/CircularGallery.css 11ms (unchanged)
+web/src/components/CircularGallery.tsx 21ms
+web/src/components/ScenePlan.tsx 3ms
+web/src/env.d.ts 1ms
+web/src/main.tsx 1ms
+web/src/style.css 85ms
+tests/api.test.mjs 8ms
+tests/optimal.test.mjs 3ms
+tests/replay.test.mjs 1ms
+dist/mission-engine.js 34ms
+dist/replay.js 1ms
+dist/platform-asset-view.js 3ms

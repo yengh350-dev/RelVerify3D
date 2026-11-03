@@ -1,0 +1,77 @@
+[
+  {
+    "strategy": "joint",
+    "label": "关系联合复核",
+    "episodes": 120,
+    "accuracy": 0.9833333333333333,
+    "acceptance": 0.8833333333333333,
+    "selectiveAccuracy": 1,
+    "success": 0.8833333333333333,
+    "avgViews": 1.1333333333333333,
+    "avgTravel": 7.598514660254996,
+    "ci": [
+      0.9412628731870861,
+      0.9954175314588486
+    ]
+  },
+  {
+    "strategy": "target",
+    "label": "仅复核目标",
+    "episodes": 120,
+    "accuracy": 0.9833333333333333,
+    "acceptance": 0.9,
+    "selectiveAccuracy": 0.9907407407407407,
+    "success": 0.8916666666666667,
+    "avgViews": 1.1333333333333333,
+    "avgTravel": 7.598514660254996,
+    "ci": [
+      0.9412628731870861,
+      0.9954175314588486
+    ]
+  },
+  {
+    "strategy": "coverage",
+    "label": "覆盖优先",
+    "episodes": 120,
+    "accuracy": 0.9833333333333333,
+    "acceptance": 0.9,
+    "selectiveAccuracy": 0.9907407407407407,
+    "success": 0.8916666666666667,
+    "avgViews": 1.7,
+    "avgTravel": 12.041336051190592,
+    "ci": [
+      0.9412628731870861,
+      0.9954175314588486
+    ]
+  },
+  {
+    "strategy": "random",
+    "label": "随机观察",
+    "episodes": 120,
+    "accuracy": 0.975,
+    "acceptance": 0.9,
+    "selectiveAccuracy": 0.9814814814814815,
+    "success": 0.8833333333333333,
+    "avgViews": 1.975,
+    "avgTravel": 8.535969209885657,
+    "ci": [
+      0.9290687625956524,
+      0.9914619799012145
+    ]
+  },
+  {
+    "strategy": "stale",
+    "label": "沿用旧地图",
+    "episodes": 120,
+    "accuracy": 0.38333333333333336,
+    "acceptance": 1,
+    "selectiveAccuracy": 0.38333333333333336,
+    "success": 0.38333333333333336,
+    "avgViews": 0,
+    "avgTravel": 0,
+    "ci": [
+      0.30124387764148153,
+      0.47266085227156884
+    ]
+  }
+]

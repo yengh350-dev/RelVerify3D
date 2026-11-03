@@ -1,0 +1,84 @@
+{
+  "version": "4.1.0",
+  "date": "2026-11-02",
+  "automatedTests": {
+    "passed": 81,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browserChecks": [
+    {
+      "name": "empty workspace → configure → inline project creation → saved snapshot",
+      "pass": true
+    },
+    {
+      "name": "unsaved draft survives refresh; save updates instead of duplicating",
+      "pass": true
+    },
+    {
+      "name": "save as creates exactly one separate scenario",
+      "pass": true
+    },
+    {
+      "name": "strategy batch completes; valid comparison and evidence download",
+      "pass": true
+    },
+    {
+      "name": "replay → navigation → editable workspace; no stale replay state",
+      "pass": true
+    },
+    {
+      "name": "copy run → edit → refresh preserves new draft",
+      "pass": true
+    },
+    {
+      "name": "different-condition comparison explicitly refuses ranking",
+      "pass": true
+    },
+    {
+      "name": "test space settings contains no password-change trap",
+      "pass": true
+    },
+    {
+      "name": "coordinate editing rejects out-of-bounds positions and locks ground height",
+      "pass": true
+    },
+    {
+      "name": "office and warehouse default relation queries execute and persist",
+      "pass": true
+    },
+    {
+      "name": "overview shows saved tasks and recent results",
+      "pass": true
+    },
+    {
+      "name": "mobile overview fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile simulation fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile comparison fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile overview result labels and view links fit without hidden horizontal scrolling",
+      "pass": true
+    }
+  ],
+  "browserChecksPassed": 15,
+  "pageErrors": [],
+  "apiErrors": [],
+  "method": "Two desktop/mobile browser batches, followed by a focused confirmation of two harness selector failures and a mobile table wrapping fix. Original reports retained; no test failures were silently erased.",
+  "viewports": [
+    "1440×1000",
+    "390×844"
+  ],
+  "build": "TypeScript and production build passed; existing runtime-font and >500KB main bundle advisories remain.",
+  "boundaries": [
+    "Tests are local, isolated and synthetic.",
+    "Not a penetration test, physical fidelity certification or paper novelty demonstration."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "purpose": "Reviewer-directed F3 narrow-screen framing confirmation only.",
+  "checks": [
+    {
+      "name": "industrial yard, wall and trailer corners remain within 90% NDC bounds",
+      "pass": true,
+      "projection": {
+        "minX": -0.8753667727702205,
+        "maxX": 0.8512780320036574,
+        "minY": -0.5195353848096148,
+        "maxY": 0.5235547813040037
+      }
+    },
+    {
+      "name": "mobile workspace fits width; compact task IDs",
+      "pass": true,
+      "viewport": 390,
+      "width": 390,
+      "labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    }
+  ],
+  "errors": []
+}

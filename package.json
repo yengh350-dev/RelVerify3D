@@ -1,0 +1,48 @@
+{
+  "name": "relverify3d",
+  "version": "4.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack embodied spatial research platform",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node server/index.mjs --dev",
+    "build": "vite build --config vite.config.ts",
+    "test": "node --loader ./tests/local-three-loader.mjs --test tests/*.test.mjs",
+    "test:api": "node --test tests/api.test.mjs",
+    "benchmark": "node tests/mission-benchmark.mjs",
+    "benchmark:relations": "node tests/run-benchmark.mjs",
+    "train": "python3 training/train_cost_model.py",
+    "generate": "node generate-samples.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "animejs": "^4.5.0",
+    "axios": "^1.20.0",
+    "better-auth": "^1.7.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "gsap": "^3.15.0",
+    "helmet": "^8.3.0",
+    "lucide-react": "^1.52.0",
+    "multer": "^2.4.0",
+    "ogl": "^1.0.11",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router-dom": "^7.18.4",
+    "three": "^0.180.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.186.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "prettier": "^3.9.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.3"
+  }
+}

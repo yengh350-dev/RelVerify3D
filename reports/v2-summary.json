@@ -1,0 +1,13 @@
+{
+  "episodes": 22,
+  "completed": 22,
+  "collisionModelledEpisodes": 21,
+  "collisionEventsInModelledEpisodes": 0,
+  "armCollisionResult": [
+    null
+  ],
+  "testMetrics": {
+    "modelMAE_m": 0.14041540029005695,
+    "euclideanMAE_m": 0.3075929571989724
+  }
+}

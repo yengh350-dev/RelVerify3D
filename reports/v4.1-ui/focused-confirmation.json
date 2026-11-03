@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "name": "office and warehouse default relation queries execute and persist",
+      "pass": true
+    },
+    {
+      "name": "overview shows saved tasks and recent results",
+      "pass": true
+    },
+    {
+      "name": "mobile overview result labels and view links fit without hidden horizontal scrolling",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Only unresolved selector checks and the mobile overview table; no additional broad visual audit."
+}

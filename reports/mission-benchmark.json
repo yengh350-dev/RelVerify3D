@@ -1,0 +1,456 @@
+{
+  "seed": "authored defaults and BARN demoTask, fixed .05 s step",
+  "scope": "Kinematic simulator; map projection known; not official BARN benchmark; no real hardware",
+  "records": [
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 31.35000000000031,
+      "distance": 30.72247993291004,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.4139938361814823,
+      "planningMS": 2.053249000000001,
+      "expanded": 101
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 18.350000000000126,
+      "distance": 30.300827192675403,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.13947221659241238,
+      "planningMS": 7.745041999999984,
+      "expanded": 240
+    },
+    {
+      "kind": "campus",
+      "device": "car",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 206.70000000001275,
+      "distance": 155.39999999999975,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.178537645821764,
+      "planningMS": 71.96383399999996,
+      "expanded": 1861
+    },
+    {
+      "kind": "campus",
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 115.59999999999557,
+      "distance": 131.68885514129698,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.3199996011442801,
+      "planningMS": 8.612999999999943,
+      "expanded": 516
+    },
+    {
+      "kind": "campus",
+      "device": "drone",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 51.799999999999194,
+      "distance": 134.32559707372266,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.293735606272323,
+      "planningMS": 322.3300009999999,
+      "expanded": 7019
+    },
+    {
+      "kind": "solar",
+      "device": "drone",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 29.10000000000028,
+      "distance": 69.10486246091027,
+      "completed": [
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.22055658101708386,
+      "planningMS": 121.91675100000043,
+      "expanded": 1083
+    },
+    {
+      "kind": "solar",
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 78.99999999999766,
+      "distance": 84.36856201950073,
+      "completed": [
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.16273929478973398,
+      "planningMS": 10.42687500000011,
+      "expanded": 396
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 48.49999999999938,
+      "distance": 50.16604966971423,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.41631228703357465,
+      "planningMS": 4.2804999999993925,
+      "expanded": 484
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 24.750000000000217,
+      "distance": 47.82742342613496,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.1726714224571475,
+      "planningMS": 119.41166699999985,
+      "expanded": 4416
+    },
+    {
+      "kind": "workcell",
+      "device": "arm",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 41.44999999999978,
+      "distance": 7.4356955234902715,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": null,
+      "safetyStops": null,
+      "collisions": null,
+      "collisionChecksModelled": false,
+      "minClearance": null,
+      "planningMS": 0,
+      "expanded": 0
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "dynamic": true,
+      "status": "completed",
+      "simTime": 37.6,
+      "distance": 31.167675218508627,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.12823701063955795,
+      "planningMS": 3.6698330000003807,
+      "expanded": 311
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "dynamic": true,
+      "status": "completed",
+      "simTime": 54.09999999999906,
+      "distance": 50.52383723702777,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.3949640948805597,
+      "planningMS": 7.190874000000349,
+      "expanded": 741
+    },
+    {
+      "kind": "barn",
+      "map": 155,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 11.500000000000028,
+      "distance": 6.796852491212673,
+      "completed": [
+        "T2",
+        "T3",
+        "T1"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.2968343560640039,
+      "planningMS": 0.44700100000045495,
+      "expanded": 0
+    },
+    {
+      "kind": "barn",
+      "map": 130,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 9.5,
+      "distance": 4.736641682632409,
+      "completed": [
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.037024188478841064,
+      "planningMS": 2.488249999999425,
+      "expanded": 35
+    },
+    {
+      "kind": "barn",
+      "map": 235,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 8.249999999999982,
+      "distance": 4.515527682167252,
+      "completed": [
+        "T3",
+        "T1",
+        "T2"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.46783347475026293,
+      "planningMS": 0.2805830000002061,
+      "expanded": 0
+    },
+    {
+      "kind": "barn",
+      "map": 20,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 10.450000000000014,
+      "distance": 7.759388642991616,
+      "completed": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.0849999999999998,
+      "planningMS": 0.19574899999997797,
+      "expanded": 0
+    },
+    {
+      "kind": "barn",
+      "map": 215,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 12.500000000000043,
+      "distance": 8.756461242572959,
+      "completed": [
+        "T2",
+        "T1",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.08016557342237579,
+      "planningMS": 2.8173750000005384,
+      "expanded": 30
+    },
+    {
+      "kind": "barn",
+      "map": 255,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 12.950000000000049,
+      "distance": 8.688106681060932,
+      "completed": [
+        "T2",
+        "T3",
+        "T1"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.048459658242008014,
+      "planningMS": 3.212083000000348,
+      "expanded": 33
+    },
+    {
+      "kind": "barn",
+      "map": 195,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 11.000000000000021,
+      "distance": 6.923955860108345,
+      "completed": [
+        "T3",
+        "T2",
+        "T1"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.42018958612827706,
+      "planningMS": 0.2419159999999465,
+      "expanded": 0
+    },
+    {
+      "kind": "barn",
+      "map": 95,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 18.100000000000122,
+      "distance": 11.56929356857263,
+      "completed": [
+        "T2",
+        "T1",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.026759216818917325,
+      "planningMS": 15.097416999999496,
+      "expanded": 191
+    },
+    {
+      "kind": "barn",
+      "map": 210,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 12.700000000000045,
+      "distance": 8.531968338265164,
+      "completed": [
+        "T3",
+        "T1",
+        "T2"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.023489283053720916,
+      "planningMS": 30.57716500000015,
+      "expanded": 292
+    },
+    {
+      "kind": "barn",
+      "map": 160,
+      "device": "robot",
+      "dynamic": false,
+      "status": "completed",
+      "simTime": 6.5999999999999845,
+      "distance": 3.095565873878552,
+      "completed": [
+        "T2",
+        "T1",
+        "T3"
+      ],
+      "replans": 0,
+      "safetyStops": 0,
+      "collisions": 0,
+      "collisionChecksModelled": true,
+      "minClearance": 0.8527173622781065,
+      "planningMS": 0.2348760000004404,
+      "expanded": 0
+    }
+  ]
+}

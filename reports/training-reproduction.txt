@@ -1,0 +1,46 @@
+Downloaded 60 maps
+Labels 0 114
+Labels 10 1314
+Labels 20 2502
+Labels 30 3702
+Labels 40 4890
+Labels 50 6084
+{
+  "counts": {
+    "train": 4764,
+    "validation": 1188,
+    "test": 1194
+  },
+  "metrics": {
+    "train": {
+      "modelMAE_m": 0.12031318228939483,
+      "euclideanMAE_m": 0.31555790087145974
+    },
+    "validation": {
+      "modelMAE_m": 0.1470262270311374,
+      "euclideanMAE_m": 0.3194996086617681
+    },
+    "test": {
+      "modelMAE_m": 0.14041540029005695,
+      "euclideanMAE_m": 0.3075929571989724
+    }
+  },
+  "trainingSeconds": 0.5824389457702637,
+  "selectedEpoch": 274,
+  "testMapPairedImprovementCI_m": [
+    0.13592504435252167,
+    0.19997881629696349
+  ]
+}
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: divide by zero encountered in matmul
+  a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: overflow encountered in matmul
+  a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: invalid value encountered in matmul
+  a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: divide by zero encountered in matmul
+  a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: overflow encountered in matmul
+  a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)
+/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: invalid value encountered in matmul
+  a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)

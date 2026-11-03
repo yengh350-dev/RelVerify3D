@@ -1,0 +1,19 @@
+(node:58939) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ legacy geometry stays unchanged when the layout field is absent (0.899958ms)
+✔ industrial layouts contain bounded real obstacles, free task points and a free dynamic aisle (2.558583ms)
+✔ industrial worker height participates in drone clearance, segments and measurement (0.256208ms)
+✔ warehouse industrial robot completes all five operational tasks for every supported geometric ordering (1108.737375ms)
+✔ warehouse industrial drone uses a bounded 3D search lattice and completes the operational route (2651.526208ms)
+✔ factory industrial robot completes all five operational tasks for every supported geometric ordering (1368.034292ms)
+✔ factory industrial drone uses a bounded 3D search lattice and completes the operational route (2140.340625ms)
+✔ industrial layout version is validated, persisted and executed by the actual API worker (587.680584ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10916.439208

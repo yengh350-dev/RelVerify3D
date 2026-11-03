@@ -1,0 +1,17 @@
+{
+  "returnCode": 0,
+  "sha256Before": {
+    "dist/data/barn-maps.json": "e7b9b8d5e1ebfae7b1bebf9f5619a07439bb2827b608ea5cc39a7488c8c42984",
+    "dist/data/cost-model.json": "4cb428c3c0f52ed921a2a65145981adbe8ec2eeaff2ee653b48138a89f5bbab5",
+    "training/samples.json": "b1828c0b27bc44ed266c96779b4ebcca03c1d32c6e7a4179db2919980a842e44",
+    "training/source-manifest.json": "2228f520d4b87eb9a311f24af7d91e3d2b9d1e32c91b15871d4e3d299a620e5b"
+  },
+  "sha256After": {
+    "dist/data/barn-maps.json": "e7b9b8d5e1ebfae7b1bebf9f5619a07439bb2827b608ea5cc39a7488c8c42984",
+    "dist/data/cost-model.json": "4cb428c3c0f52ed921a2a65145981adbe8ec2eeaff2ee653b48138a89f5bbab5",
+    "training/samples.json": "b1828c0b27bc44ed266c96779b4ebcca03c1d32c6e7a4179db2919980a842e44",
+    "training/source-manifest.json": "2228f520d4b87eb9a311f24af7d91e3d2b9d1e32c91b15871d4e3d299a620e5b"
+  },
+  "deterministicArtifactsIdentical": true,
+  "scope": "Local NumPy CPU rerun using included raw source maps, no network download needed"
+}

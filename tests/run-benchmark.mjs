@@ -1,0 +1,2 @@
+import {benchmark} from '../dist/engine.js';import {writeFile,mkdir} from 'node:fs/promises';
+await mkdir(new URL('../reports/',import.meta.url),{recursive:true});const report=await benchmark({episodes:120,budget:4,seed:2026});await writeFile(new URL('../reports/benchmark-seed2026.json',import.meta.url),JSON.stringify(report,null,2));process.stdout.write(JSON.stringify(report.summary,null,2)+'\n');

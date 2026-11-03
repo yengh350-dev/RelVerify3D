@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/environments/RoomEnvironment.js",
+    "path": "outputs/relverify3d-v3/dist/vendor/three/addons/environments/RoomEnvironment.js",
+    "bytes": 4899,
+    "sha256": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/loaders/STLLoader.js",
+    "path": "outputs/relverify3d-v3/dist/vendor/three/addons/loaders/STLLoader.js",
+    "bytes": 10715,
+    "sha256": "023ed97f848b633d8bcd53d4db3b996d29d0c644088700691297c552257d480b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/main/LICENSE",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/turtlebot3/LICENSE",
+    "bytes": 11361,
+    "sha256": "f9946796a8a5bd5981565142fa42e3b0cc36aef6f80e86beaf5905b3c0fef1b5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/README.md",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/ToyCar.LICENSE.md",
+    "bytes": 2073,
+    "sha256": "aed216cda25deab59a115bdd6f486da0437fe4e1d9df11c34e496242dbf89fe2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/main/turtlebot3_description/meshes/bases/burger_base.stl",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/turtlebot3/burger_base.stl",
+    "bytes": 4826284,
+    "sha256": "7d7f3329a437b43bbcbbec59f9a2d1df1d88b59c3882c543d979baf73670f025"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/concrete-normal.jpg",
+    "bytes": 192757,
+    "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/concrete-color.jpg",
+    "bytes": 776097,
+    "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_rough_1k.jpg",
+    "path": "outputs/relverify3d-v3/dist/assets/engineering/concrete-roughness.jpg",
+    "bytes": 318550,
+    "sha256": "c7f026a611b7859903c61ec7fd4574944157223e9e7796413dd6e2a66eaeac7a"
+  },
+  {
+    "url": "https://registry.npmjs.org/three-viewport-gizmo/-/three-viewport-gizmo-2.2.0.tgz",
+    "path": "work/gizmo.tgz",
+    "bytes": 123418,
+    "sha256": "ecaa499399717c0ab260da611c7176c39d618938c8cccd1f32058a5619e11343"
+  },
+  {
+    "url": "https://registry.npmjs.org/urdf-loader/-/urdf-loader-0.13.1.tgz",
+    "path": "work/urdf.tgz",
+    "bytes": 59025,
+    "sha256": "19909aad681a1dfb5e4820aaf8369f6ff0837ae91dbb664f47895fe2d64f0b83"
+  }
+]

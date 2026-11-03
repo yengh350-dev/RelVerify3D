@@ -1,0 +1,438 @@
+{
+  "version": 4,
+  "checkedAt": "2026-10-08",
+  "packageLockSHA256": "58e362b7a2120f67ccbf6d384bd1774b26548af3269bf2da2b8b135060fa529e",
+  "npmPackages": [
+    {
+      "name": "animejs",
+      "version": "4.5.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/juliangarnier/anime.git"
+      },
+      "npm": "https://www.npmjs.com/package/animejs",
+      "licenseFiles": [
+        "docs/licenses/animejs/LICENSE.md"
+      ]
+    },
+    {
+      "name": "axios",
+      "version": "1.20.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/axios/axios.git"
+      },
+      "npm": "https://www.npmjs.com/package/axios",
+      "licenseFiles": [
+        "docs/licenses/axios/LICENSE"
+      ]
+    },
+    {
+      "name": "better-auth",
+      "version": "1.7.7",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/better-auth/better-auth.git",
+        "directory": "packages/better-auth"
+      },
+      "npm": "https://www.npmjs.com/package/better-auth",
+      "licenseFiles": [
+        "docs/licenses/better-auth/LICENSE.md"
+      ]
+    },
+    {
+      "name": "express",
+      "version": "5.2.1",
+      "license": "MIT",
+      "repository": "expressjs/express",
+      "npm": "https://www.npmjs.com/package/express",
+      "licenseFiles": [
+        "docs/licenses/express/LICENSE"
+      ]
+    },
+    {
+      "name": "express-rate-limit",
+      "version": "8.7.1",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/express-rate-limit/express-rate-limit.git"
+      },
+      "npm": "https://www.npmjs.com/package/express-rate-limit",
+      "licenseFiles": [
+        "docs/licenses/express-rate-limit/license"
+      ]
+    },
+    {
+      "name": "gsap",
+      "version": "3.15.0",
+      "license": "Standard 'no charge' license: https://gsap.com/standard-license.",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/greensock/GSAP.git"
+      },
+      "npm": "https://www.npmjs.com/package/gsap",
+      "licenseFiles": []
+    },
+    {
+      "name": "helmet",
+      "version": "8.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/helmetjs/helmet.git"
+      },
+      "npm": "https://www.npmjs.com/package/helmet",
+      "licenseFiles": [
+        "docs/licenses/helmet/LICENSE"
+      ]
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.52.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/lucide-icons/lucide.git",
+        "directory": "packages/lucide-react"
+      },
+      "npm": "https://www.npmjs.com/package/lucide-react",
+      "licenseFiles": [
+        "docs/licenses/lucide-react/LICENSE"
+      ]
+    },
+    {
+      "name": "multer",
+      "version": "2.4.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/expressjs/multer.git"
+      },
+      "npm": "https://www.npmjs.com/package/multer",
+      "licenseFiles": [
+        "docs/licenses/multer/LICENSE"
+      ]
+    },
+    {
+      "name": "ogl",
+      "version": "1.0.11",
+      "license": "Unlicense",
+      "repository": {
+        "type": "git",
+        "url": "git+https://gordonnl@github.com/oframe/ogl.git"
+      },
+      "npm": "https://www.npmjs.com/package/ogl",
+      "licenseFiles": []
+    },
+    {
+      "name": "react",
+      "version": "19.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react"
+      },
+      "npm": "https://www.npmjs.com/package/react",
+      "licenseFiles": [
+        "docs/licenses/react/LICENSE"
+      ]
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react-dom"
+      },
+      "npm": "https://www.npmjs.com/package/react-dom",
+      "licenseFiles": [
+        "docs/licenses/react-dom/LICENSE"
+      ]
+    },
+    {
+      "name": "react-router-dom",
+      "version": "7.18.4",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/remix-run/react-router",
+        "directory": "packages/react-router-dom"
+      },
+      "npm": "https://www.npmjs.com/package/react-router-dom",
+      "licenseFiles": [
+        "docs/licenses/react-router-dom/LICENSE.md"
+      ]
+    },
+    {
+      "name": "three",
+      "version": "0.180.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/mrdoob/three.js"
+      },
+      "npm": "https://www.npmjs.com/package/three",
+      "licenseFiles": [
+        "docs/licenses/three/LICENSE"
+      ]
+    },
+    {
+      "name": "zod",
+      "version": "4.6.5",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/colinhacks/zod.git"
+      },
+      "npm": "https://www.npmjs.com/package/zod",
+      "licenseFiles": [
+        "docs/licenses/zod/LICENSE"
+      ]
+    },
+    {
+      "name": "@types/express",
+      "version": "5.0.6",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+        "directory": "types/express"
+      },
+      "npm": "https://www.npmjs.com/package/@types/express",
+      "licenseFiles": [
+        "docs/licenses/@types__express/LICENSE"
+      ]
+    },
+    {
+      "name": "@types/react",
+      "version": "19.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+        "directory": "types/react"
+      },
+      "npm": "https://www.npmjs.com/package/@types/react",
+      "licenseFiles": [
+        "docs/licenses/@types__react/LICENSE"
+      ]
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "19.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+        "directory": "types/react-dom"
+      },
+      "npm": "https://www.npmjs.com/package/@types/react-dom",
+      "licenseFiles": [
+        "docs/licenses/@types__react-dom/LICENSE"
+      ]
+    },
+    {
+      "name": "@types/three",
+      "version": "0.186.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+        "directory": "types/three"
+      },
+      "npm": "https://www.npmjs.com/package/@types/three",
+      "licenseFiles": [
+        "docs/licenses/@types__three/LICENSE"
+      ]
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "version": "6.1.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/vitejs/vite-plugin-react.git",
+        "directory": "packages/plugin-react"
+      },
+      "npm": "https://www.npmjs.com/package/@vitejs/plugin-react",
+      "licenseFiles": [
+        "docs/licenses/@vitejs__plugin-react/LICENSE"
+      ]
+    },
+    {
+      "name": "prettier",
+      "version": "3.9.9",
+      "license": "MIT",
+      "repository": "prettier/prettier",
+      "npm": "https://www.npmjs.com/package/prettier",
+      "licenseFiles": [
+        "docs/licenses/prettier/LICENSE"
+      ]
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "license": "Apache-2.0",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/microsoft/TypeScript.git"
+      },
+      "npm": "https://www.npmjs.com/package/typescript",
+      "licenseFiles": [
+        "docs/licenses/typescript/LICENSE",
+        "docs/licenses/typescript/NOTICE.txt"
+      ]
+    },
+    {
+      "name": "vite",
+      "version": "8.3.3",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/vitejs/vite.git",
+        "directory": "packages/vite"
+      },
+      "npm": "https://www.npmjs.com/package/vite",
+      "licenseFiles": [
+        "docs/licenses/vite/LICENSE.md"
+      ]
+    }
+  ],
+  "reusedComponents": [
+    {
+      "name": "AnimatedContent",
+      "url": "https://github.com/DavidHDev/react-bits/blob/63a008de65732d73010bd219d25d15c47739bb31/src/ts-default/Animations/AnimatedContent/AnimatedContent.tsx",
+      "commit": "63a008de65732d73010bd219d25d15c47739bb31",
+      "file": "web/src/components/AnimatedContent.tsx",
+      "sha256": "f97051a461c957a9f120c2df080623cf976f0b64d4d4101bd09959728899682b",
+      "license": "MIT plus Commons Clause; see docs/React-Bits-LICENSE.txt",
+      "modifications": [
+        "Reduced motion retains content",
+        "Local/default fonts rather than required CDN fonts",
+        "Formatted TypeScript and application integration"
+      ]
+    },
+    {
+      "name": "CircularGallery",
+      "url": "https://github.com/DavidHDev/react-bits/blob/63a008de65732d73010bd219d25d15c47739bb31/src/ts-default/Components/CircularGallery/CircularGallery.tsx",
+      "commit": "63a008de65732d73010bd219d25d15c47739bb31",
+      "file": "web/src/components/CircularGallery.tsx",
+      "sha256": "9587aaeebb292d346c60424c6dbe81d1b0a600446c2513633313db7c83e8dd57",
+      "license": "MIT plus Commons Clause; see docs/React-Bits-LICENSE.txt",
+      "modifications": [
+        "Reduced motion retains content",
+        "Local/default fonts rather than required CDN fonts",
+        "Formatted TypeScript and application integration"
+      ]
+    }
+  ],
+  "referenceOnly": [
+    {
+      "name": "IBM Carbon",
+      "url": "https://carbondesignsystem.com/",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "Motion.dev",
+      "url": "https://motion.dev/",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "Motion Sites",
+      "url": "https://motionsites.ai/motionsite",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "UIverse",
+      "url": "https://uiverse.io/",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "React Three Fiber examples",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "Leva controls",
+      "url": "https://github.com/pmndrs/leva",
+      "status": "reference-only; not shipped as copied site"
+    },
+    {
+      "name": "PythonRobotics",
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "status": "reference-only; not shipped as copied site"
+    }
+  ],
+  "newImages": [
+    {
+      "file": "dist/assets/engineering/research-hangar-v4.png",
+      "sha256": "71e5e99aa661bacd30924e8f6b4d75380211cab9958dee924c3b76ee4e9b6463",
+      "provenance": "dist/assets/engineering/research-hangar-v4.png.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/factory.jpg",
+      "sha256": "0c9c4d7159c806173e624a645c6ec10301cc64b6c4ddef85b0fe6e0433b2bd58",
+      "provenance": "dist/assets/engineering/scenes/factory.jpg.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/barn.jpg",
+      "sha256": "c0b9fe4cd49f475159fc687eb029768f618f104bcf7d64bbbf867d34caf766c0",
+      "provenance": "dist/assets/engineering/scenes/barn.jpg.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/campus.jpg",
+      "sha256": "3bae6fcc15e783289ca0abc6f8e5db46de93901c081c48ada29864192bd1e7ee",
+      "provenance": "dist/assets/engineering/scenes/campus.jpg.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/workcell.jpg",
+      "sha256": "f513db638fa57d204962a9e20a277c92a25565460c95b036005ba31d08e13145",
+      "provenance": "dist/assets/engineering/scenes/workcell.jpg.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/solar.jpg",
+      "sha256": "f1753278235bbb61706f9c7da4275c117bddabcbacc54ca917fa844d7bd2e246",
+      "provenance": "dist/assets/engineering/scenes/solar.jpg.json"
+    },
+    {
+      "file": "dist/assets/engineering/scenes/warehouse.jpg",
+      "sha256": "6382d47506974ef6f0253cb8f2c360c3af5ae3cd89c46b39a002e285fa9a3638",
+      "provenance": "dist/assets/engineering/scenes/warehouse.jpg.json"
+    }
+  ],
+  "nativeEngineSources": "THIRD_PARTY.md and reports/v3-open-source-manifest.json",
+  "dataSources": "docs/datasets.json; training/source-manifest.json",
+  "runtime": {
+    "name": "Node.js",
+    "version": "24.12.0",
+    "platform": "macOS universal x86_64/arm64",
+    "file": "runtime/node",
+    "sha256": "257c121b8efcb1932a92acac811b8d9a3940c956a295a74838a1443bf5be0d4c",
+    "license": "runtime/Node-LICENSE.txt",
+    "licenseSource": "https://github.com/nodejs/node/blob/v24.12.0/LICENSE"
+  },
+  "industrialSceneUpdate": {
+    "version": "4.2.0",
+    "date": "2026-11-02",
+    "geometry": "Project-authored parametric Three.js meshes: industrial-environment, industrial-equipment, industrial-actors, industrial-workcell. No new external dependency or CAD asset.",
+    "floor": "Existing Poly Haven Concrete Floor 02 CC0 asset; provenance retained in THIRD_PARTY.md and asset sidecars.",
+    "screenshots": [
+      "industrial-warehouse.png",
+      "industrial-factory.png",
+      "industrial-workcell.png"
+    ],
+    "notClaimed": [
+      "real facility scan",
+      "real robot CAD calibration",
+      "physics digital twin"
+    ],
+    "packageLockSHA256": "fecf5a4109b21b7e9b5aa224c89baa24113326d43310c9163e7047dec8487ac3"
+  }
+}

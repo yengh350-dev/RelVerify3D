@@ -1,0 +1,253 @@
+{
+  "schema": "relverify3d.mission.v3",
+  "world": {
+    "kind": "warehouse",
+    "name": "仓储物流",
+    "device": "robot",
+    "size": [
+      24,
+      18
+    ],
+    "height": 14,
+    "obstacles": [
+      {
+        "id": "货架 -7:-3.3",
+        "x": -7,
+        "z": -3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 -7:3.3",
+        "x": -7,
+        "z": 3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 -2:-3.3",
+        "x": -2,
+        "z": -3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 -2:3.3",
+        "x": -2,
+        "z": 3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 3:-3.3",
+        "x": 3,
+        "z": -3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 3:3.3",
+        "x": 3,
+        "z": 3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 8:-3.3",
+        "x": 8,
+        "z": -3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      },
+      {
+        "id": "货架 8:3.3",
+        "x": 8,
+        "z": 3.3,
+        "sx": 1.8,
+        "sz": 4,
+        "h": 3.2,
+        "type": "rack"
+      }
+    ],
+    "goals": [
+      {
+        "id": "T1",
+        "name": "入库交接点",
+        "pos": [
+          -9,
+          0.35,
+          1
+        ]
+      },
+      {
+        "id": "T2",
+        "name": "B 区货位复核",
+        "pos": [
+          -5,
+          0.35,
+          7
+        ]
+      },
+      {
+        "id": "T3",
+        "name": "出库检查点",
+        "pos": [
+          9,
+          0.35,
+          7
+        ]
+      }
+    ],
+    "start": [
+      -10,
+      0.35,
+      -7
+    ],
+    "source": "程序生成的米制合成场景",
+    "dynamic": {
+      "enabled": true,
+      "pos": [
+        0,
+        0.5,
+        0
+      ],
+      "radius": 0.55
+    },
+    "gridResolution": 0.4
+  },
+  "configuration": {
+    "speed": 1,
+    "margin": 0.12,
+    "ordering": "exact",
+    "model": null
+  },
+  "result": {
+    "status": "ready",
+    "simTime": 0,
+    "distance": 0,
+    "completed": [],
+    "replans": 0,
+    "safetyStops": 0,
+    "collisions": 0,
+    "collisionChecksModelled": true,
+    "minClearance": null,
+    "planningMS": 0,
+    "expanded": 0
+  },
+  "events": [],
+  "telemetry": [],
+  "limitations": [
+    "Deterministic kinematic simulator; no hardware controller",
+    "Geometry known to planner; dynamic actor position available",
+    "Car uses feasible Hybrid A* forward/reverse bicycle arcs with .75m arrival tolerance",
+    "Arm staged approach/grip/transfer/release uses ideal kinematic attachment without contact dynamics",
+    "MLP predicts grid path cost only on BARN distribution"
+  ],
+  "spatialInspection": {
+    "coordinateFrame": "local right-handed, X east, Y up, north = -Z",
+    "units": "metres",
+    "selected": {
+      "kind": "obstacle",
+      "name": "货架 8:-3.3",
+      "position": [
+        8,
+        1.6,
+        -3.3
+      ],
+      "size": [
+        1.8000000002980237,
+        3.200000047683716,
+        4.000000000298023
+      ],
+      "reference": "当前渲染包围盒中心",
+      "heading": null,
+      "planningBounds": {
+        "min": [
+          7.1,
+          0,
+          -5.3
+        ],
+        "max": [
+          8.9,
+          3.2,
+          -1.2999999999999998
+        ],
+        "size": [
+          1.8,
+          3.2,
+          4
+        ],
+        "center": [
+          8,
+          1.6,
+          -3.3
+        ]
+      },
+      "envelope": {
+        "type": "平面圆形规划包络",
+        "radius": 0.34,
+        "nearest": "场景边界",
+        "distance": 1.66,
+        "geometry": "参数化障碍 AABB / 边界；不是可见表面测距"
+      },
+      "distanceToDevice": 18.418808321930058,
+      "source": "程序生成的米制合成场景；规划器另用明确标注的障碍 AABB。",
+      "bounds": {
+        "min": [
+          7.099999999850988,
+          -2.3841857821338408e-8,
+          -5.300000000149011
+        ],
+        "max": [
+          8.900000000149012,
+          3.200000023841858,
+          -1.2999999998509881
+        ]
+      },
+      "measurement": {
+        "points": [
+          [
+            -10.522266315768897,
+            1.478883530439264e-16,
+            -0.6660299316610633
+          ],
+          [
+            10.77995447044079,
+            1.478883530439264e-16,
+            -0.6660299316610633
+          ]
+        ],
+        "distance": 21.302220786209688
+      }
+    },
+    "measurement": {
+      "points": [
+        [
+          -10.522266315768897,
+          1.478883530439264e-16,
+          -0.6660299316610633
+        ],
+        [
+          10.77995447044079,
+          1.478883530439264e-16,
+          -0.6660299316610633
+        ]
+      ],
+      "distance": 21.302220786209688
+    }
+  }
+}

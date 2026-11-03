@@ -1,0 +1,2347 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "RelVerify3D Platform API",
+    "version": "4.2.0",
+    "description": "Same-origin local research API. Better Auth /api/auth uses the upstream contract. Experiment summaries support authorized server-side filtering and pagination; batch submissions keep matched conditions."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:4390"
+    }
+  ],
+  "paths": {
+    "/api/v1/setup": {
+      "get": {
+        "summary": "GET /api/v1/setup",
+        "operationId": "get__api_v1_setup",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": []
+      },
+      "post": {
+        "summary": "POST /api/v1/setup",
+        "operationId": "post__api_v1_setup",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "password": {
+                    "type": "string",
+                    "minLength": 12,
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/health": {
+      "get": {
+        "summary": "GET /api/v1/health",
+        "operationId": "get__api_v1_health",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/v1/examples": {
+      "post": {
+        "summary": "POST /api/v1/examples",
+        "operationId": "post__api_v1_examples",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/me": {
+      "get": {
+        "summary": "GET /api/v1/me",
+        "operationId": "get__api_v1_me",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/projects": {
+      "get": {
+        "summary": "GET /api/v1/projects",
+        "operationId": "get__api_v1_projects",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "description": "项目对象包含有效权限 canEdit/canManage，由全局角色和项目权限共同决定。"
+      },
+      "post": {
+        "summary": "POST /api/v1/projects",
+        "operationId": "post__api_v1_projects",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ],
+        "description": "项目对象包含有效权限 canEdit/canManage，由全局角色和项目权限共同决定。"
+      }
+    },
+    "/api/v1/projects/{id}": {
+      "get": {
+        "summary": "GET /api/v1/projects/{id}",
+        "operationId": "get__api_v1_projects_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "description": "项目对象包含有效权限 canEdit/canManage，由全局角色和项目权限共同决定。"
+      },
+      "patch": {
+        "summary": "PATCH /api/v1/projects/{id}",
+        "operationId": "patch__api_v1_projects_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ],
+        "description": "项目对象包含有效权限 canEdit/canManage，由全局角色和项目权限共同决定。"
+      },
+      "delete": {
+        "summary": "DELETE /api/v1/projects/{id}",
+        "operationId": "delete__api_v1_projects_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/directory": {
+      "get": {
+        "summary": "GET /api/v1/directory",
+        "operationId": "get__api_v1_directory",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/projects/{id}/members": {
+      "get": {
+        "summary": "GET /api/v1/projects/{id}/members",
+        "operationId": "get__api_v1_projects_id_members",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "put": {
+        "summary": "PUT /api/v1/projects/{id}/members",
+        "operationId": "put__api_v1_projects_id_members",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/projects/{id}/members/{userId}": {
+      "delete": {
+        "summary": "DELETE /api/v1/projects/{id}/members/{userId}",
+        "operationId": "delete__api_v1_projects_id_members_userId_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/projects/{id}/relation-checks": {
+      "get": {
+        "summary": "GET /api/v1/projects/{id}/relation-checks",
+        "operationId": "get__api_v1_projects_id_relation_checks",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "summary": "POST /api/v1/projects/{id}/relation-checks",
+        "operationId": "post__api_v1_projects_id_relation_checks",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/projects/{id}/scenarios": {
+      "post": {
+        "summary": "POST /api/v1/projects/{id}/scenarios",
+        "operationId": "post__api_v1_projects_id_scenarios",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "config": {
+                    "$ref": "#/components/schemas/Configuration"
+                  },
+                  "scenarioId": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/scenarios/{id}": {
+      "patch": {
+        "summary": "PATCH /api/v1/scenarios/{id}",
+        "operationId": "patch__api_v1_scenarios_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/v1/scenarios/{id}",
+        "operationId": "delete__api_v1_scenarios_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      },
+      "get": {
+        "summary": "读取有权访问的场景配置",
+        "operationId": "get__api_v1_scenarios_id",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success envelope; data includes id,projectId,name,config,createdAt,updatedAt"
+          },
+          "403": {
+            "description": "无项目访问权限"
+          },
+          "404": {
+            "description": "场景不存在"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/runs": {
+      "post": {
+        "summary": "POST /api/v1/projects/{id}/runs",
+        "operationId": "post__api_v1_projects_id_runs",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "config": {
+                    "$ref": "#/components/schemas/Configuration"
+                  },
+                  "scenarioId": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ],
+        "description": "config与scenarioId至少提供一个；同时提供时使用显式config快照，并校验scenarioId属于当前有权项目。"
+      }
+    },
+    "/api/v1/runs": {
+      "get": {
+        "summary": "按授权项目和名称筛选后分页读取实验摘要",
+        "operationId": "get__api_v1_runs",
+        "responses": {
+          "200": {
+            "description": "data 为实验摘要数组；meta={page,limit,total,pages}。result保留 metrics/world/engine/engineVersion/step_s/source/schemaVersion，无trajectory。"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "in": "query",
+            "name": "projectId",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string",
+              "maxLength": 120
+            }
+          },
+          {
+            "in": "query",
+            "name": "page",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 200
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/runs/{id}": {
+      "get": {
+        "summary": "GET /api/v1/runs/{id}",
+        "operationId": "get__api_v1_runs_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/runs/{id}/cancel": {
+      "post": {
+        "summary": "POST /api/v1/runs/{id}/cancel",
+        "operationId": "post__api_v1_runs_id_cancel",
+        "responses": {
+          "200": {
+            "description": "data={cancelled,status}; cancelled=false means the run was already terminal and its result is preserved."
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/runs/{id}/export": {
+      "get": {
+        "summary": "GET /api/v1/runs/{id}/export",
+        "operationId": "get__api_v1_runs_id_export",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/projects/{id}/assets": {
+      "post": {
+        "summary": "POST /api/v1/projects/{id}/assets",
+        "operationId": "post__api_v1_projects_id_assets",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "file"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary",
+                    "description": "GLB/PLY/SPLAT/JSON, maximum 40MiB"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/assets/{id}/file": {
+      "get": {
+        "summary": "GET /api/v1/assets/{id}/file",
+        "operationId": "get__api_v1_assets_id_file",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/assets/{id}": {
+      "delete": {
+        "summary": "DELETE /api/v1/assets/{id}",
+        "operationId": "delete__api_v1_assets_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/catalog": {
+      "get": {
+        "summary": "GET /api/v1/catalog",
+        "operationId": "get__api_v1_catalog",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/training": {
+      "get": {
+        "summary": "GET /api/v1/training",
+        "operationId": "get__api_v1_training",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/activity": {
+      "get": {
+        "summary": "GET /api/v1/activity",
+        "operationId": "get__api_v1_activity",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/users": {
+      "get": {
+        "summary": "GET /api/v1/admin/users",
+        "operationId": "get__api_v1_admin_users",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      },
+      "post": {
+        "summary": "POST /api/v1/admin/users",
+        "operationId": "post__api_v1_admin_users",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "password": {
+                    "type": "string",
+                    "minLength": 12,
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/users/{id}": {
+      "patch": {
+        "summary": "PATCH /api/v1/admin/users/{id}",
+        "operationId": "patch__api_v1_admin_users_id_",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/system": {
+      "get": {
+        "summary": "GET /api/v1/admin/system",
+        "operationId": "get__api_v1_admin_system",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/settings": {
+      "put": {
+        "summary": "PUT /api/v1/admin/settings",
+        "operationId": "put__api_v1_admin_settings",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ]
+      }
+    },
+    "/api/v1/workspace": {
+      "get": {
+        "summary": "GET /api/v1/workspace",
+        "operationId": "get__api_v1_workspace",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/api/v1/openapi": {
+      "get": {
+        "summary": "GET /api/v1/openapi",
+        "operationId": "get__api_v1_openapi",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "Run queued where applicable"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ]
+      }
+    },
+    "/examples": {
+      "post": {
+        "summary": "每账号一次导入 3 项目并提交 5 次实际服务端仿真",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "已创建项目和排队任务"
+          },
+          "409": {
+            "description": "已经导入"
+          },
+          "403": {
+            "description": "只读账号不可写入"
+          }
+        }
+      }
+    },
+    "/benchmarks/ordering": {
+      "get": {
+        "summary": "读取 24 种子任务顺序基准（含配置、实际执行结果与适用范围）",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "实际引擎基准结果"
+          }
+        }
+      }
+    },
+    "/api/v1/test/enter": {
+      "post": {
+        "summary": "打开独立的本地免密码测试空间",
+        "description": "仅允许本机直接访问，需现有来源校验和 X-RV-Client: web 请求头。RV_TEST_ENTRY=0 时关闭；原账号与数据库不变。",
+        "security": [],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-RV-Client",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "web"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "测试空间已就绪，data.url 为跳转地址"
+          },
+          "403": {
+            "description": "入口关闭、非本机、代理或来源校验失败"
+          },
+          "503": {
+            "description": "测试空间未能启动"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/runs/batch": {
+      "post": {
+        "summary": "以同一规范化配置原子提交2–4种策略",
+        "operationId": "post__api_v1_projects_id_runs_batch",
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "201": {
+            "description": "Resource created where applicable"
+          },
+          "202": {
+            "description": "data={runIds,runs}; all runs were created atomically and queued"
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Role, project permission or origin/CSRF rejected"
+          },
+          "404": {
+            "description": "Resource not found"
+          },
+          "422": {
+            "description": "Validation failed"
+          },
+          "429": {
+            "description": "Rate or queue limit"
+          }
+        },
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "orderings"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "config"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "scenarioId"
+                    ]
+                  }
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "scenarioId": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "config": {
+                    "$ref": "#/components/schemas/Configuration"
+                  },
+                  "orderings": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 4,
+                    "uniqueItems": true,
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "euclidean",
+                        "exact",
+                        "optimal",
+                        "learned"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ],
+        "description": "仅支持移动机器人/无人机的有效排序对照。全部验证后事务创建；仅ordering不同。config与scenarioId同时提供时使用config快照，scenarioId保留为同项目授权来源。"
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "sessionCookie": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "better-auth.session_token",
+        "description": "In HTTPS deployments secure cookie names may use __Secure- prefix. Managed by Better Auth."
+      }
+    },
+    "schemas": {
+      "Configuration": {
+        "type": "object",
+        "required": [
+          "domain",
+          "device"
+        ],
+        "properties": {
+          "domain": {
+            "type": "string",
+            "enum": [
+              "warehouse",
+              "campus",
+              "solar",
+              "factory",
+              "workcell",
+              "barn"
+            ]
+          },
+          "device": {
+            "type": "string",
+            "enum": [
+              "robot",
+              "car",
+              "drone",
+              "arm"
+            ]
+          },
+          "speed": {
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1.5,
+            "default": 1
+          },
+          "margin": {
+            "type": "number",
+            "minimum": 0.02,
+            "maximum": 0.6,
+            "default": 0.12
+          },
+          "ordering": {
+            "type": "string",
+            "enum": [
+              "exact",
+              "euclidean",
+              "optimal",
+              "learned"
+            ],
+            "default": "optimal"
+          },
+          "dynamic": {
+            "type": "boolean",
+            "default": false
+          },
+          "mapId": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 299
+          },
+          "goals": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "pos"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 10
+                },
+                "name": {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                "pos": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              }
+            }
+          },
+          "layout": {
+            "type": "string",
+            "enum": [
+              "legacy",
+              "industrial-v1"
+            ],
+            "default": "legacy",
+            "description": "Explicit geometry version. industrial-v1 is supported only for warehouse and factory. Missing field retains legacy geometry for saved configurations and replay; new UI configurations select industrial-v1 for supported domains."
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "details": {}
+            }
+          },
+          "requestId": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "name": "warehouse layout, detailed rendering, onsite, cutaway and fullscreen",
+      "pass": true
+    },
+    {
+      "name": "factory layout, detailed rendering, onsite, cutaway and fullscreen",
+      "pass": true
+    },
+    {
+      "name": "legacy factory retains original four collision obstacles",
+      "pass": true
+    },
+    {
+      "name": "arm cell uses scaled room; original simulation configuration retained",
+      "pass": true
+    },
+    {
+      "name": "browser scene verification",
+      "pass": false,
+      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4430/simulate?domain=warehouse&fresh=1\", waiting until \"load\"\u001b[22m\n"
+    }
+  ],
+  "stats": [
+    {
+      "domain": "warehouse",
+      "layout": "industrial-v1",
+      "size": [
+        42,
+        30
+      ],
+      "obstacles": 18,
+      "goals": 5,
+      "environment": {
+        "instances": 1733,
+        "drawCalls": 98,
+        "panels": 12,
+        "columns": 28,
+        "fixtures": 5,
+        "source": "程序化工业建筑 / 非实景扫描",
+        "flightCeiling": 7.2,
+        "overheadMinimumY": 8.25,
+        "eaveHeight": 9.6,
+        "cutawayHeight": 5.6,
+        "layout": "industrial-v1"
+      },
+      "details": 5875,
+      "instances": 7608,
+      "mainPass": {
+        "frame": 45,
+        "calls": 483,
+        "triangles": 154806,
+        "points": 0,
+        "lines": 30
+      },
+      "camera": [
+        -30.07422390754052,
+        28.35569682710964,
+        35.22980514883318
+      ]
+    },
+    {
+      "domain": "factory",
+      "layout": "industrial-v1",
+      "size": [
+        44,
+        32
+      ],
+      "obstacles": 16,
+      "goals": 5,
+      "environment": {
+        "instances": 1874,
+        "drawCalls": 100,
+        "panels": 12,
+        "columns": 32,
+        "fixtures": 5,
+        "source": "程序化工业建筑 / 非实景扫描",
+        "flightCeiling": 8,
+        "overheadMinimumY": 9.05,
+        "eaveHeight": 10.4,
+        "cutawayHeight": 5.6,
+        "layout": "industrial-v1"
+      },
+      "details": 2524,
+      "instances": 4398,
+      "mainPass": {
+        "frame": 49,
+        "calls": 463,
+        "triangles": 75744,
+        "points": 0,
+        "lines": 30
+      },
+      "camera": [
+        -31.695678149307252,
+        29.884496540775412,
+        37.12922297490278
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": []
+}

@@ -1,0 +1,11 @@
+{
+  "license": "CC0-1.0",
+  "generator": "generate-samples.mjs",
+  "seed": 20261007,
+  "source": "Analytic furniture and room surfaces; no real scan, reconstruction or learned 3DGS training",
+  "count": 17232,
+  "files": [
+    "room-gaussians.splat",
+    "room-points.ply"
+  ]
+}

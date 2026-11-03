@@ -1,0 +1,8 @@
+{
+  "source": "Native browser viewport capture of RelVerify3D v4 Three.js renderer",
+  "kind": "synthetic-kinematic-scene-render",
+  "domain": "barn",
+  "capturedAt": "2026-10-08",
+  "method": "Viewport-only native screenshot; model loading completed; no retouching",
+  "limitations": "Known procedural geometry. Not a real-world photograph or a physically calibrated experiment."
+}

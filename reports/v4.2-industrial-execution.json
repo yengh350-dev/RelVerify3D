@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-02T14:03:35.103Z",
+  "protocol": "Authored industrial-v1 layouts, all five goals, optimal ordering, fixed 0.05 s step; robot dynamic actor enabled, drone static; controlled kinematic simulation, not measured industrial data.",
+  "records": [
+    {
+      "domain": "warehouse",
+      "device": "robot",
+      "layout": "industrial-v1",
+      "size": [
+        42,
+        30
+      ],
+      "height": 7.2,
+      "gridResolution": 0.4,
+      "obstacleCount": 18,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "入库交接 / 到货复核",
+          "pos": [
+            -17,
+            0.35,
+            -3
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "A2 巷道 / 货位复核",
+          "pos": [
+            -9,
+            0.35,
+            4
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "B3 巷道 / 库存盘点",
+          "pos": [
+            3,
+            0.35,
+            -6
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "出库缓冲 / 交接",
+          "pos": [
+            17,
+            0.35,
+            5
+          ]
+        },
+        {
+          "id": "T5",
+          "name": "充电等待 / 返回",
+          "pos": [
+            17,
+            0.35,
+            -11
+          ]
+        }
+      ],
+      "dynamic": {
+        "enabled": true,
+        "pos": [
+          0,
+          0.5,
+          0
+        ],
+        "radius": 0.42,
+        "height": 1.8,
+        "route": {
+          "center": [
+            0,
+            -1.5
+          ],
+          "span": 10.9
+        }
+      },
+      "wallMS": 659.616083,
+      "cpuMS": 759.768,
+      "metrics": {
+        "metricVersion": "candidate-accounting-v2",
+        "status": "completed",
+        "simTime": 88.6999999999971,
+        "distance": 75.51310397171484,
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T5",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1237306398169235,
+        "planningMS": 577.085208,
+        "expanded": 16806
+      }
+    },
+    {
+      "domain": "warehouse",
+      "device": "drone",
+      "layout": "industrial-v1",
+      "size": [
+        42,
+        30
+      ],
+      "height": 7.2,
+      "gridResolution": 0.8,
+      "obstacleCount": 18,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "入库交接 / 到货复核",
+          "pos": [
+            -17,
+            3,
+            -3
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "A2 巷道 / 货位复核",
+          "pos": [
+            -9,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "B3 巷道 / 库存盘点",
+          "pos": [
+            3,
+            3,
+            -6
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "出库缓冲 / 交接",
+          "pos": [
+            17,
+            3,
+            5
+          ]
+        },
+        {
+          "id": "T5",
+          "name": "充电等待 / 返回",
+          "pos": [
+            17,
+            3,
+            -11
+          ]
+        }
+      ],
+      "dynamic": {
+        "enabled": false,
+        "pos": [
+          0,
+          0.5,
+          0
+        ],
+        "radius": 0.42,
+        "height": 1.8,
+        "route": {
+          "center": [
+            0,
+            -1.5
+          ],
+          "span": 10.9
+        }
+      },
+      "wallMS": 2066.741125,
+      "cpuMS": 2084.023,
+      "metrics": {
+        "metricVersion": "candidate-accounting-v2",
+        "status": "completed",
+        "simTime": 40.79999999999982,
+        "distance": 75.63861074733884,
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T5",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.13897400904270363,
+        "planningMS": 2061.7614590000003,
+        "expanded": 20760
+      }
+    },
+    {
+      "domain": "factory",
+      "device": "robot",
+      "layout": "industrial-v1",
+      "size": [
+        44,
+        32
+      ],
+      "height": 8,
+      "gridResolution": 0.4,
+      "obstacleCount": 16,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "线边料架 / 补给交接",
+          "pos": [
+            -18,
+            0.35,
+            10.5
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "设备间通道 / 工装巡检",
+          "pos": [
+            -8,
+            0.35,
+            4
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "加工二线 / 设备点检",
+          "pos": [
+            2,
+            0.35,
+            -5
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "物流主线 / 出线巡检",
+          "pos": [
+            19.5,
+            0.35,
+            3
+          ]
+        },
+        {
+          "id": "T5",
+          "name": "成品转运 / 缓冲交接",
+          "pos": [
+            18,
+            0.35,
+            -12.5
+          ]
+        }
+      ],
+      "dynamic": {
+        "enabled": true,
+        "pos": [
+          0,
+          0.5,
+          0
+        ],
+        "radius": 0.42,
+        "height": 1.8,
+        "route": {
+          "center": [
+            0,
+            -0.5
+          ],
+          "span": 11.4
+        }
+      },
+      "wallMS": 867.7719579999998,
+      "cpuMS": 882.986,
+      "metrics": {
+        "metricVersion": "candidate-accounting-v2",
+        "status": "completed",
+        "simTime": 90.34999999999701,
+        "distance": 88.38683427763108,
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T5",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.14190577621769113,
+        "planningMS": 840.0812079999996,
+        "expanded": 28586
+      }
+    },
+    {
+      "domain": "factory",
+      "device": "drone",
+      "layout": "industrial-v1",
+      "size": [
+        44,
+        32
+      ],
+      "height": 8,
+      "gridResolution": 0.8,
+      "obstacleCount": 16,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "线边料架 / 补给交接",
+          "pos": [
+            -18,
+            3,
+            10.5
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "设备间通道 / 工装巡检",
+          "pos": [
+            -8,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "加工二线 / 设备点检",
+          "pos": [
+            2,
+            3,
+            -5
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "物流主线 / 出线巡检",
+          "pos": [
+            19.5,
+            3,
+            3
+          ]
+        },
+        {
+          "id": "T5",
+          "name": "成品转运 / 缓冲交接",
+          "pos": [
+            18,
+            3,
+            -12.5
+          ]
+        }
+      ],
+      "dynamic": {
+        "enabled": false,
+        "pos": [
+          0,
+          0.5,
+          0
+        ],
+        "radius": 0.42,
+        "height": 1.8,
+        "route": {
+          "center": [
+            0,
+            -0.5
+          ],
+          "span": 11.4
+        }
+      },
+      "wallMS": 2846.4518329999996,
+      "cpuMS": 2857.432,
+      "metrics": {
+        "metricVersion": "candidate-accounting-v2",
+        "status": "completed",
+        "simTime": 47.14999999999946,
+        "distance": 89.7671221527573,
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T5",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1266260380478722,
+        "planningMS": 2841.711293,
+        "expanded": 28799
+      }
+    }
+  ],
+  "engineSHA256": "db97783931aa59aa8da800248ff2da7021a00814180c7f170c390463a0f187ca",
+  "configuration": {
+    "ordering": "optimal",
+    "speed": 1,
+    "margin": 0.12,
+    "step_s": 0.05
+  }
+}

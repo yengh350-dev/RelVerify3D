@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-15",
+  "change": "本机免密码测试入口，独立持久化测试空间",
+  "tests": {
+    "serialRegression": {
+      "passed": 57,
+      "failed": 0
+    },
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "browser": {
+      "entryWorks": true,
+      "exampleResearchVisible": true,
+      "returnWorks": true,
+      "persistedAfterReentry": true
+    }
+  },
+  "exampleRunCounts": {
+    "completed": 5
+  },
+  "dataIsolation": "测试存储位于 storage/local-test；原账号存储及认证保留",
+  "scope": "仅本机；非公网认证方式",
+  "notes": [
+    "首次并行回归中原密码恢复用例遇到连接重置，单独复核及串行完整回归均通过。"
+  ]
+}

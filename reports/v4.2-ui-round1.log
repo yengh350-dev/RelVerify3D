@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "name": "warehouse layout, detailed rendering, onsite, cutaway and fullscreen",
+      "pass": true
+    },
+    {
+      "name": "factory layout, detailed rendering, onsite, cutaway and fullscreen",
+      "pass": true
+    },
+    {
+      "name": "legacy factory retains original four collision obstacles",
+      "pass": true
+    },
+    {
+      "name": "arm cell uses scaled room; original simulation configuration retained",
+      "pass": true
+    },
+    {
+      "name": "mobile workspace fits viewport",
+      "pass": true
+    }
+  ],
+  "stats": [
+    {
+      "domain": "warehouse",
+      "layout": "industrial-v1",
+      "size": [
+        42,
+        30
+      ],
+      "obstacles": 18,
+      "goals": 5,
+      "environment": {
+        "instances": 1733,
+        "drawCalls": 98,
+        "panels": 12,
+        "columns": 28,
+        "fixtures": 5,
+        "source": "程序化工业建筑 / 非实景扫描",
+        "flightCeiling": 7.2,
+        "overheadMinimumY": 8.25,
+        "eaveHeight": 9.6,
+        "cutawayHeight": 5.6,
+        "layout": "industrial-v1"
+      },
+      "details": 5875,
+      "instances": 7608,
+      "camera": [
+        -35.932838954463996,
+        33.879533871351775,
+        -42.09275420380068
+      ]
+    },
+    {
+      "domain": "factory",
+      "layout": "industrial-v1",
+      "size": [
+        44,
+        32
+      ],
+      "obstacles": 16,
+      "goals": 5,
+      "environment": {
+        "instances": 1874,
+        "drawCalls": 100,
+        "panels": 12,
+        "columns": 32,
+        "fixtures": 5,
+        "source": "程序化工业建筑 / 非实景扫描",
+        "flightCeiling": 8,
+        "overheadMinimumY": 9.05,
+        "eaveHeight": 10.4,
+        "cutawayHeight": 5.6,
+        "layout": "industrial-v1"
+      },
+      "details": 2524,
+      "instances": 4398,
+      "camera": [
+        -37.87016090566582,
+        35.706151711056336,
+        -44.36218848949424
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": []
+}

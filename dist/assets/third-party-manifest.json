@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-07",
+  "versions": {
+    "three": "0.180.0",
+    "spark": "2.2.0"
+  },
+  "files": [
+    {
+      "path": "dist/vendor/three/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "dist/vendor/three/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "dist/vendor/three/addons/controls/OrbitControls.js",
+      "bytes": 38703,
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "path": "dist/vendor/three/addons/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a"
+    },
+    {
+      "path": "dist/vendor/three/addons/loaders/PLYLoader.js",
+      "bytes": 17700,
+      "sha256": "b824a6dda90cbfb37cabf8e5462ed1673e7693852bc1a6a7bab0465d7b634dfb"
+    },
+    {
+      "path": "dist/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "path": "dist/vendor/three/addons/postprocessing/Pass.js",
+      "bytes": 4218,
+      "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    {
+      "path": "dist/vendor/spark/spark.module.js",
+      "bytes": 2881309,
+      "sha256": "d5c3b3722e4e121836b7d26f1260c2a2750973130adfce0aed97bc312b54ead7"
+    },
+    {
+      "path": "dist/assets/SheenChair.glb",
+      "bytes": 4125648,
+      "sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399"
+    },
+    {
+      "path": "dist/assets/lab-sans.woff2",
+      "bytes": 24836,
+      "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972"
+    },
+    {
+      "path": "dist/assets/room-gaussians.splat",
+      "bytes": 551424,
+      "sha256": "48046fee9e72b5a560e6ed1459384e09abc11ecb2e7af42b090788b387f9ae44"
+    },
+    {
+      "path": "dist/assets/room-points.ply",
+      "bytes": 595939,
+      "sha256": "fb230ddf8a94d2d663565be5eefb5716b8d26e5dedcce94c217d6e41dcb40fe9"
+    }
+  ]
+}

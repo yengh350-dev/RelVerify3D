@@ -1,0 +1,35 @@
+{
+  "purpose": "Reviewer-directed F3 framing confirmation and recovery of interrupted mobile capture; no additional visual exploration.",
+  "checks": [
+    {
+      "name": "warehouse overview reframed including loading yard",
+      "pass": true
+    },
+    {
+      "name": "warehouse focused canvas WASD moves inspection camera",
+      "pass": true
+    },
+    {
+      "name": "factory overview reframed including loading yard",
+      "pass": true
+    },
+    {
+      "name": "factory focused canvas WASD moves inspection camera",
+      "pass": true
+    },
+    {
+      "name": "mobile workspace fits width; compact task IDs",
+      "pass": true,
+      "viewport": 390,
+      "width": 390,
+      "labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    }
+  ],
+  "errors": []
+}

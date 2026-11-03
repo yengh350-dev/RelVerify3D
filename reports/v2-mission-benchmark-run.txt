@@ -1,0 +1,22 @@
+warehouse robot completed 30.72 0.4139938361814823 0
+warehouse drone completed 30.30 0.13947221659241238 0
+campus car completed 155.40 0.178537645821764 0
+campus robot completed 131.69 0.3199996011442801 0
+campus drone completed 134.33 0.293735606272323 0
+solar drone completed 69.10 0.22055658101708386 0
+solar robot completed 84.37 0.16273929478973398 0
+factory robot completed 50.17 0.41631228703357465 0
+factory drone completed 47.83 0.1726714224571475 0
+workcell arm completed 6.10 null null
+warehouse dynamic completed 0 0
+factory dynamic completed 0 0
+barn 155 completed 0
+barn 130 completed 0
+barn 235 completed 0
+barn 20 completed 0
+barn 215 completed 0
+barn 255 completed 0
+barn 195 completed 0
+barn 95 completed 0
+barn 210 completed 0
+barn 160 completed 0

@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-10-08",
+  "node": "v24.12.0",
+  "platform": "darwin",
+  "health": {
+    "data": {
+      "status": "online",
+      "version": "4.0.0"
+    },
+    "meta": {},
+    "requestId": "197a9622-bffb-493c-8bff-4347222b91ac"
+  },
+  "setup": {
+    "data": {
+      "required": true
+    },
+    "meta": {},
+    "requestId": "14c75fff-2e23-4494-a85e-9f968d1febb2"
+  },
+  "resources": [
+    {
+      "path": "/assets/index-DrgVwsxW.js",
+      "status": 200,
+      "bytes": 601176,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/assets/index-MRUR6vr8.css",
+      "status": 200,
+      "bytes": 50193,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "path": "/assets/engineering/research-hangar-v4.png",
+      "status": 200,
+      "bytes": 2029704,
+      "contentType": "image/png"
+    },
+    {
+      "path": "/assets/engineering/scenes/warehouse.jpg",
+      "status": 200,
+      "bytes": 24003,
+      "contentType": "image/jpeg"
+    },
+    {
+      "path": "/legacy/mission-engine.js",
+      "status": 200,
+      "bytes": 45757,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/legacy/mission-view.js",
+      "status": 200,
+      "bytes": 37148,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/legacy/platform-asset-view.js",
+      "status": 200,
+      "bytes": 4927,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/legacy/replay.js",
+      "status": 200,
+      "bytes": 1046,
+      "contentType": "text/javascript; charset=utf-8"
+    }
+  ],
+  "unauthenticatedProjects": 401,
+  "headers": {
+    "csp": "default-src 'self';base-uri 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self';img-src 'self' data: blob:;object-src 'none';script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval';script-src-attr 'none';style-src 'self' 'unsafe-inline';connect-src 'self' blob:;worker-src 'self' blob:",
+    "requestId": "197a9622-bffb-493c-8bff-4347222b91ac"
+  },
+  "scope": "Clean staged bundle, bundled macOS Node, prebuilt frontend, isolated empty storage. No credentials created."
+}

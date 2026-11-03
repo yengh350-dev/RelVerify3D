@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-02T15:24:24.826362+00:00",
+  "title": "Design System: RelVerify3D v4",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.15651 260.15)",
+          "oklch(26.00% 0.15651 260.15)",
+          "oklch(38.00% 0.15651 260.15)",
+          "oklch(49.00% 0.15651 260.15)",
+          "oklch(61.00% 0.15651 260.15)",
+          "oklch(72.00% 0.15651 260.15)",
+          "oklch(84.00% 0.15651 260.15)",
+          "oklch(95.00% 0.15651 260.15)"
+        ]
+      },
+      "blue-hover": {
+        "role": "primary",
+        "displayName": "Action Blue Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.13549 260.14)",
+          "oklch(26.00% 0.13549 260.14)",
+          "oklch(38.00% 0.13549 260.14)",
+          "oklch(49.00% 0.13549 260.14)",
+          "oklch(61.00% 0.13549 260.14)",
+          "oklch(72.00% 0.13549 260.14)",
+          "oklch(84.00% 0.13549 260.14)",
+          "oklch(95.00% 0.13549 260.14)"
+        ]
+      },
+      "nav": {
+        "role": "neutral",
+        "displayName": "Navigation Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.02734 233.89)",
+          "oklch(26.00% 0.02734 233.89)",
+          "oklch(38.00% 0.02734 233.89)",
+          "oklch(49.00% 0.02734 233.89)",
+          "oklch(61.00% 0.02734 233.89)",
+          "oklch(72.00% 0.02734 233.89)",
+          "oklch(84.00% 0.02734 233.89)",
+          "oklch(95.00% 0.02734 233.89)"
+        ]
+      },
+      "nav-active": {
+        "role": "neutral",
+        "displayName": "Active Navigation Slate",
+        "tonalRamp": [
+          "oklch(15.00% 0.04959 244.03)",
+          "oklch(26.00% 0.04959 244.03)",
+          "oklch(38.00% 0.04959 244.03)",
+          "oklch(49.00% 0.04959 244.03)",
+          "oklch(61.00% 0.04959 244.03)",
+          "oklch(72.00% 0.04959 244.03)",
+          "oklch(84.00% 0.04959 244.03)",
+          "oklch(95.00% 0.04959 244.03)"
+        ]
+      },
+      "nav-hover": {
+        "role": "neutral",
+        "displayName": "Hover Navigation Slate",
+        "tonalRamp": [
+          "oklch(15.00% 0.03770 236.02)",
+          "oklch(26.00% 0.03770 236.02)",
+          "oklch(38.00% 0.03770 236.02)",
+          "oklch(49.00% 0.03770 236.02)",
+          "oklch(61.00% 0.03770 236.02)",
+          "oklch(72.00% 0.03770 236.02)",
+          "oklch(84.00% 0.03770 236.02)",
+          "oklch(95.00% 0.03770 236.02)"
+        ]
+      },
+      "nav-text": {
+        "role": "neutral",
+        "displayName": "Navigation Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.02172 241.41)",
+          "oklch(26.00% 0.02172 241.41)",
+          "oklch(38.00% 0.02172 241.41)",
+          "oklch(49.00% 0.02172 241.41)",
+          "oklch(61.00% 0.02172 241.41)",
+          "oklch(72.00% 0.02172 241.41)",
+          "oklch(84.00% 0.02172 241.41)",
+          "oklch(95.00% 0.02172 241.41)"
+        ]
+      },
+      "work-frame": {
+        "role": "neutral",
+        "displayName": "Work Frame",
+        "tonalRamp": [
+          "oklch(15.00% 0.03932 242.33)",
+          "oklch(26.00% 0.03932 242.33)",
+          "oklch(38.00% 0.03932 242.33)",
+          "oklch(49.00% 0.03932 242.33)",
+          "oklch(61.00% 0.03932 242.33)",
+          "oklch(72.00% 0.03932 242.33)",
+          "oklch(84.00% 0.03932 242.33)",
+          "oklch(95.00% 0.03932 242.33)"
+        ]
+      },
+      "work-frame-text": {
+        "role": "neutral",
+        "displayName": "Work Frame Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.01513 235.39)",
+          "oklch(26.00% 0.01513 235.39)",
+          "oklch(38.00% 0.01513 235.39)",
+          "oklch(49.00% 0.01513 235.39)",
+          "oklch(61.00% 0.01513 235.39)",
+          "oklch(72.00% 0.01513 235.39)",
+          "oklch(84.00% 0.01513 235.39)",
+          "oklch(95.00% 0.01513 235.39)"
+        ]
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Cool Page",
+        "tonalRamp": [
+          "oklch(15.00% 0.00342 247.86)",
+          "oklch(26.00% 0.00342 247.86)",
+          "oklch(38.00% 0.00342 247.86)",
+          "oklch(49.00% 0.00342 247.86)",
+          "oklch(61.00% 0.00342 247.86)",
+          "oklch(72.00% 0.00342 247.86)",
+          "oklch(84.00% 0.00342 247.86)",
+          "oklch(95.00% 0.00342 247.86)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "White Panel",
+        "tonalRamp": [
+          "oklch(15.00% 0.00000 0.00)",
+          "oklch(26.00% 0.00000 0.00)",
+          "oklch(38.00% 0.00000 0.00)",
+          "oklch(49.00% 0.00000 0.00)",
+          "oklch(61.00% 0.00000 0.00)",
+          "oklch(72.00% 0.00000 0.00)",
+          "oklch(84.00% 0.00000 0.00)",
+          "oklch(95.00% 0.00000 0.00)"
+        ]
+      },
+      "panel-soft": {
+        "role": "neutral",
+        "displayName": "Soft Panel",
+        "tonalRamp": [
+          "oklch(15.00% 0.00251 228.78)",
+          "oklch(26.00% 0.00251 228.78)",
+          "oklch(38.00% 0.00251 228.78)",
+          "oklch(49.00% 0.00251 228.78)",
+          "oklch(61.00% 0.00251 228.78)",
+          "oklch(72.00% 0.00251 228.78)",
+          "oklch(84.00% 0.00251 228.78)",
+          "oklch(95.00% 0.00251 228.78)"
+        ]
+      },
+      "context": {
+        "role": "neutral",
+        "displayName": "Project Context",
+        "tonalRamp": [
+          "oklch(15.00% 0.00587 239.82)",
+          "oklch(26.00% 0.00587 239.82)",
+          "oklch(38.00% 0.00587 239.82)",
+          "oklch(49.00% 0.00587 239.82)",
+          "oklch(61.00% 0.00587 239.82)",
+          "oklch(72.00% 0.00587 239.82)",
+          "oklch(84.00% 0.00587 239.82)",
+          "oklch(95.00% 0.00587 239.82)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Reading Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.03158 243.52)",
+          "oklch(26.00% 0.03158 243.52)",
+          "oklch(38.00% 0.03158 243.52)",
+          "oklch(49.00% 0.03158 243.52)",
+          "oklch(61.00% 0.03158 243.52)",
+          "oklch(72.00% 0.03158 243.52)",
+          "oklch(84.00% 0.03158 243.52)",
+          "oklch(95.00% 0.03158 243.52)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.03008 243.15)",
+          "oklch(26.00% 0.03008 243.15)",
+          "oklch(38.00% 0.03008 243.15)",
+          "oklch(49.00% 0.03008 243.15)",
+          "oklch(61.00% 0.03008 243.15)",
+          "oklch(72.00% 0.03008 243.15)",
+          "oklch(84.00% 0.03008 243.15)",
+          "oklch(95.00% 0.03008 243.15)"
+        ]
+      },
+      "inspection-text": {
+        "role": "neutral",
+        "displayName": "Inspection Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.04686 241.20)",
+          "oklch(26.00% 0.04686 241.20)",
+          "oklch(38.00% 0.04686 241.20)",
+          "oklch(49.00% 0.04686 241.20)",
+          "oklch(61.00% 0.04686 241.20)",
+          "oklch(72.00% 0.04686 241.20)",
+          "oklch(84.00% 0.04686 241.20)",
+          "oklch(95.00% 0.04686 241.20)"
+        ]
+      },
+      "control-note": {
+        "role": "neutral",
+        "displayName": "Control Note",
+        "tonalRamp": [
+          "oklch(15.00% 0.04611 242.14)",
+          "oklch(26.00% 0.04611 242.14)",
+          "oklch(38.00% 0.04611 242.14)",
+          "oklch(49.00% 0.04611 242.14)",
+          "oklch(61.00% 0.04611 242.14)",
+          "oklch(72.00% 0.04611 242.14)",
+          "oklch(84.00% 0.04611 242.14)",
+          "oklch(95.00% 0.04611 242.14)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder",
+        "tonalRamp": [
+          "oklch(15.00% 0.03218 243.55)",
+          "oklch(26.00% 0.03218 243.55)",
+          "oklch(38.00% 0.03218 243.55)",
+          "oklch(49.00% 0.03218 243.55)",
+          "oklch(61.00% 0.03218 243.55)",
+          "oklch(72.00% 0.03218 243.55)",
+          "oklch(84.00% 0.03218 243.55)",
+          "oklch(95.00% 0.03218 243.55)"
+        ]
+      },
+      "secondary-action": {
+        "role": "neutral",
+        "displayName": "Secondary Action",
+        "tonalRamp": [
+          "oklch(15.00% 0.03801 241.78)",
+          "oklch(26.00% 0.03801 241.78)",
+          "oklch(38.00% 0.03801 241.78)",
+          "oklch(49.00% 0.03801 241.78)",
+          "oklch(61.00% 0.03801 241.78)",
+          "oklch(72.00% 0.03801 241.78)",
+          "oklch(84.00% 0.03801 241.78)",
+          "oklch(95.00% 0.03801 241.78)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Fine Rule",
+        "tonalRamp": [
+          "oklch(15.00% 0.01018 238.52)",
+          "oklch(26.00% 0.01018 238.52)",
+          "oklch(38.00% 0.01018 238.52)",
+          "oklch(49.00% 0.01018 238.52)",
+          "oklch(61.00% 0.01018 238.52)",
+          "oklch(72.00% 0.01018 238.52)",
+          "oklch(84.00% 0.01018 238.52)",
+          "oklch(95.00% 0.01018 238.52)"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Line",
+        "tonalRamp": [
+          "oklch(15.00% 0.01630 239.13)",
+          "oklch(26.00% 0.01630 239.13)",
+          "oklch(38.00% 0.01630 239.13)",
+          "oklch(49.00% 0.01630 239.13)",
+          "oklch(61.00% 0.01630 239.13)",
+          "oklch(72.00% 0.01630 239.13)",
+          "oklch(84.00% 0.01630 239.13)",
+          "oklch(95.00% 0.01630 239.13)"
+        ]
+      },
+      "completed": {
+        "role": "tertiary",
+        "displayName": "Completed Green",
+        "tonalRamp": [
+          "oklch(15.00% 0.08088 161.72)",
+          "oklch(26.00% 0.08088 161.72)",
+          "oklch(38.00% 0.08088 161.72)",
+          "oklch(49.00% 0.08088 161.72)",
+          "oklch(61.00% 0.08088 161.72)",
+          "oklch(72.00% 0.08088 161.72)",
+          "oklch(84.00% 0.08088 161.72)",
+          "oklch(95.00% 0.08088 161.72)"
+        ]
+      },
+      "completed-bg": {
+        "role": "tertiary",
+        "displayName": "Completed Green Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.01326 152.60)",
+          "oklch(26.00% 0.01326 152.60)",
+          "oklch(38.00% 0.01326 152.60)",
+          "oklch(49.00% 0.01326 152.60)",
+          "oklch(61.00% 0.01326 152.60)",
+          "oklch(72.00% 0.01326 152.60)",
+          "oklch(84.00% 0.01326 152.60)",
+          "oklch(95.00% 0.01326 152.60)"
+        ]
+      },
+      "progress": {
+        "role": "tertiary",
+        "displayName": "Progress Blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.12395 256.16)",
+          "oklch(26.00% 0.12395 256.16)",
+          "oklch(38.00% 0.12395 256.16)",
+          "oklch(49.00% 0.12395 256.16)",
+          "oklch(61.00% 0.12395 256.16)",
+          "oklch(72.00% 0.12395 256.16)",
+          "oklch(84.00% 0.12395 256.16)",
+          "oklch(95.00% 0.12395 256.16)"
+        ]
+      },
+      "progress-bg": {
+        "role": "tertiary",
+        "displayName": "Progress Blue Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.01487 260.73)",
+          "oklch(26.00% 0.01487 260.73)",
+          "oklch(38.00% 0.01487 260.73)",
+          "oklch(49.00% 0.01487 260.73)",
+          "oklch(61.00% 0.01487 260.73)",
+          "oklch(72.00% 0.01487 260.73)",
+          "oklch(84.00% 0.01487 260.73)",
+          "oklch(95.00% 0.01487 260.73)"
+        ]
+      },
+      "error": {
+        "role": "tertiary",
+        "displayName": "Failure Red",
+        "tonalRamp": [
+          "oklch(15.00% 0.13818 19.74)",
+          "oklch(26.00% 0.13818 19.74)",
+          "oklch(38.00% 0.13818 19.74)",
+          "oklch(49.00% 0.13818 19.74)",
+          "oklch(61.00% 0.13818 19.74)",
+          "oklch(72.00% 0.13818 19.74)",
+          "oklch(84.00% 0.13818 19.74)",
+          "oklch(95.00% 0.13818 19.74)"
+        ]
+      },
+      "error-bg": {
+        "role": "tertiary",
+        "displayName": "Failure Red Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.01514 17.42)",
+          "oklch(26.00% 0.01514 17.42)",
+          "oklch(38.00% 0.01514 17.42)",
+          "oklch(49.00% 0.01514 17.42)",
+          "oklch(61.00% 0.01514 17.42)",
+          "oklch(72.00% 0.01514 17.42)",
+          "oklch(84.00% 0.01514 17.42)",
+          "oklch(95.00% 0.01514 17.42)"
+        ]
+      },
+      "paused": {
+        "role": "secondary",
+        "displayName": "Paused Amber",
+        "tonalRamp": [
+          "oklch(15.00% 0.08575 71.78)",
+          "oklch(26.00% 0.08575 71.78)",
+          "oklch(38.00% 0.08575 71.78)",
+          "oklch(49.00% 0.08575 71.78)",
+          "oklch(61.00% 0.08575 71.78)",
+          "oklch(72.00% 0.08575 71.78)",
+          "oklch(84.00% 0.08575 71.78)",
+          "oklch(95.00% 0.08575 71.78)"
+        ]
+      },
+      "paused-bg": {
+        "role": "secondary",
+        "displayName": "Paused Amber Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.01693 76.11)",
+          "oklch(26.00% 0.01693 76.11)",
+          "oklch(38.00% 0.01693 76.11)",
+          "oklch(49.00% 0.01693 76.11)",
+          "oklch(61.00% 0.01693 76.11)",
+          "oklch(72.00% 0.01693 76.11)",
+          "oklch(84.00% 0.01693 76.11)",
+          "oklch(95.00% 0.01693 76.11)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Destructive Red",
+        "tonalRamp": [
+          "oklch(15.00% 0.14284 23.42)",
+          "oklch(26.00% 0.14284 23.42)",
+          "oklch(38.00% 0.14284 23.42)",
+          "oklch(49.00% 0.14284 23.42)",
+          "oklch(61.00% 0.14284 23.42)",
+          "oklch(72.00% 0.14284 23.42)",
+          "oklch(84.00% 0.14284 23.42)",
+          "oklch(95.00% 0.14284 23.42)"
+        ]
+      },
+      "route": {
+        "role": "primary",
+        "displayName": "Planned Route Blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.12589 254.62)",
+          "oklch(26.00% 0.12589 254.62)",
+          "oklch(38.00% 0.12589 254.62)",
+          "oklch(49.00% 0.12589 254.62)",
+          "oklch(61.00% 0.12589 254.62)",
+          "oklch(72.00% 0.12589 254.62)",
+          "oklch(84.00% 0.12589 254.62)",
+          "oklch(95.00% 0.12589 254.62)"
+        ]
+      },
+      "trace": {
+        "role": "secondary",
+        "displayName": "Motion Orange",
+        "tonalRamp": [
+          "oklch(15.00% 0.12704 62.17)",
+          "oklch(26.00% 0.12704 62.17)",
+          "oklch(38.00% 0.12704 62.17)",
+          "oklch(49.00% 0.12704 62.17)",
+          "oklch(61.00% 0.12704 62.17)",
+          "oklch(72.00% 0.12704 62.17)",
+          "oklch(84.00% 0.12704 62.17)",
+          "oklch(95.00% 0.12704 62.17)"
+        ]
+      },
+      "measurement": {
+        "role": "secondary",
+        "displayName": "Measurement Amber",
+        "tonalRamp": [
+          "oklch(15.00% 0.08788 69.30)",
+          "oklch(26.00% 0.08788 69.30)",
+          "oklch(38.00% 0.08788 69.30)",
+          "oklch(49.00% 0.08788 69.30)",
+          "oklch(61.00% 0.08788 69.30)",
+          "oklch(72.00% 0.08788 69.30)",
+          "oklch(84.00% 0.08788 69.30)",
+          "oklch(95.00% 0.08788 69.30)"
+        ]
+      },
+      "measurement-bg": {
+        "role": "secondary",
+        "displayName": "Measurement Amber Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.02367 79.75)",
+          "oklch(26.00% 0.02367 79.75)",
+          "oklch(38.00% 0.02367 79.75)",
+          "oklch(49.00% 0.02367 79.75)",
+          "oklch(61.00% 0.02367 79.75)",
+          "oklch(72.00% 0.02367 79.75)",
+          "oklch(84.00% 0.02367 79.75)",
+          "oklch(95.00% 0.02367 79.75)"
+        ]
+      },
+      "evidence-bg": {
+        "role": "neutral",
+        "displayName": "Evidence Ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.00837 236.56)",
+          "oklch(26.00% 0.00837 236.56)",
+          "oklch(38.00% 0.00837 236.56)",
+          "oklch(49.00% 0.00837 236.56)",
+          "oklch(61.00% 0.00837 236.56)",
+          "oklch(72.00% 0.00837 236.56)",
+          "oklch(84.00% 0.00837 236.56)",
+          "oklch(95.00% 0.00837 236.56)"
+        ]
+      },
+      "evidence-text": {
+        "role": "neutral",
+        "displayName": "Evidence Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.04372 239.34)",
+          "oklch(26.00% 0.04372 239.34)",
+          "oklch(38.00% 0.04372 239.34)",
+          "oklch(49.00% 0.04372 239.34)",
+          "oklch(61.00% 0.04372 239.34)",
+          "oklch(72.00% 0.04372 239.34)",
+          "oklch(84.00% 0.04372 239.34)",
+          "oklch(95.00% 0.04372 239.34)"
+        ]
+      },
+      "industrial-options": {
+        "role": "neutral",
+        "displayName": "Industrial Options",
+        "tonalRamp": [
+          "oklch(15.00% 0.03748 233.01)",
+          "oklch(26.00% 0.03748 233.01)",
+          "oklch(38.00% 0.03748 233.01)",
+          "oklch(49.00% 0.03748 233.01)",
+          "oklch(61.00% 0.03748 233.01)",
+          "oklch(72.00% 0.03748 233.01)",
+          "oklch(84.00% 0.03748 233.01)",
+          "oklch(95.00% 0.03748 233.01)"
+        ]
+      },
+      "industrial-options-line": {
+        "role": "neutral",
+        "displayName": "Industrial Options Line",
+        "tonalRamp": [
+          "oklch(15.00% 0.02436 227.98)",
+          "oklch(26.00% 0.02436 227.98)",
+          "oklch(38.00% 0.02436 227.98)",
+          "oklch(49.00% 0.02436 227.98)",
+          "oklch(61.00% 0.02436 227.98)",
+          "oklch(72.00% 0.02436 227.98)",
+          "oklch(84.00% 0.02436 227.98)",
+          "oklch(95.00% 0.02436 227.98)"
+        ]
+      },
+      "industrial-options-hover": {
+        "role": "neutral",
+        "displayName": "Industrial Options Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.03951 231.29)",
+          "oklch(26.00% 0.03951 231.29)",
+          "oklch(38.00% 0.03951 231.29)",
+          "oklch(49.00% 0.03951 231.29)",
+          "oklch(61.00% 0.03951 231.29)",
+          "oklch(72.00% 0.03951 231.29)",
+          "oklch(84.00% 0.03951 231.29)",
+          "oklch(95.00% 0.03951 231.29)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page Heading",
+        "purpose": "Recurring global h1 role; contextual simulation/cover/auth sizes are documented separately."
+      },
+      "title": {
+        "displayName": "Section Title",
+        "purpose": "Global h2 sections in reading pages."
+      },
+      "section": {
+        "displayName": "Subsection",
+        "purpose": "Global h3 hierarchy."
+      },
+      "body": {
+        "displayName": "Reading Baseline",
+        "purpose": "Root 14px type and normal paragraph leading, not a claim that every local description is 14px."
+      },
+      "label": {
+        "displayName": "Operational Label",
+        "purpose": "Form labels and corrected scientific/inspection hints."
+      },
+      "control": {
+        "displayName": "Operational Action",
+        "purpose": "13px action text and linked buttons; unqualified native buttons inherit the 14px root."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "13px sidebar links with regular weight."
+      },
+      "status": {
+        "displayName": "State Tag",
+        "purpose": "Literal state label; never a scientific-validity guarantee."
+      },
+      "quantity": {
+        "displayName": "Telemetry Quantity",
+        "purpose": "Repeated base desktop telemetry values with tabular figures; local sizes respond to the viewport."
+      },
+      "mono": {
+        "displayName": "Code / Keyboard Hint",
+        "purpose": "Technical identifiers and shortcuts only; not a display face."
+      },
+      "industrial-count": {
+        "displayName": "Industrial Obstacle / Task Count",
+        "purpose": "11px secondary count beneath the scene name; confined to the industrial options row."
+      },
+      "narrow-viewport-caption": {
+        "displayName": "Narrow Viewport Caption",
+        "purpose": "10px viewport title at the 650px breakpoint only; not a general reading or form-label scale."
+      }
+    },
+    "shadows": [
+      {
+        "name": "primary",
+        "value": "0 2px 3px #173c6d12",
+        "purpose": "Small ambient lift on primary native buttons."
+      },
+      {
+        "name": "primary-hover",
+        "value": "0 3px 7px #173c6d1c",
+        "purpose": "Primary hover response."
+      },
+      {
+        "name": "project-hover",
+        "value": "0 7px 22px #28475913",
+        "purpose": "Soft separation on hovered project cards."
+      },
+      {
+        "name": "segment-active",
+        "value": "0 1px 3px #193e5912",
+        "purpose": "White active segment against its cool track."
+      },
+      {
+        "name": "mission-label",
+        "value": "0 2px 4px #192d3b14",
+        "purpose": "Projection label separation from real geometry."
+      },
+      {
+        "name": "search",
+        "value": "0 16px 60px #071c344d",
+        "purpose": "Modal search elevation over the scrim."
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 30px #14263326",
+        "purpose": "Transient dismissible status surface."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background 0.16s, border-color 0.16s, box-shadow 0.16s",
+        "purpose": "Native button state response; reduced-motion CSS removes transitions."
+      },
+      {
+        "name": "button-press",
+        "value": "translateY(1px)",
+        "purpose": "Native active button feedback, excluding disabled states."
+      },
+      {
+        "name": "card-state",
+        "value": "box-shadow 0.2s, border-color 0.2s",
+        "purpose": "Project-card hover response."
+      },
+      {
+        "name": "drawer",
+        "value": "transform 0.2s ease-out",
+        "purpose": "Small-screen navigation opening/closing."
+      },
+      {
+        "name": "scene-entry",
+        "value": "12px / 0.3s / power3.out / animateOpacity=false",
+        "purpose": "GSAP matchMedia-scoped translation on already-visible scene cards, with trigger/timeline cleanup."
+      },
+      {
+        "name": "overview-orbit",
+        "value": "360deg / 55000ms / linear / loop",
+        "purpose": "One optional decorative overview marker; preference checked at mount, hidden below 800px."
+      },
+      {
+        "name": "gallery-interpolation",
+        "value": "scrollSpeed=2; scrollEase=0.05; bend=1.5",
+        "purpose": "Optional OGL browsing. Reduced preference at render/initialization uses a static figure list."
+      },
+      {
+        "name": "loading-spin",
+        "value": "1s linear infinite",
+        "purpose": "Labeled async loading feedback; CSS disables animation under reduced motion."
+      },
+      {
+        "name": "keyboard-focus",
+        "value": "2px solid #285fbb; outline-offset: 3px",
+        "purpose": "Built visible keyboard focus on interactive elements."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1700px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1280px"
+      },
+      {
+        "name": "stack-inspector",
+        "value": "1080px"
+      },
+      {
+        "name": "drawer",
+        "value": "800px"
+      },
+      {
+        "name": "full-height-panes",
+        "value": "760px"
+      },
+      {
+        "name": "mobile-stack",
+        "value": "560px"
+      },
+      {
+        "name": "industrial-controls",
+        "value": "650px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Native primary button for deliberate write or execution actions; operational contexts use 13px copy.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg>提交服务端实验</button>",
+      "css": ".ds-btn-primary{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:14px;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:0 10px;border-radius:6px;cursor:pointer;transition:background .16s,border-color .16s,box-shadow .16s;background:var(--blue,#285fbb);color:#fff;border:1px solid var(--blue,#285fbb);box-shadow:0 2px 3px #173c6d12}.ds-btn-primary:hover:not(:disabled){background:#214f9c;box-shadow:0 3px 7px #173c6d1c}.ds-btn-primary:focus-visible{outline:2px solid var(--blue,#285fbb);outline-offset:3px;}.ds-btn-primary:active:not(:disabled){transform:translateY(1px)}.ds-btn-primary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-btn-primary{transition:none}}"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bordered action for saving, cancelling, exporting or entering a secondary task.",
+      "html": "<button class=\"ds-btn-secondary\">保存配置</button>",
+      "css": ".ds-btn-secondary{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:14px;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:0 10px;border-radius:6px;cursor:pointer;transition:background .16s,border-color .16s,box-shadow .16s;background:#fff;color:#314656;border:1px solid #cbd6df}.ds-btn-secondary:hover:not(:disabled){background:#edf3f9;border-color:#9aadc0}.ds-btn-secondary:focus-visible{outline:2px solid var(--blue,#285fbb);outline-offset:3px;}.ds-btn-secondary:active:not(:disabled){transform:translateY(1px)}.ds-btn-secondary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-btn-secondary{transition:none}}"
+    },
+    {
+      "name": "Labeled Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "White labeled control with the corrected placeholder and visible keyboard focus.",
+      "html": "<label class=\"ds-field\"><span>项目名称</span><input placeholder=\"例如：仓储移动机器人的任务规划\" maxlength=\"80\"/><small>围绕一个可验证的研究问题组织配置。</small></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:7px;font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:12px;font-weight:550;color:#405b6e}.ds-field input{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:14px;font-weight:400;color:#233340;background:#fff;border:1px solid #cbd6de;border-radius:6px;min-height:40px;padding:9px 11px;max-width:100%;caret-color:var(--blue,#285fbb)}.ds-field input::placeholder{color:#596b7a}.ds-field input:focus-visible{outline:2px solid var(--blue,#285fbb);outline-offset:3px;}.ds-field input:disabled{opacity:.5;cursor:not-allowed}.ds-field small{font-size:10px;font-weight:400;line-height:1.65;color:#60788a}"
+    },
+    {
+      "name": "Workspace Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Text-and-SVG links show the current research surface on an ink navigation field.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"研究工作空间\"><a class=\"ds-nav-link ds-nav-active\" aria-current=\"page\" href=\"#projects\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2Z\"/><path d=\"M6 10v4m4-4v6m4-6v2\"/></svg>项目空间</a><a class=\"ds-nav-link\" href=\"#scenes\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2Z\"/><path d=\"M6 10v4m4-4v6m4-6v2\"/></svg>场景与任务</a></nav>",
+      "css": ".ds-nav{padding:12px;background:var(--nav,#172730);font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif}.ds-nav-link{display:flex;align-items:center;gap:11px;padding:11px 14px;font-size:13px;font-weight:400;border-radius:6px;margin:3px 0;color:#bdcbd6;text-decoration:none;min-height:42px}.ds-nav-active{background:#314c62;color:#fff}.ds-nav-link:hover{background:#283f4d;color:#fff}.ds-nav-link:focus-visible{outline:2px solid var(--blue,#285fbb);outline-offset:3px;}.ds-nav-link:active{background:#283f4d}"
+    },
+    {
+      "name": "Run Status Tags",
+      "kind": "chip",
+      "refersTo": "badge-completed",
+      "description": "Literal state labels accompany color; completed job and simulated outcome remain independent.",
+      "html": "<div class=\"ds-tags\"><span class=\"ds-badge ds-completed\"><i></i>已完成</span><span class=\"ds-badge ds-running\"><i></i>执行中</span><span class=\"ds-badge ds-paused\"><i></i>已暂停</span><span class=\"ds-badge ds-failed\"><i></i>失败</span></div>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:8px}.ds-badge{display:inline-flex;align-items:center;gap:6px;font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:12px;line-height:1.2;font-weight:500;color:#526575;background:#edf1f5;border:1px solid #dbe2e7;border-radius:4px;padding:5px 7px;white-space:nowrap}.ds-badge i{width:5px;height:5px;border-radius:50%;background:currentColor}.ds-completed{color:#226347;background:#edf6ef;border-color:#caddcd}.ds-running{color:#23589c;background:#edf3fd;border-color:#c9d9f0}.ds-paused{color:#825b26;background:#fbf3e8;border-color:#e6d5b9}.ds-failed{color:#9b333b;background:#fff1f1;border-color:#e9c8c9}"
+    },
+    {
+      "name": "Research Form Panel",
+      "kind": "card",
+      "refersTo": "form-panel",
+      "description": "Flat white, finely bordered section for the project/configuration workflow.",
+      "html": "<section class=\"ds-form-panel\"><h2>研究目标</h2><p>描述需要验证的问题、基线和评价指标。</p></section>",
+      "css": ".ds-form-panel{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;color:var(--ink,#233340);border:1px solid #cddbe6;border-radius:8px;background:#fff;padding:24px}.ds-form-panel h2{margin:0 0 22px;font-size:19px;font-weight:650;letter-spacing:-.02em}.ds-form-panel p{margin:0;font-size:14px;line-height:1.75}"
+    },
+    {
+      "name": "Coordinate Readout",
+      "kind": "custom",
+      "refersTo": "coordinate-readout",
+      "description": "Selected-entity X/Y/Z values use tabular figures, units and fine axis dividers.",
+      "html": "<div class=\"ds-coordinate-reference\">移动机器人 · 车体导航参考点</div><div class=\"ds-coordinates\"><div><span>X</span><strong>−10.00</strong><small>m</small></div><div><span>Y</span><strong>0.35</strong><small>m</small></div><div><span>Z</span><strong>−7.00</strong><small>m</small></div></div>",
+      "css": ".ds-coordinate-reference{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;font-size:12px;color:#4f6b80}.ds-coordinates{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;display:flex;border:1px solid #d3e1eb;background:#fff;border-radius:5px;margin-top:18px;padding:12px 0}.ds-coordinates>div{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px}.ds-coordinates>div+div{border-left:1px solid #e1e9ef}.ds-coordinates span,.ds-coordinates small{font-size:12px;color:#4f6b80}.ds-coordinates strong{font-size:13px;font-weight:550;color:#365e7b;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "World Toolbar",
+      "kind": "custom",
+      "refersTo": "world-toolbar",
+      "description": "Dark viewport frame and industrial inspection row, with named controls and actual-count example; the snippet does not emulate the renderer or fullscreen behavior.",
+      "html": "<div class=\"ds-world-toolbar\"><span><i></i>实时三维视图</span><div><button aria-label=\"总览\" title=\"总览\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\" transform=\"rotate(-30 12 12)\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"10\" transform=\"rotate(-30 12 12)\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/></svg></button><button class=\"ds-world-active\" aria-label=\"检查选中对象\" title=\"检查选中对象\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg></button><button aria-label=\"两点测距\" title=\"两点测距\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m21.3 8.7-6-6a1 1 0 0 0-1.4 0L2.7 13.9a1 1 0 0 0 0 1.4l6 6a1 1 0 0 0 1.4 0L21.3 10.1a1 1 0 0 0 0-1.4Z\"/><path d=\"m7.5 10.5 2 2m1-5 2 2m1-5 2 2m-11 7 2 2\"/></svg></button></div></div><div class=\"ds-industrial-options\"><span>工业作业场景<small>18 处规划障碍 · 5 个任务点</small></span><div><button type=\"button\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>现场视角</button><label><input type=\"checkbox\" checked>建筑剖切</label></div></div>",
+      "css": ".ds-world-toolbar{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 13px;gap:6px;background:#203545;color:#e0ebf2;border-bottom:1px solid #3e5465}.ds-world-toolbar>span{display:flex;align-items:center;gap:7px;font-size:12px;white-space:nowrap}.ds-world-toolbar i{width:5px;height:5px;border-radius:50%;background:#87b6d5}.ds-world-toolbar>div{display:flex;gap:1px}.ds-world-toolbar button{display:inline-flex;align-items:center;justify-content:center;width:29px;height:31px;min-height:31px;padding:0;border:0;border-radius:6px;background:none;color:#c1d6e6;cursor:pointer;transition:background .16s}.ds-world-toolbar button:hover,.ds-world-toolbar button.ds-world-active{background:#3c5c74;color:#fff}.ds-world-toolbar button:focus-visible{outline:2px solid var(--blue,#285fbb);outline-offset:3px;}.ds-world-toolbar button:active{transform:translateY(1px)}.ds-world-toolbar button:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-world-toolbar button{transition:none}} .ds-industrial-options{font-family:LabSans,-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px;background:#263e4b;border-bottom:1px solid #52636b;color:#ecf0ee;font-size:12px}.ds-industrial-options>span{font-weight:600;line-height:1.5}.ds-industrial-options small{display:block;font-size:11px;font-weight:400;color:#c3d1d7}.ds-industrial-options>div{display:flex;align-items:center;gap:14px}.ds-industrial-options button{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;min-height:34px;color:#f1f3ef;background:transparent;border:1px solid #73838a;border-radius:4px;white-space:nowrap;cursor:pointer}.ds-industrial-options button:hover{background:#405b69}.ds-industrial-options button:active{transform:translateY(1px)}.ds-industrial-options button:focus-visible,.ds-industrial-options input:focus-visible{outline:2px solid #285fbb;outline-offset:3px}.ds-industrial-options label{display:flex;align-items:center;gap:5px;white-space:nowrap;cursor:pointer}.ds-industrial-options input{accent-color:#c2ab69;width:15px;height:15px}@media(max-width:650px){.ds-industrial-options{flex-wrap:wrap;gap:8px;padding:10px}.ds-industrial-options>div{gap:12px}.ds-industrial-options button,.ds-industrial-options label{min-height:40px}}"
+    },
+    {
+      "name": "Evidence Ledger",
+      "kind": "custom",
+      "refersTo": "evidence-ledger",
+      "description": "Local-scroll table with real data roles, fine rules, tabular values and row hover.",
+      "html": "<div class=\"ds-table-wrap\"><table class=\"ds-ledger\"><thead><tr><th>实验名称</th><th>状态</th><th>路程 / m</th></tr></thead><tbody><tr><td><strong>仓储任务顺序研究</strong><small>合成几何 · 固定配置</small></td><td>待执行</td><td>—</td></tr></tbody></table></div>",
+      "css": ".ds-table-wrap{position:relative;max-width:100%;overflow:auto;border:1px solid var(--line,#dce3e8);border-radius:7px;background:#fff}.ds-ledger{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;border-collapse:collapse;width:100%;text-align:left;font-size:12px;white-space:nowrap}.ds-ledger thead{background:#f3f6f8;color:#577080;font-size:10px}.ds-ledger th{font-weight:550;padding:12px 15px;border-bottom:1px solid var(--line,#dce3e8)}.ds-ledger td{padding:16px 15px;color:#425c6d;font-variant-numeric:tabular-nums;vertical-align:middle}.ds-ledger tbody tr:hover{background:#f6f9fc}.ds-ledger strong{display:block;color:#2f4859;font-size:12px;font-weight:550}.ds-ledger small{display:block;font-size:10px;margin-top:5px;color:#5f7585}"
+    },
+    {
+      "name": "Research Boundary Note",
+      "kind": "custom",
+      "refersTo": "boundary-note",
+      "description": "Cool evidence strip keeps source/method limitations next to the claim or operation.",
+      "html": "<section class=\"ds-boundary\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z\"/><path d=\"m9 12 2 2 4-4\"/></svg><p>场景来自实际三维引擎，使用已知合成几何。仿真结果不代表真实硬件或接触安全验证。</p></section>",
+      "css": ".ds-boundary{font-family:LabSans, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;display:flex;align-items:flex-start;gap:13px;background:#edf3f7;padding:19px 22px;border:1px solid #d8e2e9;border-radius:6px;color:#526d80}.ds-boundary svg{flex-shrink:0;stroke:#647f93;margin-top:2px}.ds-boundary p{margin:0;font-size:11px;max-width:100ch;line-height:1.8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Professional research control room",
+    "overview": "RelVerify3D connects metric scenes, mission configuration and inspectable evidence in a local research console. Dark ink navigation and dark three-dimensional work framing make orientation immediate; cool light pages keep projects, records and model evidence readable. The dimensional world supplies the main visual character, while fine rules, modest corners and tabular measurements organize the surrounding interface.\n\nBlue carries actions and focus. Warm orange distinguishes actual motion from a blue planned route; green belongs to explicit completed or supported states. Images contribute context: the research-space cover is labeled generated concept art, and the six catalogue images are native captures of the software's synthetic scenes. Restrained motion supports browsing; configuration, execution and evidence are not staged through page-load choreography.",
+    "keyCharacteristics": [
+      "Dark workspace navigation and dimensional work framing around light reading pages.",
+      "Local Manrope with Chinese platform fallbacks and tabular metric values.",
+      "Project → scene → simulation → persistent experiment → replay/export continuity.",
+      "Actual native scene imagery, explicit provenance and local/synthetic research boundaries.",
+      "Visible content under reduced motion, with an optional static gallery."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Color Rule",
+        "body": "Keep actions, planned routes, actual traces, measurements and result states tied to their implemented meanings. A completed server job is not evidence that every simulated task succeeded.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reading Hierarchy Rule",
+        "body": "Lead with the heading, then explanation and relevant metadata. Project domains belong in the card footer; local-workspace context belongs below the auth heading and explanation. Breadcrumbs and navigation group labels remain functional wayfinding.",
+        "section": "typography"
+      },
+      {
+        "name": "The Visible Content Rule",
+        "body": "Essential scene cards are visible before an animation effect runs. Reduced motion or an absent effect must leave their images and entry actions available.",
+        "section": "typography"
+      },
+      {
+        "name": "The Connected Evidence Rule",
+        "body": "Keep the current project, configuration, run status, metric inspector and exported evidence connected. A browser preview becomes a persistent experiment only when the user submits the server run.",
+        "section": "layout"
+      },
+      {
+        "name": "The Viewport Depth Rule",
+        "body": "Let native geometry, CAD, materials and lighting carry physical depth. Keep reading and configuration panels flat, using fine borders and tonal separation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Reference Point Rule",
+        "body": "Name the selected entity and its coordinate reference before displaying dimensions or orientation. Render bounds, planning envelopes, surface measurements and observed relation coverage remain separate quantities.",
+        "section": "components"
+      },
+      {
+        "name": "The Industrial Evidence Rule",
+        "body": "Greater visible detail must not silently change a saved experiment or imply physical validation. New warehouse/factory configurations explicitly choose `industrial-v1`; a saved configuration without a layout field stays `legacy`. Geometry, task positions, planning obstacles and displayed source/boundary descriptions must remain consistent. Parameterized scenes are not calibrated site scans, real sensor observations or high-fidelity factory physics.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the dark navigation/light reading/dark work-frame relationship on new surfaces.",
+      "**Do** keep the actual dimensional world, playback controls and metric inspector connected to the current scene.",
+      "**Do** preserve units, tabular values, selected-entity references, source labels and the distinction between job completion and simulated outcome.",
+      "**Do** retain the corrected operational scale: labels and scientific hints at 12px, operational control copy at 13px, and root reading copy at 14px.",
+      "**Do** keep wide tables in their own scroll containers and put the mobile world/playback before full-height configuration and inspection.",
+      "**Do** retain visible-by-default cards, the reduced-motion gallery fallback, keyboard focus, disabled actions and text-bearing status states.",
+      "**Do** keep shipping raster provenance alongside each image and retain the font/component/asset license records."
+    ],
+    "donts": [
+      "**Don't** restore the superseded v3 seed, palette values, pane dimensions or horizontal-navigation model as the v4 system.",
+      "**Don't** place domain or security eyebrows above project/auth headings or promote surviving tiny auxiliary text into a new-screen reading scale.",
+      "**Don't** let a renderer's DPR backing dimensions determine its displayed CSS extent or projected-label coordinate field.",
+      "**Don't** substitute a generated cover or a scene thumbnail for an experiment result, hardware photograph or calibrated physical measurement.",
+      "**Don't** present deterministic keyword parsing as VLM inference, CPU distance regression as validated navigation success, or known synthetic geometry as real-world generalization.",
+      "**Don't** use green, a completed job or a zero counter to imply unmodelled arm contact/collision safety, flight dynamics, public deployment or scientific novelty proof.",
+      "**Don't** turn incidental object/material colors, inherited destructive-hover behavior or isolated illustration dimensions into universal visual tokens."
+    ]
+  }
+}

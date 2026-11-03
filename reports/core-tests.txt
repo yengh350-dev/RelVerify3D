@@ -1,0 +1,25 @@
+✔ Chinese relation parser identifies target and both anchors (1.06075ms)
+✔ English and Chinese proximity agree (0.808625ms)
+✔ Unsupported relation inputs receive useful validation (0.08825ms)
+✔ Between excludes degenerate anchors and outer points (0.124167ms)
+✔ Actual target swap changes geometric truth (0.39375ms)
+✔ No fresh observations cannot yield a verified result (0.849833ms)
+✔ Planner decisions use the same belief regardless of hidden changes (2.258833ms)
+✔ Simulated occlusion decreases target visibility (0.1175ms)
+✔ Observation writes only objects admitted by the sensor (1.858792ms)
+✔ Budget and view uniqueness are enforced (0.597875ms)
+✔ Anchor changes are found as new observed evidence (3.297125ms)
+✔ Removed known target never gets a false fresh confirmation (3.790583ms)
+✔ Multiple matches remain ambiguous rather than arbitrary certainty (0.126292ms)
+✔ Scene JSON rejects invalid bounds and duplicate identities (0.326541ms)
+✔ Seeded experiments repeat identical episode predictions (23.474625ms)
+✔ CSV escapes quoted strings and preserves unicode (0.127667ms)
+✔ Minimal imported scenes survive all preset changes (0.144584ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.40175

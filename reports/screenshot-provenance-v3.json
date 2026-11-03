@@ -1,0 +1,87 @@
+{
+  "tool": "Codex in-app browser native screenshot; only JPEG-to-PNG format conversion, no pixel retouch",
+  "date": "2026-10-08",
+  "round": "6 reviewer fixes plus introduced badge-overlap correction; unchanged captures retained",
+  "captures": [
+    {
+      "path": ".impeccable/review/campus.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "5acfdf11f2df149d7205a65a0af18d7916e592567a90b6f58a3fe43b02461bba"
+    },
+    {
+      "path": ".impeccable/review/desktop.png",
+      "width": 1512,
+      "height": 900,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "6ff4ef5a4f4fe119634dcbdd9b8c2386eba34b41ee0587e30fb35042554e37f6"
+    },
+    {
+      "path": ".impeccable/review/drone-envelope.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "2a51c951d56794bb2f728cac01568db2a7ae0f24cbe31a40b3693c90c2b5f24d"
+    },
+    {
+      "path": ".impeccable/review/learning.png",
+      "width": 1274,
+      "height": 2587,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "3252ea5a4611f4bba0135d8f779faff85e8f6e7c0c85b8fd8b548c75aa36c701"
+    },
+    {
+      "path": ".impeccable/review/measurement.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "ec95a221939643bfb6dbfcfd10fd74cdb15f3f7bfab6d0e16b4534df3e4565c4"
+    },
+    {
+      "path": ".impeccable/review/mobile.png",
+      "width": 384,
+      "height": 2079,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "b5ad359e0f89c486b70197371cc09e6afa2fc6fef72fe09f5d72c27af45a0aff"
+    },
+    {
+      "path": ".impeccable/review/payload-detail.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "1603ce916b51f2c6e7830b1dc222949bcce8fe0ad246ec34969aa239b399ee12"
+    },
+    {
+      "path": ".impeccable/review/user-1280.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "cbfcd784cc346378d23b20bd77fb63642a186ad8725c57d7fff645cf9d5de8b7"
+    },
+    {
+      "path": ".impeccable/review/vehicle-detail.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "2bd118a413c9291f8f995a6bb04dd03bfab787816a68b6a9a59359da146b708c"
+    },
+    {
+      "path": ".impeccable/review/workcell.png",
+      "width": 1274,
+      "height": 830,
+      "nativeCaptureEncoding": "JPEG",
+      "shippingEncoding": "PNG",
+      "sha256": "2385cbb26a058f0c78c48707f06e4e363e24bc15474add115782ec110d6ed1c9"
+    }
+  ]
+}

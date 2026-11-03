@@ -1,0 +1,90 @@
+
+> relverify3d@4.0.0 test
+> node --loader ./tests/local-three-loader.mjs --test tests/*.test.mjs
+
+(node:47555) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+▶ full-stack security, persistence, assets and actual worker experiment
+  ✔ origin and CSRF protections (1.613ms)
+  ✔ registration is closed outside administrator control (0.746875ms)
+  ✔ configuration validation (7.292292ms)
+  ✔ uploads reject false formats and preserve hashes (8.224541ms)
+  ✔ real worker computes reproducible experiment and export (109.450916ms)
+  ✔ role isolation and revocation (144.692375ms)
+  ✔ relation verification persists actual server evidence (12.1405ms)
+  ✔ catalog evidence and audit persist (3.033542ms)
+  ✔ project deletion cascades stored records (2.129792ms)
+  ✔ example research creates real queued jobs once per account (3.867ms)
+  ✔ local password recovery revokes sessions and accepts the replacement (11157.583ms)
+✔ full-stack security, persistence, assets and actual worker experiment (12429.706333ms)
+(node:47556) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Chinese relation parser identifies target and both anchors (0.895958ms)
+✔ English and Chinese proximity agree (0.322125ms)
+✔ Unsupported relation inputs receive useful validation (0.075541ms)
+✔ Between excludes degenerate anchors and outer points (0.09425ms)
+✔ Actual target swap changes geometric truth (0.35625ms)
+✔ No fresh observations cannot yield a verified result (0.827584ms)
+✔ Planner decisions use the same belief regardless of hidden changes (3.3175ms)
+✔ Simulated occlusion decreases target visibility (0.15875ms)
+✔ Observation writes only objects admitted by the sensor (1.884167ms)
+✔ Budget and view uniqueness are enforced (0.659625ms)
+✔ Anchor changes are found as new observed evidence (5.485833ms)
+✔ Removed known target never gets a false fresh confirmation (4.112417ms)
+✔ Multiple matches remain ambiguous rather than arbitrary certainty (0.396125ms)
+✔ Scene JSON rejects invalid bounds and duplicate identities (0.492166ms)
+✔ Seeded experiments repeat identical episode predictions (25.578083ms)
+✔ CSV escapes quoted strings and preserves unicode (0.152708ms)
+✔ Minimal imported scenes survive all preset changes (0.172833ms)
+(node:47557) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ binary heap preserves priority for 1000 shuffled entries (0.814708ms)
+✔ A* finds detour and every returned segment passes continuous envelope checks (6.826417ms)
+✔ blocked task returns readable failure (0.14775ms)
+✔ full obstacle wall has no corner-cutting escape (2.790667ms)
+✔ swept checks catch tunneling across a small obstacle (0.160875ms)
+✔ drone clearance handles height and overhead detour (3.238375ms)
+✔ four-axis analytic inverse and forward agree on all authored targets (0.173792ms)
+✔ bicycle straight and bounded steering produce finite consistent poses (0.375708ms)
+✔ pause prevents state advancement and fixed dt clamps oversized requests (0.560708ms)
+✔ static robot mission finishes while maintaining envelope and acceleration (0.843916ms)
+✔ arm mission reaches every target through deterministic kinematic interpolation (1.2595ms)
+✔ training maps do not leak across split IDs and weights are finite (5.883708ms)
+✔ exact bicycle arc is invariant to integration step subdivision (0.117792ms)
+✔ dynamic actors are checked during stationary as well as moving steps (0.117917ms)
+✔ default moving-obstacle warehouse completes with no observed overlap (89.894125ms)
+(node:47558) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Held–Karp matches exhaustive open-route optimum and keeps all goals (2.166583ms)
+✔ unsupported heading-dependent car and ordered arm return explicit scope (0.127959ms)
+✔ unreachable geometry is reported instead of inventing a finite cost (0.205666ms)
+✔ analytic segment clearance catches a sub-sample corner violation (0.849459ms)
+✔ warehouse seed 1003 finishes safely instead of repeating the same corner replan (87.37125ms)
+(node:47559) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ replay reports the recorded per-frame distance, progress and events (1.490291ms)
+✔ legacy replay derives sampled distance and clearly identifies its source (0.092167ms)
+(node:47560) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ actual renderer obstacle meshes stay inside their declared planner AABBs (25.735917ms)
+✔ all drone renderer vertices including rotating propellers fit the spherical navigation proxy (13.488ms)
+(node:47561) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 3D metrology includes height, known 3-4-12 triangle and consistent AABB dimensions (1.085ms)
+✔ displayed nearest-envelope distance matches conservative planner in all navigation domains (0.735459ms)
+✔ arm stages move the real payload, pause freezes it, release remains at T2 and checks remain unmodelled (3.510416ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12504.75825

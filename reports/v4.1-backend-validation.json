@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-02",
+  "version": "4.1.0",
+  "scope": "backend workflow and job lifecycle",
+  "changes": [
+    "server-side filtered experiment pagination",
+    "lightweight project experiment summaries",
+    "authorized scenario deep links",
+    "atomic matched-configuration strategy batches",
+    "effective project permissions",
+    "ground-plane target validation",
+    "recoverable example import",
+    "single terminal job transition",
+    "run geometry and engine SHA-256 provenance",
+    "SQLite busy_timeout for competing local writers"
+  ],
+  "verification": {
+    "queueTestsPassed": 3,
+    "researchApiTestsPassed": 8,
+    "existingApiTestsPassed": 12,
+    "existingLocalTestEntryTestsPassed": 1,
+    "totalPassed": 24,
+    "failed": 0,
+    "command": "./runtime/node --test --test-concurrency=1 tests/research-api.test.mjs tests/queue.test.mjs tests/api.test.mjs tests/test-entry.test.mjs"
+  },
+  "observedRegressionAndRepair": {
+    "before": "Original password-recovery test intermittently reported database is locked while example workers persisted results.",
+    "repair": "All shared SQLite connections use PRAGMA busy_timeout=5000.",
+    "evidence": "A test holds BEGIN IMMEDIATE for 250ms in an independent process; concurrent authenticated project update waits and succeeds. Existing password-recovery, session revocation and login test also passes."
+  },
+  "privacy": "All API tests use fresh temporary databases. No production storage was accessed or modified."
+}

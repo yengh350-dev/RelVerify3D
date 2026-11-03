@@ -1,0 +1,97 @@
+{
+  "captures": [
+    {
+      "path": ".impeccable/review/arm.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-08T00:45:08.683543+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/barn.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:28:16.594931+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/campus-follow.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:27:57.135219+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/campus.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:27:56.732539+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/desktop.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:27:56.124177+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/experiments.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T16:57:40.091275+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/learning.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:28:17.811101+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/mobile-arm.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-08T00:45:09.893860+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/mobile-learning.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:28:18.903166+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/mobile.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:28:20.956038+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/solar.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:27:58.045762+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/splats.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T16:44:57.558304+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    },
+    {
+      "path": ".impeccable/review/user-1280.png",
+      "width": 65536,
+      "height": 4292542531,
+      "savedAt": "2026-10-07T20:27:54.651036+08:00",
+      "origin": "Actual browser screenshot; original pixels preserved"
+    }
+  ],
+  "temporaryViewportOverridesReset": true,
+  "note": "Legacy strategy and splat captures are preserved; mission and learning captures reflect v2. Full-page PNG height may exceed the viewport height."
+}

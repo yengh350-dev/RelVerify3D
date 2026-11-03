@@ -1,0 +1,84 @@
+PASS empty workspace → configure → inline project creation → saved snapshot
+PASS unsaved draft survives refresh; save updates instead of duplicating
+PASS save as creates exactly one separate scenario
+PASS strategy batch completes; valid comparison and evidence download
+PASS replay → navigation → editable workspace; no stale replay state
+PASS copy run → edit → refresh preserves new draft
+PASS different-condition comparison explicitly refuses ranking
+PASS test space settings contains no password-change trap
+PASS coordinate editing rejects out-of-bounds positions and locks ground height
+FAIL office and warehouse default relation queries execute and persist locator.selectOption: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByLabel('语义场景', { exact: true })[22m
+
+FAIL overview shows saved tasks and recent results locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.research-project-name').getByText('工作流验收项目', { exact: true }) to be visible[22m
+
+PASS mobile overview fits viewport and keeps navigation usable
+PASS mobile simulation fits viewport and keeps navigation usable
+PASS mobile comparison fits viewport and keeps navigation usable
+{
+  "checks": [
+    {
+      "name": "empty workspace → configure → inline project creation → saved snapshot",
+      "pass": true
+    },
+    {
+      "name": "unsaved draft survives refresh; save updates instead of duplicating",
+      "pass": true
+    },
+    {
+      "name": "save as creates exactly one separate scenario",
+      "pass": true
+    },
+    {
+      "name": "strategy batch completes; valid comparison and evidence download",
+      "pass": true
+    },
+    {
+      "name": "replay → navigation → editable workspace; no stale replay state",
+      "pass": true
+    },
+    {
+      "name": "copy run → edit → refresh preserves new draft",
+      "pass": true
+    },
+    {
+      "name": "different-condition comparison explicitly refuses ranking",
+      "pass": true
+    },
+    {
+      "name": "test space settings contains no password-change trap",
+      "pass": true
+    },
+    {
+      "name": "coordinate editing rejects out-of-bounds positions and locks ground height",
+      "pass": true
+    },
+    {
+      "name": "office and warehouse default relation queries execute and persist",
+      "pass": false,
+      "error": "locator.selectOption: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('语义场景', { exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "overview shows saved tasks and recent results",
+      "pass": false,
+      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.research-project-name').getByText('工作流验收项目', { exact: true }) to be visible\u001b[22m\n"
+    },
+    {
+      "name": "mobile overview fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile simulation fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile comparison fits viewport and keeps navigation usable",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": []
+}

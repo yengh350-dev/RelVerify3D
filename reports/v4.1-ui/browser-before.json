@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-02T12:02:51.438Z",
+  "checks": [
+    {
+      "name": "empty workspace → configure → inline project creation → saved snapshot",
+      "pass": true
+    },
+    {
+      "name": "unsaved draft survives refresh; save updates instead of duplicating",
+      "pass": true
+    },
+    {
+      "name": "save as creates exactly one separate scenario",
+      "pass": true
+    },
+    {
+      "name": "strategy batch completes; valid comparison and evidence download",
+      "pass": true
+    },
+    {
+      "name": "replay → navigation → editable workspace; no stale replay state",
+      "pass": true
+    },
+    {
+      "name": "copy run → edit → refresh preserves new draft",
+      "pass": true
+    },
+    {
+      "name": "different-condition comparison explicitly refuses ranking",
+      "pass": true
+    },
+    {
+      "name": "test space settings contains no password-change trap",
+      "pass": true
+    },
+    {
+      "name": "overview shows saved tasks and recent results",
+      "pass": false,
+      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('工作流验收项目', { exact: true }).first() to be visible\u001b[22m\n\u001b[2m    34 × locator resolved to hidden <option value=\"b879caa6-1f97-421a-a830-202856cbd12f\">工作流验收项目</option>\u001b[22m\n"
+    },
+    {
+      "name": "mobile overview fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile simulation fits viewport and keeps navigation usable",
+      "pass": true
+    },
+    {
+      "name": "mobile comparison fits viewport and keeps navigation usable",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": []
+}

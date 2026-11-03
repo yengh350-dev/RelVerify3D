@@ -1,0 +1,166 @@
+{
+  "schema": "relverify3d.scene.v1",
+  "name": "日光客厅",
+  "kind": "living",
+  "room": {
+    "width": 8,
+    "depth": 8
+  },
+  "objects": [
+    {
+      "id": "sofa-1",
+      "category": "sofa",
+      "label": "沙发",
+      "pos": [
+        -2,
+        -1.55
+      ],
+      "size": [
+        2.05,
+        0.87,
+        1.02
+      ],
+      "color": "#8caa9e",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "shelf-1",
+      "category": "shelf",
+      "label": "书柜",
+      "pos": [
+        2.3,
+        -1.7
+      ],
+      "size": [
+        1.15,
+        1.88,
+        0.48
+      ],
+      "color": "#bfa886",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "chair-a",
+      "category": "chair",
+      "label": "椅子 A",
+      "pos": [
+        0.25,
+        -1.5
+      ],
+      "size": [
+        0.72,
+        0.95,
+        0.74
+      ],
+      "color": "#d79e69",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "chair-b",
+      "category": "chair",
+      "label": "椅子 B",
+      "pos": [
+        1.6,
+        1.55
+      ],
+      "size": [
+        0.72,
+        0.95,
+        0.74
+      ],
+      "color": "#7199b1",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "table-1",
+      "category": "table",
+      "label": "茶几",
+      "pos": [
+        -1.05,
+        0.48
+      ],
+      "size": [
+        1.5,
+        0.43,
+        0.82
+      ],
+      "color": "#c8b197",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "plant-1",
+      "category": "plant",
+      "label": "绿植",
+      "pos": [
+        -2.8,
+        1.9
+      ],
+      "size": [
+        0.65,
+        1.18,
+        0.65
+      ],
+      "color": "#769783",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "lamp-1",
+      "category": "lamp",
+      "label": "落地灯",
+      "pos": [
+        2.8,
+        0.05
+      ],
+      "size": [
+        0.38,
+        1.65,
+        0.38
+      ],
+      "color": "#c2ad78",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "cabinet-1",
+      "category": "cabinet",
+      "label": "储物柜",
+      "pos": [
+        -2.45,
+        -3.1
+      ],
+      "size": [
+        1.5,
+        0.9,
+        0.42
+      ],
+      "color": "#d4c1a4",
+      "rotation": 0,
+      "present": true
+    },
+    {
+      "id": "bench-1",
+      "category": "bench",
+      "label": "长凳",
+      "pos": [
+        0.05,
+        2.9
+      ],
+      "size": [
+        1.35,
+        0.47,
+        0.5
+      ],
+      "color": "#9b8972",
+      "rotation": 0,
+      "present": true
+    }
+  ],
+  "provenance": "controlled-synthetic",
+  "version": 1
+}

@@ -1,0 +1,52 @@
+{
+  "version": "4.2.0",
+  "date": "2026-11-02",
+  "scope": "Detailed authored industrial environments, versioned planning layouts and inspection interactions",
+  "automatedTests": {
+    "passed": 95,
+    "failed": 0,
+    "skipped": 0,
+    "log": "v4.2-full-test.log"
+  },
+  "typeScript": "passed",
+  "productionBuild": "passed",
+  "browser": {
+    "desktop": [
+      "warehouse overview/onsite/cutaway/fullscreen",
+      "factory overview/onsite/cutaway/fullscreen",
+      "legacy factory retains original four collision obstacles",
+      "workcell eave and unchanged configuration",
+      "focused canvas WASD in both industrial domains"
+    ],
+    "mobile": "390px viewport, no horizontal page overflow, compact T1–T5 labels, projected industrial context corners within NDC ±0.9",
+    "reports": [
+      "v4.2-ui/round2/browser-report.json",
+      "v4.2-ui/round2/targeted-confirmation.json",
+      "v4.2-ui/round2/mobile-framing-confirmation.json"
+    ],
+    "executionNote": "The second batch timed out navigating its last page under headless software rendering. A fresh isolated context completed the mobile check. Reviewer-directed framing confirmations resolved desktop and mobile clipping; original failed navigation record is retained.",
+    "unhandledPageOrResourceErrors": 0,
+    "gpuPerformanceClaim": false
+  },
+  "detector": {
+    "runs": 1,
+    "advisoryCount": 6,
+    "criticalCount": 0,
+    "resolution": "Local UI type/color roles and 3D-only surface colors documented; not expanded into a new visual redesign."
+  },
+  "industrialExecution": {
+    "recordCount": 4,
+    "report": "v4.2-industrial-execution.json",
+    "engineSHA256": "db97783931aa59aa8da800248ff2da7021a00814180c7f170c390463a0f187ca",
+    "description": "Actual deterministic simulations: warehouse/factory robot with dynamic personnel and drone with static obstacles, five goals each."
+  },
+  "review": "v4.2-visual-review.md",
+  "limits": [
+    "Authored parametric scene, not a facility scan or calibrated physical twin",
+    "AABB planning envelopes; industrial details stay inside envelopes",
+    "Building and yard context outside navigation domain; overhead services above flight limit",
+    "Arm cell contact/self-collision remains unmodelled",
+    "No real sensor noise, friction, wheel slip, payload dynamics or hardware control",
+    "Headless SwiftShader checks do not establish real-device rendering FPS"
+  ]
+}

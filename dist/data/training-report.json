@@ -1,0 +1,330 @@
+{
+  "dataset": "BARN projected synthetic navigation maps",
+  "date": "2026-10-07",
+  "seed": 20261007,
+  "architecture": [
+    12,
+    32,
+    16,
+    1
+  ],
+  "epochs": 400,
+  "selectedEpoch": 274,
+  "label": "8-neighbor Dijkstra distance on conservatively inflated occupancy; no corner cutting",
+  "task": "predict navigation distance, not collision avoidance or robot success",
+  "features": [
+    "sx/w",
+    "sz/h",
+    "gx/w",
+    "gz/h",
+    "abs(dx)/w",
+    "abs(dz)/h",
+    "euclidean/map diagonal",
+    "global occupancy",
+    "line occupancy",
+    "bounding-box occupancy",
+    "start local occupancy",
+    "goal local occupancy"
+  ],
+  "splits": {
+    "train": [
+      30,
+      75,
+      115,
+      170,
+      0,
+      60,
+      125,
+      105,
+      65,
+      40,
+      140,
+      85,
+      240,
+      50,
+      295,
+      220,
+      55,
+      230,
+      205,
+      165,
+      225,
+      15,
+      145,
+      120,
+      275,
+      150,
+      100,
+      260,
+      45,
+      35,
+      250,
+      190,
+      70,
+      180,
+      90,
+      25,
+      290,
+      265,
+      135,
+      270
+    ],
+    "validation": [
+      285,
+      5,
+      110,
+      280,
+      10,
+      175,
+      245,
+      80,
+      185,
+      200
+    ],
+    "test": [
+      155,
+      130,
+      235,
+      20,
+      215,
+      255,
+      195,
+      95,
+      210,
+      160
+    ]
+  },
+  "counts": {
+    "train": 4764,
+    "validation": 1188,
+    "test": 1194
+  },
+  "curves": [
+    {
+      "epoch": 1,
+      "trainMAE": 0.25372422645029863,
+      "validationMAE": 0.26899977185370405
+    },
+    {
+      "epoch": 10,
+      "trainMAE": 0.19559039220796423,
+      "validationMAE": 0.20318709863946133
+    },
+    {
+      "epoch": 20,
+      "trainMAE": 0.1625755621647791,
+      "validationMAE": 0.17275153821616374
+    },
+    {
+      "epoch": 30,
+      "trainMAE": 0.1509343509366417,
+      "validationMAE": 0.16226798355955574
+    },
+    {
+      "epoch": 40,
+      "trainMAE": 0.143836598826828,
+      "validationMAE": 0.15473234070508668
+    },
+    {
+      "epoch": 50,
+      "trainMAE": 0.14160805326209217,
+      "validationMAE": 0.15333555555244882
+    },
+    {
+      "epoch": 60,
+      "trainMAE": 0.138419701766748,
+      "validationMAE": 0.15094456753178037
+    },
+    {
+      "epoch": 70,
+      "trainMAE": 0.13592957018500618,
+      "validationMAE": 0.14871375053754243
+    },
+    {
+      "epoch": 80,
+      "trainMAE": 0.13383714322540208,
+      "validationMAE": 0.14805198318530574
+    },
+    {
+      "epoch": 90,
+      "trainMAE": 0.13203342554748693,
+      "validationMAE": 0.1471279815586237
+    },
+    {
+      "epoch": 100,
+      "trainMAE": 0.1305916756095065,
+      "validationMAE": 0.14756841832118706
+    },
+    {
+      "epoch": 110,
+      "trainMAE": 0.12906725238858074,
+      "validationMAE": 0.14791684767218174
+    },
+    {
+      "epoch": 120,
+      "trainMAE": 0.12797421749009863,
+      "validationMAE": 0.14814810764475927
+    },
+    {
+      "epoch": 130,
+      "trainMAE": 0.12720704912367495,
+      "validationMAE": 0.14849424291680963
+    },
+    {
+      "epoch": 140,
+      "trainMAE": 0.12661196655623475,
+      "validationMAE": 0.14848571187391837
+    },
+    {
+      "epoch": 150,
+      "trainMAE": 0.12616769362242367,
+      "validationMAE": 0.1484471598432934
+    },
+    {
+      "epoch": 160,
+      "trainMAE": 0.12570404608906655,
+      "validationMAE": 0.1484385515134754
+    },
+    {
+      "epoch": 170,
+      "trainMAE": 0.1252560211151959,
+      "validationMAE": 0.14849665536431791
+    },
+    {
+      "epoch": 180,
+      "trainMAE": 0.12483277051031554,
+      "validationMAE": 0.14851305772869222
+    },
+    {
+      "epoch": 190,
+      "trainMAE": 0.12445868950686194,
+      "validationMAE": 0.14856333214498652
+    },
+    {
+      "epoch": 200,
+      "trainMAE": 0.12404344188960356,
+      "validationMAE": 0.14846828983281998
+    },
+    {
+      "epoch": 210,
+      "trainMAE": 0.123615396915556,
+      "validationMAE": 0.14826946604528787
+    },
+    {
+      "epoch": 220,
+      "trainMAE": 0.12317678654169711,
+      "validationMAE": 0.14815954341318346
+    },
+    {
+      "epoch": 230,
+      "trainMAE": 0.12240930031921969,
+      "validationMAE": 0.14760777513758483
+    },
+    {
+      "epoch": 240,
+      "trainMAE": 0.12207662604054692,
+      "validationMAE": 0.1476504419390842
+    },
+    {
+      "epoch": 250,
+      "trainMAE": 0.12160140277235143,
+      "validationMAE": 0.14750849751595888
+    },
+    {
+      "epoch": 260,
+      "trainMAE": 0.12178483390598799,
+      "validationMAE": 0.14816095230734422
+    },
+    {
+      "epoch": 270,
+      "trainMAE": 0.1206606282709837,
+      "validationMAE": 0.14730955982591268
+    },
+    {
+      "epoch": 280,
+      "trainMAE": 0.12088785676251294,
+      "validationMAE": 0.14804122407054507
+    },
+    {
+      "epoch": 290,
+      "trainMAE": 0.12158733299673588,
+      "validationMAE": 0.14925118923297007
+    },
+    {
+      "epoch": 300,
+      "trainMAE": 0.11983375624922235,
+      "validationMAE": 0.14741469741862936
+    },
+    {
+      "epoch": 310,
+      "trainMAE": 0.12223683784858064,
+      "validationMAE": 0.15080296832619314
+    },
+    {
+      "epoch": 320,
+      "trainMAE": 0.11988154924133183,
+      "validationMAE": 0.14853773216776153
+    },
+    {
+      "epoch": 330,
+      "trainMAE": 0.12194105448824784,
+      "validationMAE": 0.15158189093815952
+    },
+    {
+      "epoch": 340,
+      "trainMAE": 0.1199472711591339,
+      "validationMAE": 0.14966943063275248
+    },
+    {
+      "epoch": 350,
+      "trainMAE": 0.11950578017521432,
+      "validationMAE": 0.14932800200388677
+    },
+    {
+      "epoch": 360,
+      "trainMAE": 0.12156170300052367,
+      "validationMAE": 0.15295849735735123
+    },
+    {
+      "epoch": 370,
+      "trainMAE": 0.1198394934497771,
+      "validationMAE": 0.15122795616149584
+    },
+    {
+      "epoch": 380,
+      "trainMAE": 0.1196485064226008,
+      "validationMAE": 0.15028969544849927
+    },
+    {
+      "epoch": 390,
+      "trainMAE": 0.1190633797855163,
+      "validationMAE": 0.15116176347083854
+    },
+    {
+      "epoch": 400,
+      "trainMAE": 0.11932533216469828,
+      "validationMAE": 0.15220206559115093
+    }
+  ],
+  "metrics": {
+    "train": {
+      "modelMAE_m": 0.12031318228939483,
+      "euclideanMAE_m": 0.31555790087145974
+    },
+    "validation": {
+      "modelMAE_m": 0.1470262270311374,
+      "euclideanMAE_m": 0.3194996086617681
+    },
+    "test": {
+      "modelMAE_m": 0.14041540029005695,
+      "euclideanMAE_m": 0.3075929571989724
+    }
+  },
+  "trainingSeconds": 0.5824389457702637,
+  "scope": "Held-out map identities, same synthetic BARN distribution. No trained perception, hardware control, aerodynamic or contact physics.",
+  "testMapPairedImprovementCI_m": [
+    0.13592504435252167,
+    0.19997881629696349
+  ],
+  "testMapPairedImprovement_m": 0.167674776325313
+}

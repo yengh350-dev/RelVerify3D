@@ -1,0 +1,955 @@
+{
+  "schema": "relverify3d.bundle.v1",
+  "memory": {
+    "schema": "relverify3d.scene.v1",
+    "name": "日光客厅",
+    "kind": "living",
+    "room": {
+      "width": 8,
+      "depth": 8
+    },
+    "objects": [
+      {
+        "id": "sofa-1",
+        "category": "sofa",
+        "label": "沙发",
+        "pos": [
+          -2,
+          -1.55
+        ],
+        "size": [
+          2.05,
+          0.87,
+          1.02
+        ],
+        "color": "#8caa9e",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "shelf-1",
+        "category": "shelf",
+        "label": "书柜",
+        "pos": [
+          2.3,
+          -1.7
+        ],
+        "size": [
+          1.15,
+          1.88,
+          0.48
+        ],
+        "color": "#bfa886",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "chair-a",
+        "category": "chair",
+        "label": "椅子 A",
+        "pos": [
+          0.25,
+          -1.5
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#d79e69",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "chair-b",
+        "category": "chair",
+        "label": "椅子 B",
+        "pos": [
+          1.6,
+          1.55
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#7199b1",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "table-1",
+        "category": "table",
+        "label": "茶几",
+        "pos": [
+          -1.05,
+          0.48
+        ],
+        "size": [
+          1.5,
+          0.43,
+          0.82
+        ],
+        "color": "#c8b197",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "plant-1",
+        "category": "plant",
+        "label": "绿植",
+        "pos": [
+          -2.8,
+          1.9
+        ],
+        "size": [
+          0.65,
+          1.18,
+          0.65
+        ],
+        "color": "#769783",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "lamp-1",
+        "category": "lamp",
+        "label": "落地灯",
+        "pos": [
+          2.8,
+          0.05
+        ],
+        "size": [
+          0.38,
+          1.65,
+          0.38
+        ],
+        "color": "#c2ad78",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "cabinet-1",
+        "category": "cabinet",
+        "label": "储物柜",
+        "pos": [
+          -2.45,
+          -3.1
+        ],
+        "size": [
+          1.5,
+          0.9,
+          0.42
+        ],
+        "color": "#d4c1a4",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "bench-1",
+        "category": "bench",
+        "label": "长凳",
+        "pos": [
+          0.05,
+          2.9
+        ],
+        "size": [
+          1.35,
+          0.47,
+          0.5
+        ],
+        "color": "#9b8972",
+        "rotation": 0,
+        "present": true
+      }
+    ],
+    "provenance": "controlled-synthetic",
+    "version": 1
+  },
+  "world": {
+    "schema": "relverify3d.scene.v1",
+    "name": "日光客厅",
+    "kind": "living",
+    "room": {
+      "width": 8,
+      "depth": 8
+    },
+    "objects": [
+      {
+        "id": "sofa-1",
+        "category": "sofa",
+        "label": "沙发",
+        "pos": [
+          -2,
+          -1.55
+        ],
+        "size": [
+          2.05,
+          0.87,
+          1.02
+        ],
+        "color": "#8caa9e",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "shelf-1",
+        "category": "shelf",
+        "label": "书柜",
+        "pos": [
+          2.3,
+          -1.7
+        ],
+        "size": [
+          1.15,
+          1.88,
+          0.48
+        ],
+        "color": "#bfa886",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "chair-a",
+        "category": "chair",
+        "label": "椅子 A",
+        "pos": [
+          -1.05,
+          2
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#d79e69",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "chair-b",
+        "category": "chair",
+        "label": "椅子 B",
+        "pos": [
+          0.25,
+          -1.5
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#7199b1",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "table-1",
+        "category": "table",
+        "label": "茶几",
+        "pos": [
+          -1.05,
+          0.48
+        ],
+        "size": [
+          1.5,
+          0.43,
+          0.82
+        ],
+        "color": "#c8b197",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "plant-1",
+        "category": "plant",
+        "label": "绿植",
+        "pos": [
+          -2.8,
+          1.9
+        ],
+        "size": [
+          0.65,
+          1.18,
+          0.65
+        ],
+        "color": "#769783",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "lamp-1",
+        "category": "lamp",
+        "label": "落地灯",
+        "pos": [
+          2.8,
+          0.05
+        ],
+        "size": [
+          0.38,
+          1.65,
+          0.38
+        ],
+        "color": "#c2ad78",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "cabinet-1",
+        "category": "cabinet",
+        "label": "储物柜",
+        "pos": [
+          -2.45,
+          -3.1
+        ],
+        "size": [
+          1.5,
+          0.9,
+          0.42
+        ],
+        "color": "#d4c1a4",
+        "rotation": 0,
+        "present": true
+      },
+      {
+        "id": "bench-1",
+        "category": "bench",
+        "label": "长凳",
+        "pos": [
+          0.05,
+          2.9
+        ],
+        "size": [
+          1.35,
+          0.47,
+          0.5
+        ],
+        "color": "#9b8972",
+        "rotation": 0,
+        "present": true
+      }
+    ],
+    "provenance": "controlled-synthetic",
+    "version": 2
+  },
+  "run": {
+    "schema": "relverify3d.run.v1",
+    "version": "1.0.0",
+    "query": {
+      "text": "找沙发和书柜之间的椅子",
+      "target": "chair",
+      "relation": "between",
+      "anchors": [
+        "sofa",
+        "shelf"
+      ],
+      "frame": "world-XZ",
+      "description": "椅子 · 位于两者之间 · 沙发 / 书柜"
+    },
+    "strategy": "joint",
+    "budget": 4,
+    "seed": 2026,
+    "steps": [
+      {
+        "index": 1,
+        "viewId": "V07",
+        "view": {
+          "id": "V07",
+          "name": "西北斜视",
+          "pos": [
+            -3.4,
+            -2.7
+          ],
+          "look": [
+            0.5,
+            0.2
+          ]
+        },
+        "observations": [
+          {
+            "id": "sofa-1",
+            "category": "sofa",
+            "label": "沙发",
+            "pos": [
+              -2,
+              -1.55
+            ],
+            "size": [
+              2.05,
+              0.87,
+              1.02
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "shelf-1",
+            "category": "shelf",
+            "label": "书柜",
+            "pos": [
+              2.3,
+              -1.7
+            ],
+            "size": [
+              1.15,
+              1.88,
+              0.48
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "chair-a",
+            "category": "chair",
+            "label": "椅子 A",
+            "pos": [
+              -1.05,
+              2
+            ],
+            "size": [
+              0.72,
+              0.95,
+              0.74
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "chair-b",
+            "category": "chair",
+            "label": "椅子 B",
+            "pos": [
+              0.25,
+              -1.5
+            ],
+            "size": [
+              0.72,
+              0.95,
+              0.74
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "table-1",
+            "category": "table",
+            "label": "茶几",
+            "pos": [
+              -1.05,
+              0.48
+            ],
+            "size": [
+              1.5,
+              0.43,
+              0.82
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "lamp-1",
+            "category": "lamp",
+            "label": "落地灯",
+            "pos": [
+              2.8,
+              0.05
+            ],
+            "size": [
+              0.38,
+              1.65,
+              0.38
+            ],
+            "fraction": 1,
+            "step": 1,
+            "viewId": "V07"
+          },
+          {
+            "id": "bench-1",
+            "category": "bench",
+            "label": "长凳",
+            "pos": [
+              0.05,
+              2.9
+            ],
+            "size": [
+              1.35,
+              0.47,
+              0.5
+            ],
+            "fraction": 0.42857142857142855,
+            "step": 1,
+            "viewId": "V07"
+          }
+        ],
+        "observedIds": [
+          "sofa-1",
+          "shelf-1",
+          "chair-a",
+          "chair-b",
+          "table-1",
+          "lamp-1",
+          "bench-1"
+        ],
+        "changes": [
+          {
+            "id": "chair-a",
+            "label": "椅子 A",
+            "from": [
+              0.25,
+              -1.5
+            ],
+            "to": [
+              -1.05,
+              2
+            ]
+          },
+          {
+            "id": "chair-b",
+            "label": "椅子 B",
+            "from": [
+              1.6,
+              1.55
+            ],
+            "to": [
+              0.25,
+              -1.5
+            ]
+          }
+        ],
+        "reason": "沙发、书柜、椅子 A、椅子 B",
+        "score": 16.383223304703364,
+        "expectedGain": 4.7,
+        "beliefs": [
+          {
+            "id": "sofa-1",
+            "category": "sofa",
+            "label": "沙发",
+            "pos": [
+              -2,
+              -1.55
+            ],
+            "size": [
+              2.05,
+              0.87,
+              1.02
+            ],
+            "color": "#8caa9e",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "shelf-1",
+            "category": "shelf",
+            "label": "书柜",
+            "pos": [
+              2.3,
+              -1.7
+            ],
+            "size": [
+              1.15,
+              1.88,
+              0.48
+            ],
+            "color": "#bfa886",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "chair-a",
+            "category": "chair",
+            "label": "椅子 A",
+            "pos": [
+              -1.05,
+              2
+            ],
+            "size": [
+              0.72,
+              0.95,
+              0.74
+            ],
+            "color": "#d79e69",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "chair-b",
+            "category": "chair",
+            "label": "椅子 B",
+            "pos": [
+              0.25,
+              -1.5
+            ],
+            "size": [
+              0.72,
+              0.95,
+              0.74
+            ],
+            "color": "#7199b1",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "table-1",
+            "category": "table",
+            "label": "茶几",
+            "pos": [
+              -1.05,
+              0.48
+            ],
+            "size": [
+              1.5,
+              0.43,
+              0.82
+            ],
+            "color": "#c8b197",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "plant-1",
+            "category": "plant",
+            "label": "绿植",
+            "pos": [
+              -2.8,
+              1.9
+            ],
+            "size": [
+              0.65,
+              1.18,
+              0.65
+            ],
+            "color": "#769783",
+            "rotation": 0,
+            "present": true,
+            "status": "memory",
+            "lastSeen": 0
+          },
+          {
+            "id": "lamp-1",
+            "category": "lamp",
+            "label": "落地灯",
+            "pos": [
+              2.8,
+              0.05
+            ],
+            "size": [
+              0.38,
+              1.65,
+              0.38
+            ],
+            "color": "#c2ad78",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 1
+          },
+          {
+            "id": "cabinet-1",
+            "category": "cabinet",
+            "label": "储物柜",
+            "pos": [
+              -2.45,
+              -3.1
+            ],
+            "size": [
+              1.5,
+              0.9,
+              0.42
+            ],
+            "color": "#d4c1a4",
+            "rotation": 0,
+            "present": true,
+            "status": "memory",
+            "lastSeen": 0
+          },
+          {
+            "id": "bench-1",
+            "category": "bench",
+            "label": "长凳",
+            "pos": [
+              0.05,
+              2.9
+            ],
+            "size": [
+              1.35,
+              0.47,
+              0.5
+            ],
+            "color": "#9b8972",
+            "rotation": 0,
+            "present": true,
+            "status": "seen",
+            "lastSeen": 1,
+            "viewId": "V07",
+            "fraction": 0.42857142857142855
+          }
+        ]
+      }
+    ],
+    "used": [
+      "V07"
+    ],
+    "beliefs": [
+      {
+        "id": "sofa-1",
+        "category": "sofa",
+        "label": "沙发",
+        "pos": [
+          -2,
+          -1.55
+        ],
+        "size": [
+          2.05,
+          0.87,
+          1.02
+        ],
+        "color": "#8caa9e",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "shelf-1",
+        "category": "shelf",
+        "label": "书柜",
+        "pos": [
+          2.3,
+          -1.7
+        ],
+        "size": [
+          1.15,
+          1.88,
+          0.48
+        ],
+        "color": "#bfa886",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "chair-a",
+        "category": "chair",
+        "label": "椅子 A",
+        "pos": [
+          -1.05,
+          2
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#d79e69",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "chair-b",
+        "category": "chair",
+        "label": "椅子 B",
+        "pos": [
+          0.25,
+          -1.5
+        ],
+        "size": [
+          0.72,
+          0.95,
+          0.74
+        ],
+        "color": "#7199b1",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "table-1",
+        "category": "table",
+        "label": "茶几",
+        "pos": [
+          -1.05,
+          0.48
+        ],
+        "size": [
+          1.5,
+          0.43,
+          0.82
+        ],
+        "color": "#c8b197",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "plant-1",
+        "category": "plant",
+        "label": "绿植",
+        "pos": [
+          -2.8,
+          1.9
+        ],
+        "size": [
+          0.65,
+          1.18,
+          0.65
+        ],
+        "color": "#769783",
+        "rotation": 0,
+        "present": true,
+        "status": "memory",
+        "lastSeen": 0
+      },
+      {
+        "id": "lamp-1",
+        "category": "lamp",
+        "label": "落地灯",
+        "pos": [
+          2.8,
+          0.05
+        ],
+        "size": [
+          0.38,
+          1.65,
+          0.38
+        ],
+        "color": "#c2ad78",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 1
+      },
+      {
+        "id": "cabinet-1",
+        "category": "cabinet",
+        "label": "储物柜",
+        "pos": [
+          -2.45,
+          -3.1
+        ],
+        "size": [
+          1.5,
+          0.9,
+          0.42
+        ],
+        "color": "#d4c1a4",
+        "rotation": 0,
+        "present": true,
+        "status": "memory",
+        "lastSeen": 0
+      },
+      {
+        "id": "bench-1",
+        "category": "bench",
+        "label": "长凳",
+        "pos": [
+          0.05,
+          2.9
+        ],
+        "size": [
+          1.35,
+          0.47,
+          0.5
+        ],
+        "color": "#9b8972",
+        "rotation": 0,
+        "present": true,
+        "status": "seen",
+        "lastSeen": 1,
+        "viewId": "V07",
+        "fraction": 0.42857142857142855
+      }
+    ],
+    "coverage": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "memoryVersion": 1,
+    "status": "finished",
+    "createdAt": "2026-10-07T08:58:10.627Z"
+  },
+  "images": [],
+  "provenance": "Generated through the same engine with seed 2026; synthetic fixture, not a browser download."
+}

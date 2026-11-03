@@ -1,0 +1,2321 @@
+{
+  "schema": 1,
+  "createdAt": "2026-10-08T01:48:26.926Z",
+  "protocol": "24 seeded 4-target cases on one fixed known synthetic warehouse; no dynamic actor; speed 1, margin .12m; 50ms fixed step",
+  "scope": "Held-Karp optimality is only relative to directed planned edge costs. Execution and controller cost are separately measured. One environment is not cross-domain validation.",
+  "summary": {
+    "episodes": 24,
+    "validStatic": 24,
+    "staticGreedyMean_m": 32.56069569447648,
+    "staticOptimalMean_m": 31.62359945509689,
+    "staticImproved": 4,
+    "bothExecutedCompleted": 24,
+    "meanExecutionDifference_m": 0.9155567178978661
+  },
+  "records": [
+    {
+      "seed": 1001,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            3.295971415238455,
+            0.35,
+            7.139440937899053
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -7.227380346972495,
+            0.35,
+            -6.071803757222369
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            2.789861273718998,
+            0.35,
+            0.043015668634325266
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            5.9230015953071415,
+            0.35,
+            7.09169210982509
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "staticGreedyCost_m": 27.072347156218168,
+      "staticOptimalCost_m": 27.072347156218168,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 32.100000000000314,
+        "distance": 27.07378528965151,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12740070021099348,
+        "planningMS": 6.933458999999971,
+        "expanded": 346
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 32.100000000000314,
+        "distance": 27.07378528965151,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12740070021099348,
+        "planningMS": 82.51737499999999,
+        "expanded": 4908
+      }
+    },
+    {
+      "seed": 1002,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -1.3931886723730713,
+            0.35,
+            0.5104011541698128
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            7.983460853341967,
+            0.35,
+            -6.20314696803689
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -10.330092204501852,
+            0.35,
+            4.824651569360867
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -3.8644827471580356,
+            0.35,
+            -2.270478493301198
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T4",
+        "T1",
+        "T2"
+      ],
+      "staticGreedyCost_m": 48.20974412734469,
+      "staticOptimalCost_m": 38.89574370623028,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 53.59999999999909,
+        "distance": 47.78418045136838,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1284451573945684,
+        "planningMS": 18.95470800000004,
+        "expanded": 1182
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 43.94999999999964,
+        "distance": 38.529234954108304,
+        "completed": [
+          "T3",
+          "T4",
+          "T1",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.14934846908630028,
+        "planningMS": 64.37391600000001,
+        "expanded": 3954
+      }
+    },
+    {
+      "seed": 1003,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -3.487767058890313,
+            0.35,
+            -4.131061804946512
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            8.796155590564013,
+            0.35,
+            6.65509432903491
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            0.8495050300844014,
+            0.35,
+            5.494522751541808
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -1.5768617084249854,
+            0.35,
+            7.296923061367124
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T1",
+        "T3",
+        "T4",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T1",
+        "T4",
+        "T3",
+        "T2"
+      ],
+      "staticGreedyCost_m": 32.323141949460044,
+      "staticOptimalCost_m": 30.734073343255346,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 36.500000000000064,
+        "distance": 32.03401883681517,
+        "completed": [
+          "T1",
+          "T3",
+          "T4",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.13171882697761395,
+        "planningMS": 3.144332999999847,
+        "expanded": 188
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 34.95000000000015,
+        "distance": 30.571965706456112,
+        "completed": [
+          "T1",
+          "T4",
+          "T3",
+          "T2"
+        ],
+        "replans": 1,
+        "safetyStops": 1,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1220811010194362,
+        "planningMS": 63.71004199999982,
+        "expanded": 3811
+      }
+    },
+    {
+      "seed": 1004,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            1.1536326706409454,
+            0.35,
+            -7.310598471667618
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            1.2076962059363723,
+            0.35,
+            2.0508356241043657
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -5.206665791105479,
+            0.35,
+            5.866970753995702
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -10.464131203712896,
+            0.35,
+            -2.5190620904322714
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T3",
+        "T2",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T3",
+        "T2",
+        "T1"
+      ],
+      "staticGreedyCost_m": 33.77235331206444,
+      "staticOptimalCost_m": 33.77235331206444,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 36.60000000000006,
+        "distance": 33.565954478772774,
+        "completed": [
+          "T4",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15921373656461174,
+        "planningMS": 4.7506249999999,
+        "expanded": 315
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 36.60000000000006,
+        "distance": 33.565954478772774,
+        "completed": [
+          "T4",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15921373656461174,
+        "planningMS": 44.85633199999995,
+        "expanded": 2716
+      }
+    },
+    {
+      "seed": 1005,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            0.9832320290151983,
+            0.35,
+            1.004280257038772
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -5.278048952808604,
+            0.35,
+            -5.733198170782998
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            9.311338549247012,
+            0.35,
+            -5.794223598204553
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -5.775177113246173,
+            0.35,
+            0.12509992229752243
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T4",
+        "T1",
+        "T3"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T4",
+        "T1",
+        "T3"
+      ],
+      "staticGreedyCost_m": 30.044495386780916,
+      "staticOptimalCost_m": 30.044495386780916,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 34.550000000000175,
+        "distance": 29.773793162311318,
+        "completed": [
+          "T2",
+          "T4",
+          "T1",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15462716837687623,
+        "planningMS": 4.0785829999999805,
+        "expanded": 270
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 34.550000000000175,
+        "distance": 29.773793162311318,
+        "completed": [
+          "T2",
+          "T4",
+          "T1",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15462716837687623,
+        "planningMS": 43.57170799999983,
+        "expanded": 2655
+      }
+    },
+    {
+      "seed": 1006,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            9.088841962628067,
+            0.35,
+            6.991133083356544
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            9.96738776913844,
+            0.35,
+            1.5169082558713853
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -8.512477612355724,
+            0.35,
+            1.2362143420614302
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -7.2254247553646564,
+            0.35,
+            6.621991532156244
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T4",
+        "T1",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T4",
+        "T1",
+        "T2"
+      ],
+      "staticGreedyCost_m": 36.50574736214868,
+      "staticOptimalCost_m": 36.50574736214868,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 38.54999999999995,
+        "distance": 36.35633077678535,
+        "completed": [
+          "T3",
+          "T4",
+          "T1",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1295330350079053,
+        "planningMS": 1.0075829999998405,
+        "expanded": 52
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 38.54999999999995,
+        "distance": 36.35633077678535,
+        "completed": [
+          "T3",
+          "T4",
+          "T1",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1295330350079053,
+        "planningMS": 76.74487499999987,
+        "expanded": 4651
+      }
+    },
+    {
+      "seed": 1007,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -8.4171345687937,
+            0.35,
+            -1.1040749831590801
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -7.195905957603827,
+            0.35,
+            -6.808124813251197
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -9.943451493512839,
+            0.35,
+            1.2697999959345907
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -10.217700781300664,
+            0.35,
+            4.30422396864742
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "staticGreedyCost_m": 14.914509012108406,
+      "staticOptimalCost_m": 14.914509012108406,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 19.900000000000148,
+        "distance": 14.705742065727222,
+        "completed": [
+          "T2",
+          "T1",
+          "T3",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.13316484836046721,
+        "planningMS": 0.37837500000023283,
+        "expanded": 25
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 19.900000000000148,
+        "distance": 14.705742065727222,
+        "completed": [
+          "T2",
+          "T1",
+          "T3",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.13316484836046721,
+        "planningMS": 10.802291999999852,
+        "expanded": 646
+      }
+    },
+    {
+      "seed": 1008,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            5.670328135835007,
+            0.35,
+            3.394736044574529
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            0.014633806189522147,
+            0.35,
+            5.2949086495209485
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -5.7440582206472754,
+            0.35,
+            -6.91106712562032
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            5.677013051463291,
+            0.35,
+            5.919917926657945
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T2",
+        "T4",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T2",
+        "T4",
+        "T1"
+      ],
+      "staticGreedyCost_m": 26.834621475563328,
+      "staticOptimalCost_m": 26.834621475563328,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 31.500000000000313,
+        "distance": 26.601806119988794,
+        "completed": [
+          "T3",
+          "T2",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.19146327094219634,
+        "planningMS": 4.6115420000000995,
+        "expanded": 249
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 31.500000000000313,
+        "distance": 26.601806119988794,
+        "completed": [
+          "T3",
+          "T2",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.19146327094219634,
+        "planningMS": 75.37462399999981,
+        "expanded": 4662
+      }
+    },
+    {
+      "seed": 1009,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -10.061439989833161,
+            0.35,
+            -2.962000658735633
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            4.695025058230385,
+            0.35,
+            -2.5179273658432066
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            1.1210532083641738,
+            0.35,
+            -2.6688240515068173
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -5.136559131089598,
+            0.35,
+            5.939142170827836
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T1",
+        "T4",
+        "T3",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T1",
+        "T4",
+        "T3",
+        "T2"
+      ],
+      "staticGreedyCost_m": 33.05106996540779,
+      "staticOptimalCost_m": 33.05106996540779,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 40.39999999999984,
+        "distance": 32.351883391333565,
+        "completed": [
+          "T1",
+          "T4",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12210771663527448,
+        "planningMS": 6.354291999999987,
+        "expanded": 387
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 40.39999999999984,
+        "distance": 32.351883391333565,
+        "completed": [
+          "T1",
+          "T4",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12210771663527448,
+        "planningMS": 56.74854099999993,
+        "expanded": 3495
+      }
+    },
+    {
+      "seed": 1010,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -9.039780474733561,
+            0.35,
+            6.606478316243738
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            0.522903619799763,
+            0.35,
+            1.7696073360275477
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -2.53568471618928,
+            0.35,
+            -0.48192956135608256
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -8.856293252203614,
+            0.35,
+            1.9626107113435864
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "staticGreedyCost_m": 28.018929464199243,
+      "staticOptimalCost_m": 28.018929464199243,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 31.750000000000316,
+        "distance": 27.77141145280761,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12754498257199842,
+        "planningMS": 2.41212500000006,
+        "expanded": 153
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 31.750000000000316,
+        "distance": 27.77141145280761,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12754498257199842,
+        "planningMS": 29.36699799999974,
+        "expanded": 1800
+      }
+    },
+    {
+      "seed": 1011,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            10.324189599836245,
+            0.35,
+            2.5988896668422967
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -4.553540101507679,
+            0.35,
+            -1.138358929893002
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -5.379352242685854,
+            0.35,
+            -7.29998869355768
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -10.378485300578177,
+            0.35,
+            5.346273434115574
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T2",
+        "T4",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T2",
+        "T4",
+        "T1"
+      ],
+      "staticGreedyCost_m": 43.574688465852304,
+      "staticOptimalCost_m": 43.574688465852304,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 46.149999999999515,
+        "distance": 43.28773861208726,
+        "completed": [
+          "T3",
+          "T2",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15971138660639467,
+        "planningMS": 11.45558300000016,
+        "expanded": 676
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 46.149999999999515,
+        "distance": 43.28773861208726,
+        "completed": [
+          "T3",
+          "T2",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15971138660639467,
+        "planningMS": 83.14970699999981,
+        "expanded": 5096
+      }
+    },
+    {
+      "seed": 1012,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -4.264005264267325,
+            0.35,
+            0.7329730899073184
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -0.34533321554772556,
+            0.35,
+            2.5425075693055987
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -4.430138463154435,
+            0.35,
+            -5.293136390391737
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            1.2398171117529273,
+            0.35,
+            3.9825665205717087
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "staticGreedyCost_m": 19.421166152973786,
+      "staticOptimalCost_m": 19.421166152973786,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 24.100000000000207,
+        "distance": 19.20332257778778,
+        "completed": [
+          "T3",
+          "T1",
+          "T2",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.14271240197921903,
+        "planningMS": 0.6945420000001832,
+        "expanded": 41
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 24.100000000000207,
+        "distance": 19.20332257778778,
+        "completed": [
+          "T3",
+          "T1",
+          "T2",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.14271240197921903,
+        "planningMS": 28.887166000000434,
+        "expanded": 1752
+      }
+    },
+    {
+      "seed": 1013,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -10.047768025193363,
+            0.35,
+            -4.544091577408835
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -7.65852406877093,
+            0.35,
+            6.012749460060149
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            4.945461215917021,
+            0.35,
+            2.8921932668890804
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -4.9271362319123,
+            0.35,
+            2.153363189427182
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T1",
+        "T4",
+        "T2",
+        "T3"
+      ],
+      "optimalOrder": [
+        "T1",
+        "T2",
+        "T4",
+        "T3"
+      ],
+      "staticGreedyCost_m": 33.00905848295193,
+      "staticOptimalCost_m": 32.250508264746074,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 39.19999999999991,
+        "distance": 32.711124090972596,
+        "completed": [
+          "T1",
+          "T4",
+          "T2",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.14024716013030347,
+        "planningMS": 7.0905830000001515,
+        "expanded": 447
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 37.550000000000004,
+        "distance": 32.081255945011456,
+        "completed": [
+          "T1",
+          "T2",
+          "T4",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12296483226736549,
+        "planningMS": 60.56583300000102,
+        "expanded": 3652
+      }
+    },
+    {
+      "seed": 1014,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            7.882303738268092,
+            0.35,
+            6.415380157995969
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            2.517126818653196,
+            0.35,
+            6.762205992126837
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -3.0532930148765445,
+            0.35,
+            0.720810410566628
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -9.877125468570739,
+            0.35,
+            -2.330950030591339
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T3",
+        "T2",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T3",
+        "T2",
+        "T1"
+      ],
+      "staticGreedyCost_m": 27.035143306397806,
+      "staticOptimalCost_m": 27.035143306397806,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 30.800000000000303,
+        "distance": 26.89967003275279,
+        "completed": [
+          "T4",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1794185816543779,
+        "planningMS": 2.865960000000541,
+        "expanded": 182
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 30.800000000000303,
+        "distance": 26.89967003275279,
+        "completed": [
+          "T4",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1794185816543779,
+        "planningMS": 80.5244160000002,
+        "expanded": 4921
+      }
+    },
+    {
+      "seed": 1015,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -5.233880888437852,
+            0.35,
+            6.735468513797969
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -4.924135820008814,
+            0.35,
+            2.8887846681755036
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -3.506056643323973,
+            0.35,
+            -3.5907561297062784
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            5.375797015847638,
+            0.35,
+            -5.093291548546404
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T2",
+        "T1",
+        "T4"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T2",
+        "T1",
+        "T4"
+      ],
+      "staticGreedyCost_m": 36.328961261403094,
+      "staticOptimalCost_m": 36.328961261403094,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 40.29999999999985,
+        "distance": 36.094278440173845,
+        "completed": [
+          "T3",
+          "T2",
+          "T1",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1426430721853736,
+        "planningMS": 9.815331999999671,
+        "expanded": 577
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 40.29999999999985,
+        "distance": 36.094278440173845,
+        "completed": [
+          "T3",
+          "T2",
+          "T1",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1426430721853736,
+        "planningMS": 53.59824900000058,
+        "expanded": 3193
+      }
+    },
+    {
+      "seed": 1016,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            10.185895973118022,
+            0.35,
+            7.415332985110581
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -4.737370069138706,
+            0.35,
+            -3.5548187408130616
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -4.397857354721054,
+            0.35,
+            7.395779042271897
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            4.076450899941847,
+            0.35,
+            6.484330063685775
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "staticGreedyCost_m": 32.61719042856067,
+      "staticOptimalCost_m": 32.61719042856067,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 34.50000000000018,
+        "distance": 32.452820243606226,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15137801572428233,
+        "planningMS": 1.7872489999995196,
+        "expanded": 99
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 34.50000000000018,
+        "distance": 32.452820243606226,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15137801572428233,
+        "planningMS": 63.76483300000018,
+        "expanded": 3898
+      }
+    },
+    {
+      "seed": 1017,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -9.565750391688198,
+            0.35,
+            6.28879333846271
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -1.4193642544560134,
+            0.35,
+            7.08503502770327
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -5.15066159167327,
+            0.35,
+            5.843563940143213
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -9.726620613131672,
+            0.35,
+            2.5888083886820823
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "staticGreedyCost_m": 21.66607393543395,
+      "staticOptimalCost_m": 21.66607393543395,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 24.550000000000214,
+        "distance": 21.518319380672633,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.2845121982852344,
+        "planningMS": 0.025583999999525986,
+        "expanded": 0
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 24.550000000000214,
+        "distance": 21.518319380672633,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.2845121982852344,
+        "planningMS": 18.588000000000193,
+        "expanded": 1168
+      }
+    },
+    {
+      "seed": 1018,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            4.467135444749147,
+            0.35,
+            5.30722571304068
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            6.985643971245736,
+            0.35,
+            0.12679668492637575
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            -3.766723594861105,
+            0.35,
+            2.2375511017162353
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -4.627195255598053,
+            0.35,
+            7.184775652131066
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T4",
+        "T1",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T4",
+        "T1",
+        "T2"
+      ],
+      "staticGreedyCost_m": 32.798534853730736,
+      "staticOptimalCost_m": 32.798534853730736,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 36.75000000000005,
+        "distance": 32.54786403750525,
+        "completed": [
+          "T3",
+          "T4",
+          "T1",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12573572336700112,
+        "planningMS": 4.920125000000553,
+        "expanded": 322
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 36.75000000000005,
+        "distance": 32.54786403750525,
+        "completed": [
+          "T3",
+          "T4",
+          "T1",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.12573572336700112,
+        "planningMS": 60.54862500000081,
+        "expanded": 3842
+      }
+    },
+    {
+      "seed": 1019,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -9.284590736031532,
+            0.35,
+            7.1784018888138235
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            5.359486888395622,
+            0.35,
+            -3.0665561591740698
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            1.3786006362643093,
+            0.35,
+            3.2568003376945853
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -10.186072628712282,
+            0.35,
+            -5.934028598712757
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "staticGreedyCost_m": 34.79697392169716,
+      "staticOptimalCost_m": 34.79697392169716,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 37.99999999999998,
+        "distance": 34.595037093763686,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.37081090907367925,
+        "planningMS": 4.448833999999806,
+        "expanded": 264
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 37.99999999999998,
+        "distance": 34.595037093763686,
+        "completed": [
+          "T4",
+          "T1",
+          "T3",
+          "T2"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.37081090907367925,
+        "planningMS": 65.1116649999999,
+        "expanded": 3687
+      }
+    },
+    {
+      "seed": 1020,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            -7.9222260299138725,
+            0.35,
+            6.603354457765818
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            1.2946140733547509,
+            0.35,
+            -6.766153218923137
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            6.04579043481499,
+            0.35,
+            -1.0897814703639597
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            4.483042476698756,
+            0.35,
+            4.815591954393312
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "staticGreedyCost_m": 39.373957211687426,
+      "staticOptimalCost_m": 39.373957211687426,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 41.249999999999794,
+        "distance": 39.239543528785255,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1727196279500926,
+        "planningMS": 3.3227490000003854,
+        "expanded": 207
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 41.249999999999794,
+        "distance": 39.239543528785255,
+        "completed": [
+          "T2",
+          "T3",
+          "T4",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1727196279500926,
+        "planningMS": 67.88087499999983,
+        "expanded": 4169
+      }
+    },
+    {
+      "seed": 1021,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            9.422223075293005,
+            0.35,
+            5.707205784274265
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -5.182794980239123,
+            0.35,
+            5.07158886641264
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            4.177236172836274,
+            0.35,
+            -0.10526592610403895
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -4.0939978659152985,
+            0.35,
+            -5.730598991503939
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T4",
+        "T2",
+        "T3",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T4",
+        "T2",
+        "T3",
+        "T1"
+      ],
+      "staticGreedyCost_m": 38.819669768331494,
+      "staticOptimalCost_m": 38.819669768331494,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 42.8499999999997,
+        "distance": 38.42092181741353,
+        "completed": [
+          "T4",
+          "T2",
+          "T3",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.22148683457248725,
+        "planningMS": 6.068624999999884,
+        "expanded": 360
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 42.8499999999997,
+        "distance": 38.42092181741353,
+        "completed": [
+          "T4",
+          "T2",
+          "T3",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.22148683457248725,
+        "planningMS": 84.15633300000036,
+        "expanded": 5072
+      }
+    },
+    {
+      "seed": 1022,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            3.396687082014978,
+            0.35,
+            6.2246860773302615
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            4.97138664429076,
+            0.35,
+            1.8362946063280106
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            9.775920974789187,
+            0.35,
+            -7.449552792822942
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            8.44758351962082,
+            0.35,
+            -0.6646120303776115
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T4",
+        "T3",
+        "T1"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T4",
+        "T2",
+        "T1"
+      ],
+      "staticGreedyCost_m": 47.91857296731797,
+      "staticOptimalCost_m": 37.08988246773259,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 54.049999999999066,
+        "distance": 47.48633910881319,
+        "completed": [
+          "T2",
+          "T4",
+          "T3",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.13150130148251216,
+        "planningMS": 16.67945900000086,
+        "expanded": 1036
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 39.74999999999988,
+        "distance": 36.85984465284468,
+        "completed": [
+          "T3",
+          "T4",
+          "T2",
+          "T1"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.18347099593209,
+        "planningMS": 54.16708400000152,
+        "expanded": 3399
+      }
+    },
+    {
+      "seed": 1023,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            1.2834229439031333,
+            0.35,
+            6.6585048486012965
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            -5.26680203480646,
+            0.35,
+            -0.7755626470316201
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            4.948132773628458,
+            0.35,
+            4.510240356903523
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -5.291818515630439,
+            0.35,
+            4.987908687908202
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T2",
+        "T4",
+        "T1",
+        "T3"
+      ],
+      "optimalOrder": [
+        "T2",
+        "T4",
+        "T1",
+        "T3"
+      ],
+      "staticGreedyCost_m": 26.892980527894668,
+      "staticOptimalCost_m": 26.892980527894668,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 31.850000000000318,
+        "distance": 26.657852952757565,
+        "completed": [
+          "T2",
+          "T4",
+          "T1",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15461788467544052,
+        "planningMS": 3.9414990000004764,
+        "expanded": 261
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 31.850000000000318,
+        "distance": 26.657852952757565,
+        "completed": [
+          "T2",
+          "T4",
+          "T1",
+          "T3"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.15461788467544052,
+        "planningMS": 56.4214579999998,
+        "expanded": 3323
+      }
+    },
+    {
+      "seed": 1024,
+      "goals": [
+        {
+          "id": "T1",
+          "name": "Task 1",
+          "pos": [
+            5.5370778234209865,
+            0.35,
+            -3.7253402662463486
+          ]
+        },
+        {
+          "id": "T2",
+          "name": "Task 2",
+          "pos": [
+            5.392515123356134,
+            0.35,
+            -6.2596790317911655
+          ]
+        },
+        {
+          "id": "T3",
+          "name": "Task 3",
+          "pos": [
+            0.31452139955945313,
+            0.35,
+            -6.827757720602676
+          ]
+        },
+        {
+          "id": "T4",
+          "name": "Task 4",
+          "pos": [
+            -6.7646017104852945,
+            0.35,
+            6.778069169959053
+          ]
+        }
+      ],
+      "start": [
+        -10,
+        0.35,
+        -7
+      ],
+      "greedyOrder": [
+        "T3",
+        "T2",
+        "T1",
+        "T4"
+      ],
+      "optimalOrder": [
+        "T3",
+        "T2",
+        "T1",
+        "T4"
+      ],
+      "staticGreedyCost_m": 36.45676617190691,
+      "staticOptimalCost_m": 36.45676617190691,
+      "greedyExecution": {
+        "status": "completed",
+        "simTime": 39.49999999999989,
+        "distance": 36.2757341730938,
+        "completed": [
+          "T3",
+          "T2",
+          "T1",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1290630004822056,
+        "planningMS": 7.351666999999907,
+        "expanded": 400
+      },
+      "optimalExecution": {
+        "status": "completed",
+        "simTime": 39.49999999999989,
+        "distance": 36.2757341730938,
+        "completed": [
+          "T3",
+          "T2",
+          "T1",
+          "T4"
+        ],
+        "replans": 0,
+        "safetyStops": 0,
+        "collisions": 0,
+        "collisionChecksModelled": true,
+        "minClearance": 0.1290630004822056,
+        "planningMS": 65.20666600000004,
+        "expanded": 3629
+      }
+    }
+  ]
+}

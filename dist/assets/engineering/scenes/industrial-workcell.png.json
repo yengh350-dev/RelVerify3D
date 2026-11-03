@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-02",
+  "origin": "Actual RelVerify3D 4.2 WebGL renderer capture; authored industrial geometry and existing CC0 floor material. No generated photograph.",
+  "domain": "workcell",
+  "layout": "legacy",
+  "view": "overview",
+  "source": "dist/mission-view.js + industrial-* modules"
+}

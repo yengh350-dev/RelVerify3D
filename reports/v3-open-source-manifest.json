@@ -1,0 +1,230 @@
+{
+  "date": "2026-10-08",
+  "records": [
+    {
+      "path": "dist/vendor/gizmo/LICENSE",
+      "source": "https://github.com/Fennec-hub/three-viewport-gizmo",
+      "license": "MIT",
+      "version": "2.2.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 1063,
+      "sha256": "a6987d9b52752616d7ad34a515cf4413f86c3338293d54973cce1691482478b5"
+    },
+    {
+      "path": "dist/vendor/gizmo/three-viewport-gizmo.js",
+      "source": "https://github.com/Fennec-hub/three-viewport-gizmo",
+      "license": "MIT",
+      "version": "2.2.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 57466,
+      "sha256": "fcd54071d68fa9456d64c1764d199120e63e9cbe07a9e9036e6995afcf392a68"
+    },
+    {
+      "path": "dist/vendor/urdf/LICENSE",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 11364,
+      "sha256": "12ab00e5637ce70e16be1f6693dfa5f9b7a4fe0f5f976a0329477d0c32d53e86"
+    },
+    {
+      "path": "dist/vendor/urdf/URDFDragControls.js",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 7488,
+      "sha256": "b3bb8de9f432c0eef40af6cb789867c3ee861ff9ffc483b526ea2d626a5e30fd"
+    },
+    {
+      "path": "dist/vendor/urdf/NOTICE",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Locally assembled attribution notice from upstream copyright and licence; not an upstream NOTICE file.",
+      "bytes": 354,
+      "sha256": "b59dece38d06e5b1f5e1dd70706412497d242f7201fda96bd6df7167fe395801"
+    },
+    {
+      "path": "dist/vendor/urdf/README.md",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 3633,
+      "sha256": "73cc2964f84fa0d29ee7f1c7d5ad4b8fa6182ef4f4d6d02db9174e2d0946f219"
+    },
+    {
+      "path": "dist/vendor/urdf/URDFClasses.js",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 17495,
+      "sha256": "ff7578fc62d0933296a2ca30d2bdb7a856f91871f58fe7857dda4685da45bada"
+    },
+    {
+      "path": "dist/vendor/urdf/urdf-viewer-element.js",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 19743,
+      "sha256": "22e7a186c860e874c5cc3b349be03ad9fefbdcbb6170060e3d00799bcac5b6f2"
+    },
+    {
+      "path": "dist/vendor/urdf/URDFClasses.d.ts",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 1717,
+      "sha256": "59b7cab82868d43e91875b85ae7c904192932e28855b7a5f1f6f7588974783b0"
+    },
+    {
+      "path": "dist/vendor/urdf/urdf-manipulator-element.js",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 4399,
+      "sha256": "ef0b038ffa4ab4a0c5042a4348263832cb6f38a472bf996f385f73ef21ed458c"
+    },
+    {
+      "path": "dist/vendor/urdf/URDFLoader.js",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 24815,
+      "sha256": "51a42cfedcebe1891791f7d0935b5c47ac7d3c9c7d30641b831029d5608bf8ef"
+    },
+    {
+      "path": "dist/vendor/urdf/URDFLoader.d.ts",
+      "source": "https://github.com/gkjohnson/urdf-loaders",
+      "license": "Apache-2.0",
+      "version": "0.13.1",
+      "changes": "Unmodified upstream file",
+      "bytes": 1007,
+      "sha256": "c2f3a0b0db90312a01e39fd462bfaae6a9105d4cb2dc4233f2bbb4f7570a1e07"
+    },
+    {
+      "path": "dist/vendor/three/addons/environments/RoomEnvironment.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/environments/RoomEnvironment.js",
+      "license": "MIT",
+      "version": "0.180.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 4899,
+      "sha256": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae"
+    },
+    {
+      "path": "dist/vendor/three/addons/geometries/RoundedBoxGeometry.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/geometries/RoundedBoxGeometry.js",
+      "license": "MIT",
+      "version": "0.180.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 6476,
+      "sha256": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8"
+    },
+    {
+      "path": "dist/vendor/three/addons/loaders/STLLoader.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/STLLoader.js",
+      "license": "MIT",
+      "version": "0.180.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 10715,
+      "sha256": "023ed97f848b633d8bcd53d4db3b996d29d0c644088700691297c552257d480b"
+    },
+    {
+      "path": "dist/vendor/three/addons/loaders/ColladaLoader.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/ColladaLoader.js",
+      "license": "MIT",
+      "version": "0.180.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 85542,
+      "sha256": "a778a6886874e5eff0a6cf1e4a15ec3c38d675d13ad3dcd04c3094eecfaf80d2"
+    },
+    {
+      "path": "dist/vendor/three/addons/loaders/TGALoader.js",
+      "source": "https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/TGALoader.js",
+      "license": "MIT",
+      "version": "0.180.0",
+      "changes": "Unmodified upstream file",
+      "bytes": 11818,
+      "sha256": "7560c445146ed4432a340e312672155d86cf54ad3fc7f5571da12cba9512b5c8"
+    },
+    {
+      "path": "dist/assets/engineering/turtlebot3/burger_base.stl",
+      "source": "https://github.com/ROBOTIS-GIT/turtlebot3/blob/fc817ce3073af1d6032397c64504134882af5e9a/turtlebot3_description/meshes/bases/burger_base.stl",
+      "license": "Apache-2.0",
+      "version": "fc817ce3073af1d6032397c64504134882af5e9a",
+      "changes": "Original binary STL; header/triangle length validated. CDN mirror used for some downloads.",
+      "bytes": 4826284,
+      "sha256": "7d7f3329a437b43bbcbbec59f9a2d1df1d88b59c3882c543d979baf73670f025"
+    },
+    {
+      "path": "dist/assets/engineering/turtlebot3/left_tire.stl",
+      "source": "https://github.com/ROBOTIS-GIT/turtlebot3/blob/fc817ce3073af1d6032397c64504134882af5e9a/turtlebot3_description/meshes/wheels/left_tire.stl",
+      "license": "Apache-2.0",
+      "version": "fc817ce3073af1d6032397c64504134882af5e9a",
+      "changes": "Original binary STL; header/triangle length validated. CDN mirror used for some downloads.",
+      "bytes": 1083684,
+      "sha256": "578c9452ee51c2f71e5e6723b503d784e58a6ac317fa53ee308e645f204c8d6a"
+    },
+    {
+      "path": "dist/assets/engineering/turtlebot3/right_tire.stl",
+      "source": "https://github.com/ROBOTIS-GIT/turtlebot3/blob/fc817ce3073af1d6032397c64504134882af5e9a/turtlebot3_description/meshes/wheels/right_tire.stl",
+      "license": "Apache-2.0",
+      "version": "fc817ce3073af1d6032397c64504134882af5e9a",
+      "changes": "Original binary STL; header/triangle length validated. CDN mirror used for some downloads.",
+      "bytes": 1083684,
+      "sha256": "407aaf271ba7051c6186b220e1dc36b2a6eca688fced66a3347f49747b684596"
+    },
+    {
+      "path": "dist/assets/engineering/turtlebot3/lds.stl",
+      "source": "https://github.com/ROBOTIS-GIT/turtlebot3/blob/fc817ce3073af1d6032397c64504134882af5e9a/turtlebot3_description/meshes/sensors/lds.stl",
+      "license": "Apache-2.0",
+      "version": "fc817ce3073af1d6032397c64504134882af5e9a",
+      "changes": "Original binary STL; header/triangle length validated. CDN mirror used for some downloads.",
+      "bytes": 728384,
+      "sha256": "98f0bd7046159f83caab9509293112ef13534368535669124b91b5114c3132f6"
+    },
+    {
+      "path": "dist/assets/engineering/turtlebot3/burger.urdf",
+      "source": "https://github.com/ROBOTIS-GIT/turtlebot3/blob/fc817ce3073af1d6032397c64504134882af5e9a/turtlebot3_description/urdf/turtlebot3_burger.urdf",
+      "license": "Apache-2.0",
+      "version": "fc817ce3073af1d6032397c64504134882af5e9a",
+      "changes": "URDF: xacro directives removed, package mesh paths localised; original transforms retained. CAD scaled 3x (1.26x in BARN) for authored simulation dimensions, not factory calibration.",
+      "bytes": 5058,
+      "sha256": "71d88266d5473a445d69a175826bc984e6e7240a900f12582cf79c25c9d8754f"
+    },
+    {
+      "path": "dist/assets/engineering/concrete-color.jpg",
+      "source": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "version": "1k texture maps",
+      "changes": "Rob Tuytel; repeat equals scene span / real 2 m tile. Normal strength adapted in shader material; file unchanged.",
+      "bytes": 776097,
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+    },
+    {
+      "path": "dist/assets/engineering/concrete-normal.jpg",
+      "source": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "version": "1k texture maps",
+      "changes": "Rob Tuytel; repeat equals scene span / real 2 m tile. Normal strength adapted in shader material; file unchanged.",
+      "bytes": 192757,
+      "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61"
+    },
+    {
+      "path": "dist/assets/engineering/concrete-roughness.jpg",
+      "source": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "version": "1k texture maps",
+      "changes": "Rob Tuytel; repeat equals scene span / real 2 m tile. Normal strength adapted in shader material; file unchanged.",
+      "bytes": 318550,
+      "sha256": "c7f026a611b7859903c61ec7fd4574944157223e9e7796413dd6e2a66eaeac7a"
+    }
+  ]
+}

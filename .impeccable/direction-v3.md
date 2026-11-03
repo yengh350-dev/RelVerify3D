@@ -1,0 +1,5 @@
+# Direction decision
+
+User asked for a coherent, practical engineering interface with less green and credible physical detail. Ordered grounded systems: 1 CAD viewport/editor, 2 robotic mission-control desk, 3 industrial metrology inspection desk, 4 railway dispatch chart, 5 museum object-conservation ledger, 6 flight preflight panel, 7 local survey map. Three families: screen workbenches, procedural instruments and physical catalogues. Seed fd313968 assigned 3, adopted under delegated design choices.
+
+The six catalog challengers were declined for product clarity: exposure-sheet, catalog-sleeve, shelf-character and other metaphor-led structures make continuous tasks/coordinates harder to inspect. Their useful discipline is retained as consistent tonal steps, traceable identifiers, compact topology and cross-surface consistency, rather than decorative motifs. No claim of a user-approved raster comp. Code-led path inherited. The user's brief prioritizes operation and realistic geometry, so all content remains literal and technical.
