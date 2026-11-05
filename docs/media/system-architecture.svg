@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="3450" viewBox="0 0 3600 3450">
+<title>RelVerify3D 4.2 底层整体架构</title>
+<desc>按当前源码绘制的分层架构：浏览器、同源 API、异步运动仿真与同步关系复核、SQLite 与文件存储、离线训练与独立测试实例。</desc>
+<defs>
+<marker id="blue" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5 L0 10Z" fill="#235cc7"/></marker>
+<marker id="teal" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5 L0 10Z" fill="#137f87"/></marker>
+</defs>
+<style>text{font-family:"Hiragino Sans GB","Heiti SC",Arial,sans-serif} .mono{font-family:Menlo,Consolas,monospace}</style>
+<rect x="0" y="0" width="3600" height="3450" rx="0" fill="#fff" stroke="#fff" stroke-width="2"/>
+<rect x="90" y="70" width="14" height="112" rx="0" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="135" y="125" font-size="68" font-weight="750" fill="#172b3b" text-anchor="start">RelVerify3D</text>
+<text x="615" y="125" font-size="65" font-weight="700" fill="#172b3b" text-anchor="start">底层整体架构</text>
+<text x="137" y="188" font-size="32" font-weight="400" fill="#536b7d" text-anchor="start">从浏览器交互到任务计算、证据留存与离线模型的实际调用关系</text>
+<rect x="2960" y="85" width="550" height="47" rx="6" fill="#eaf1ff" stroke="#235cc7" stroke-width="2"/>
+<text x="3235.0" y="118" font-size="25" font-weight="600" fill="#235cc7" text-anchor="middle">v4.2.0 · 当前实现快照</text>
+<path d="M141,232 L230,232" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="250" y="242" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">请求 / 调用</text>
+<path d="M580,232 L669,232" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round" marker-end="url(#teal)"/>
+<text x="689" y="242" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">结果 / 数据读写</text>
+<rect x="1110" y="215" width="89" height="32" rx="3" fill="#fff8eb" stroke="#a7680e" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1219" y="242" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">后续扩展 / 未实现</text>
+<text x="2100" y="242" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">部署形态：本地浏览器 + Node.js 服务 + 嵌入式数据库</text>
+<rect x="90" y="280" width="3420" height="420" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="118" y="306" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="156" y="345" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">01</text>
+<text x="215" y="346" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">浏览器与交互层</text>
+<text x="122" y="397" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">React + TypeScript + React Router；Vite 构建网页，由同一个 Express 服务提供</text>
+<rect x="130" y="420" width="1020" height="220" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="159" y="475" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">研究工作区</text>
+<text x="159" y="531" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">项目 / 场景 / 实验 / 资产 / 成员与设置</text>
+<text x="159" y="574" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">Axios 统一 API 客户端，携带会话 Cookie</text>
+<text x="159" y="617" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">草稿保存在 localStorage；认证不存入草稿</text>
+<rect x="1190" y="420" width="1110" height="220" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="1219" y="475" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">三维与证据可视化</text>
+<text x="1219" y="531" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">Three.js / WebGL：场景、模型与高斯资产预览</text>
+<text x="1219" y="574" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">坐标、尺寸、测距、剖切、现场视角与回放</text>
+<text x="1219" y="617" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">结果分析：任务完成、约束状态、同条件对照</text>
+<rect x="2340" y="420" width="1130" height="220" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="2369" y="475" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">浏览器本地预览</text>
+<text x="2369" y="531" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">直接调用 Mission 与关系复核引擎</text>
+<text x="2369" y="574" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">暂停 / 单步 / 配置检查；正式实验需服务端执行</text>
+<text x="2369" y="617" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">前后端复用引擎代码，分别运行与保存结果</text>
+<path d="M1460,701 L1460,785" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M2150,785 L2150,701" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="1805" y="752" font-size="29" font-weight="600" fill="#235cc7" text-anchor="middle">同源 HTTP / JSON · Cookie 会话</text>
+<text x="2520" y="752" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">GET 轮询进度；读取结果后回放 / 导出</text>
+<rect x="90" y="795" width="3420" height="500" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="118" y="821" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="156" y="860" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">02</text>
+<text x="215" y="861" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">Node.js / Express 服务层</text>
+<text x="122" y="912" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">资源 API：/api/v1/*　　认证协议：/api/auth/*　　默认地址：http://localhost:4390</text>
+<rect x="130" y="935" width="3340" height="90" rx="12" fill="#eaf1ff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="160" y="970" font-size="29" font-weight="600" fill="#235cc7" text-anchor="start">请求入口：Helmet / CSP · 限流 · Origin + X-RV-Client 写入校验 · requestId · Zod 输入校验</text>
+<text x="160" y="1007" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">授权边界：Better Auth 会话 + 全局角色 + 项目访问 / 编辑权限；SQL 使用绑定参数</text>
+<rect x="130" y="1050" width="1570" height="194" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="159" y="1105" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">资源与业务处理</text>
+<text x="159" y="1161" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">项目 / 场景 / 资产上传下载 / 实验提交取消 / 复核 / 审计</text>
+<text x="159" y="1206" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">统一响应：data + meta + requestId；错误使用 error 结构</text>
+<rect x="1740" y="1050" width="830" height="194" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="1769" y="1105" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">认证与权限</text>
+<text x="1769" y="1161" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">Better Auth · HttpOnly / SameSite Cookie</text>
+<text x="1769" y="1206" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">管理员 / 研究成员 / 只读成员</text>
+<rect x="2610" y="1050" width="860" height="194" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="2639" y="1105" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">同源静态资源</text>
+<text x="2639" y="1161" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">platform-dist/ → 网页；dist/ → 引擎与资产</text>
+<text x="2639" y="1206" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">/legacy · /assets · /vendor · /data</text>
+<path d="M1080,1296 L1080,1410" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="1110" y="1360" font-size="28" font-weight="400" fill="#235cc7" text-anchor="start">POST …/runs 或 …/runs/batch</text>
+<path d="M2900,1296 L2900,1410" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="2930" y="1360" font-size="28" font-weight="400" fill="#235cc7" text-anchor="start">POST …/relation-checks</text>
+<rect x="90" y="1420" width="2160" height="790" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="118" y="1446" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="156" y="1485" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">3A</text>
+<text x="215" y="1486" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">运动仿真 · 异步任务路径</text>
+<text x="122" y="1537" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">提交时冻结配置；内存队列调度，Worker 只通过消息回传</text>
+<rect x="130" y="1570" width="570" height="435" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="159" y="1625" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">任务队列｜主线程</text>
+<text x="159" y="1669" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">jobs.mjs / job-queue.mjs</text>
+<text x="159" y="1721" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">配置快照 + queued 记录</text>
+<text x="159" y="1777" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">内存 queue + active Map</text>
+<text x="159" y="1833" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">取消 / 失败 / 重启中断处理</text>
+<text x="159" y="1889" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">主线程保存进度与最终结果</text>
+<rect x="760" y="1570" width="560" height="435" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="789" y="1625" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">Worker Threads</text>
+<text x="789" y="1669" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">worker.mjs</text>
+<text x="789" y="1721" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">最多 2 个并行 Worker</text>
+<text x="789" y="1777" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">固定模拟步长 0.05 s</text>
+<text x="789" y="1833" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">轨迹约每 0.2 s 采样</text>
+<text x="789" y="1889" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">progress / result 消息</text>
+<rect x="1380" y="1570" width="830" height="435" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="1409" y="1625" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">共享运动引擎</text>
+<text x="1409" y="1669" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">dist/mission-engine.js</text>
+<text x="1409" y="1721" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">任务顺序：有向成本矩阵 + Held–Karp</text>
+<text x="1409" y="1777" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">路径：A* / Hybrid A*；局部运动：DWA</text>
+<text x="1409" y="1833" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">机械臂：IK / FK 与分阶段运动</text>
+<text x="1409" y="1889" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">已知几何 + 运动学 + 规划包络检查</text>
+<text x="1409" y="1945" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">BARN 时读取地图 JSON 与学习成本模型</text>
+<path d="M700,1710 L752,1710" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M1320,1710 L1372,1710" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M1380,1830 L1328,1830" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round" marker-end="url(#teal)"/>
+<path d="M1040,2006 L1040,2060 L415,2060 L415,2014" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="540" y="2031" width="380" height="51" rx="0" fill="#fff" stroke="#fff" stroke-width="2"/>
+<text x="730" y="2067" font-size="28" font-weight="600" fill="#137f87" text-anchor="middle">progress / result</text>
+<path d="M415,2006 L415,2116 L2160,2116 L2160,2275" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round"/>
+<text x="130" y="2170" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">区分后台计算结束与任务成功；完整记录配置、轨迹、事件和约束指标</text>
+<rect x="2310" y="1420" width="1200" height="790" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="2338" y="1446" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="2376" y="1485" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">3B</text>
+<text x="2435" y="1486" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">空间关系复核 · 直接调用</text>
+<text x="2342" y="1537" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">独立实验路径；当前未与移动任务形成统一决策闭环</text>
+<rect x="2350" y="1570" width="1120" height="435" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="2379" y="1625" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">API 主线程调用 runEpisode()</text>
+<text x="2379" y="1669" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">dist/engine.js</text>
+<text x="2379" y="1721" font-size="30" font-weight="400" fill="#536b7d" text-anchor="start">旧地图 + 查询 + 变化配置 + 观察预算</text>
+<text x="2379" y="1777" font-size="30" font-weight="400" fill="#536b7d" text-anchor="start">关系解析 → 选择视点 → 合成可见性观察</text>
+<text x="2379" y="1833" font-size="30" font-weight="400" fill="#536b7d" text-anchor="start">更新对象状态 → 检查新鲜证据门槛</text>
+<text x="2379" y="1889" font-size="30" font-weight="400" fill="#536b7d" text-anchor="start">输出结论、观察步骤与成本，并保存完整回合</text>
+<rect x="2350" y="2030" width="1120" height="76" rx="12" fill="#eaf1ff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="2910" y="2078" font-size="31" font-weight="600" fill="#235cc7" text-anchor="middle">此计算不进入运动仿真 Worker 队列</text>
+<path d="M2910,2107 L2910,2275" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round"/>
+<text x="2350" y="2170" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">当前使用确定性解析、模拟观察与已知实例身份</text>
+<path d="M2910,2275 L720,2275 L720,2341" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="1100" y="2236" width="1590" height="61" rx="0" fill="#fff" stroke="#fff" stroke-width="2"/>
+<text x="1895" y="2278" font-size="31" font-weight="600" fill="#137f87" text-anchor="middle">API / 队列主线程持久化　｜　Worker 不直接写数据库</text>
+<rect x="90" y="2350" width="3420" height="380" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="118" y="2376" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="156" y="2415" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">04</text>
+<text x="215" y="2416" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">数据与资源层</text>
+<text x="122" y="2467" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">SQLite 为嵌入式本地数据库；业务记录、私有文件与随包静态资源分开管理</text>
+<rect x="130" y="2490" width="1020" height="196" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="159" y="2545" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">SQLite / WAL</text>
+<text x="159" y="2589" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">storage/platform.sqlite</text>
+<text x="159" y="2629" font-size="26" font-weight="400" fill="#536b7d" text-anchor="start">projects · scenarios · runs · relation_checks</text>
+<text x="159" y="2673" font-size="26" font-weight="400" fill="#536b7d" text-anchor="start">user / session · project_members · audit</text>
+<rect x="1190" y="2490" width="1110" height="196" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="1219" y="2545" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">私有文件与上传资产</text>
+<text x="1219" y="2589" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">storage/  (not shipped)</text>
+<text x="1219" y="2629" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">uploads/ 保存文件；.auth-secret 为本机认证密钥</text>
+<text x="1219" y="2673" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">上传内容校验 / 40 MB 上限 / 随机名 / SHA-256</text>
+<rect x="2340" y="2490" width="1130" height="196" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<text x="2369" y="2545" font-size="34" font-weight="700" fill="#172b3b" text-anchor="start">静态资产、地图与学习模型</text>
+<text x="2369" y="2589" font-size="24" font-weight="400" fill="#235cc7" text-anchor="start" class="mono">dist/assets/ + dist/data/</text>
+<text x="2369" y="2629" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">dist/assets/：模型 / 材质 / 字体 / 引擎依赖</text>
+<text x="2369" y="2673" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">dist/data/：barn-maps.json / cost-model.json</text>
+<text x="156" y="2772" font-size="30" font-weight="600" fill="#137f87" text-anchor="start">记录可追溯：配置 + 实际几何 SHA-256 + 引擎 SHA-256 + 计量版本 + 轨迹 / 事件</text>
+<text x="2360" y="2772" font-size="27" font-weight="400" fill="#536b7d" text-anchor="start">上传模型用于预览，不自动生成规划碰撞几何</text>
+<rect x="90" y="2825" width="2160" height="335" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="118" y="2851" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="156" y="2890" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">5A</text>
+<text x="215" y="2891" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">离线数据与训练</text>
+<text x="122" y="2942" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">独立 Python / NumPy 流程；当前具备训练证据的是 BARN 路径成本任务</text>
+<rect x="130" y="2970" width="480" height="47" rx="6" fill="#eaf1ff" stroke="#235cc7" stroke-width="2"/>
+<text x="370.0" y="3003" font-size="25" font-weight="600" fill="#235cc7" text-anchor="middle">BARN 世界 → 占据地图</text>
+<rect x="670" y="2970" width="460" height="47" rx="6" fill="#eaf1ff" stroke="#235cc7" stroke-width="2"/>
+<text x="900.0" y="3003" font-size="25" font-weight="600" fill="#235cc7" text-anchor="middle">采样特征 / 路径标签</text>
+<rect x="1190" y="2970" width="440" height="47" rx="6" fill="#eaf1ff" stroke="#235cc7" stroke-width="2"/>
+<text x="1410.0" y="3003" font-size="25" font-weight="600" fill="#235cc7" text-anchor="middle">CPU MLP 训练</text>
+<rect x="1690" y="2970" width="520" height="47" rx="6" fill="#eaf1ff" stroke="#235cc7" stroke-width="2"/>
+<text x="1950.0" y="3003" font-size="25" font-weight="600" fill="#235cc7" text-anchor="middle">权重 JSON / 训练记录</text>
+<path d="M610,2993 L662,2993" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M1130,2993 L1182,2993" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M1630,2993 L1682,2993" fill="none" stroke="#235cc7" stroke-width="4" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="133" y="3095" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">输出供 BARN 学习成本排序读取；离线训练与在线仿真分开运行</text>
+<path d="M1948,2970 L1948,2805 L3500,2805 L3500,2600 L3478,2600" fill="none" stroke="#137f87" stroke-width="4" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="2310" y="2825" width="1200" height="335" rx="12" fill="#fff" stroke="#cbd7e1" stroke-width="2"/>
+<rect x="2338" y="2851" width="76" height="55" rx="7" fill="#235cc7" stroke="#235cc7" stroke-width="2"/>
+<text x="2376" y="2890" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">5B</text>
+<text x="2435" y="2891" font-size="38" font-weight="700" fill="#172b3b" text-anchor="start">本地部署与测试隔离</text>
+<text x="2342" y="2942" font-size="28" font-weight="400" fill="#536b7d" text-anchor="start">同一套源码；正式实例与免密码测试实例使用不同存储</text>
+<text x="2350" y="2990" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">正式实例：localhost:4390 / storage/</text>
+<text x="2350" y="3038" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">测试子进程：默认 4391 / storage/local-test/</text>
+<text x="2350" y="3086" font-size="29" font-weight="400" fill="#536b7d" text-anchor="start">测试入口仅允许本机回环访问，可关闭</text>
+<rect x="90" y="3200" width="3420" height="115" rx="10" fill="#fff8eb" stroke="#a7680e" stroke-width="2" stroke-dasharray="13 9"/>
+<text x="130" y="3247" font-size="32" font-weight="700" fill="#a7680e" text-anchor="start">后续扩展｜未实现</text>
+<text x="555" y="3247" font-size="31" font-weight="400" fill="#a7680e" text-anchor="start">LLM / VLM · 真实地图标定 · 物理引擎 / ROS 2 · 统一观察—行动闭环</text>
+<text x="130" y="3290" font-size="29" font-weight="400" fill="#a7680e" text-anchor="start">当前为已知几何上的运动学仿真；未接入真实传感器、接触动力学与大模型自主决策。</text>
+<text x="100" y="3383" font-size="25" font-weight="400" fill="#536b7d" text-anchor="start">实现依据：web/src/api.ts · server/index.mjs · jobs.mjs · worker.mjs · db.mjs · dist/mission-engine.js · dist/engine.js</text>
+<text x="3500" y="3424" font-size="25" font-weight="400" fill="#536b7d" text-anchor="end">RelVerify3D 4.2 · 2026.11 · 按实际源码绘制</text>
+</svg>

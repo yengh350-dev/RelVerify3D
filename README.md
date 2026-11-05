@@ -10,6 +10,14 @@
 
 介绍图由内置 imagegen 根据当前系统资料和界面参考排版合成，原始提示词与生成记录保存在 `docs/media/`；运行画面见下方截图。
 
+## 底层整体架构
+
+按当前 v4.2 源码绘制，展示浏览器、API 与权限、Worker 任务队列、运动与关系复核引擎、数据存储、离线训练和测试隔离之间的调用关系。图中区分当前实现与后续扩展。
+
+[![RelVerify3D 底层整体架构](docs/media/system-architecture.png)](docs/media/system-architecture.png)
+
+[查看高清 PNG（3600 × 3450）](docs/media/system-architecture.png) · [下载可编辑 SVG](docs/media/system-architecture.svg)
+
 ## 安装与运行
 
 ### 从源码启动
