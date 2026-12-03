@@ -1,0 +1,19 @@
+{
+  "version": "4.12.0",
+  "route": "/field-pilot",
+  "template": "wh-crossdock-merge",
+  "modelOrderSeconds": 107.9,
+  "nominalUnits": 680,
+  "stressedUnits": 568,
+  "hypotheticalObservedSlowUnits": 580,
+  "absentReturn": "needs-reset",
+  "sampleCount": 2,
+  "createdArchives": 2,
+  "reopenedExportMatches": true,
+  "projectIsolation": true,
+  "mobileWidth": 390,
+  "printPDFBytes": 422418,
+  "appendixRows": 50,
+  "appendixPDFBytes": 420736,
+  "pageErrors": []
+}

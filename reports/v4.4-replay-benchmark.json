@@ -1,0 +1,39 @@
+{
+  "schema": "relverify3d.replay-benchmark.v1",
+  "generatedAt": "2026-11-13T10:43:47.583Z",
+  "runtime": "v24.12.0",
+  "arch": "arm64",
+  "sourceSHA256": "84df35d0686088608f63fc6c9bd1b0b59df0a06d8ff914201a8dbd680b911c08",
+  "scope": "CPU-only replay lookup on immutable synthetic persisted records; not planning, rendering FPS, real robot performance or full-platform latency.",
+  "method": {
+    "frames": 20000,
+    "events": 400,
+    "telemetry": 4000,
+    "seeks": 1000,
+    "seed": 137,
+    "randomBackwardAndForward": true,
+    "equivalentStates": 1000,
+    "repetitions": 5,
+    "alternatingOrder": true,
+    "warmup": 200
+  },
+  "prepareMS": 4.335457999999999,
+  "referenceMS": [
+    19.03916600000001,
+    18.768792000000005,
+    18.994875000000008,
+    18.953208000000004,
+    19.044667000000004
+  ],
+  "indexedMS": [
+    0.9537499999999994,
+    0.7467080000000124,
+    0.787542000000002,
+    0.6434999999999889,
+    0.7292089999999973
+  ],
+  "referenceMedianMS": 18.994875000000008,
+  "indexedMedianMS": 0.7467080000000124,
+  "speedRatio": 25.43815654847637,
+  "sink": 22016811.99999998
+}

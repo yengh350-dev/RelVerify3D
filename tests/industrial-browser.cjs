@@ -1,0 +1,26 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const root=require('node:path').resolve(__dirname,'..');
+const out=root+'/reports/v4.3-ui/'+(process.env.RV_QA_ROUND||'local');fs.mkdirSync(out,{recursive:true});
+(async()=>{const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const context=await browser.newContext({viewport:{width:1600,height:1100},deviceScaleFactor:1}),page=await context.newPage();page.setDefaultTimeout(25000);
+const base=process.env.RV_QA_URL||'http://localhost:4443',checks=[],errors=[];page.on('pageerror',e=>errors.push(e.message));
+const shot=name=>page.screenshot({path:out+'/'+name+'.png',fullPage:true,animations:'disabled'});
+async function load(domain){await page.goto(base+'/simulate?domain='+domain+'&fresh=1');await page.locator('.world-canvas canvas').waitFor();await page.waitForFunction(()=>!document.querySelector('.canvas-loading'));
+await page.evaluate(async()=>{const{MissionView}=await import('/legacy/mission-view.js');const old=MissionView.prototype.update;MissionView.prototype.update=function(m){window.__view=this;window.__mission=m;return old.call(this,m);};});await page.waitForFunction(()=>window.__view?.world);await page.waitForTimeout(200);}
+try{
+await load('warehouse');await page.getByRole('button',{name:'工况与校核',exact:true}).click();assert.equal(await page.getByLabel('工业工况',{exact:true}).inputValue(),'shift');
+await page.getByLabel('工业工况',{exact:true}).selectOption('maintenance');await page.waitForFunction(()=>window.__view?.world.operations?.profile==='maintenance');
+await page.getByRole('button',{name:'校核当前场景',exact:true}).click();await page.getByText('静态校核通过',{exact:true}).waitFor();checks.push({name:'default shift, maintenance selection and server preflight',pass:true});
+await shot('preflight-report');await page.locator('.sim-controls').evaluate(el=>el.scrollTop=0);await shot('warehouse-operations');
+await page.getByRole('button',{name:'定位规则 检修通道 · 全高度禁入',exact:true}).click();await page.waitForTimeout(200);assert.ok((await page.locator('.sim-inspector').innerText()).includes('全高度禁止进入'));await shot('maintenance-inspection');
+await page.getByRole('button',{name:'总览',exact:true}).click();await page.getByLabel('作业区标线与规则',{exact:true}).uncheck();await page.waitForTimeout(100);assert.equal(await page.evaluate(()=>window.__view.world.operations.zones.length),4);await page.getByLabel('作业区标线与规则',{exact:true}).check();checks.push({name:'selected rule inspection and display toggle preserve rules',pass:true});
+await page.getByLabel('播放倍率',{exact:true}).selectOption('4');await page.getByRole('button',{name:'执行预览',exact:true}).click();await page.waitForFunction(()=>window.__mission?.operationPhase==='service',null,{timeout:40000});await page.getByRole('button',{name:'暂停',exact:true}).click();await shot('service-state');const boxes=await page.evaluate(()=>{const v=window.__view;const labels=Array.from(document.querySelectorAll('.mission-label')).filter(el=>el.textContent.includes('R01')||el.textContent.includes('作业'));return labels.map(el=>({text:el.textContent,box:el.getBoundingClientRect().toJSON()}));});checks.push({name:'service label positions',pass:true,boxes});assert.ok((await page.locator('.operation-live').innerText()).includes('到站作业'));checks.push({name:'actual preview shows timed service phase',pass:true});
+await load('factory');await page.getByRole('button',{name:'工况与校核',exact:true}).click();await page.getByLabel('工业工况',{exact:true}).selectOption('maintenance');await page.waitForFunction(()=>window.__view?.world.operations?.profile==='maintenance');await page.getByRole('button',{name:'校核当前场景',exact:true}).click();await page.getByText('静态校核通过',{exact:true}).waitFor();await page.locator('.sim-controls').evaluate(el=>el.scrollTop=0);await shot('factory-operations');
+await page.getByRole('button',{name:'现场视角',exact:true}).click();await page.waitForTimeout(200);await shot('factory-onsite');checks.push({name:'factory operations and onsite view',pass:true});
+await page.setViewportSize({width:390,height:844});await load('warehouse');await page.getByRole('button',{name:'工况与校核',exact:true}).click();await page.getByLabel('工业工况',{exact:true}).selectOption('maintenance');await page.waitForFunction(()=>window.__view?.world.operations?.profile==='maintenance');await shot('mobile-workspace');
+assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));checks.push({name:'390px mobile no page overflow',pass:true});
+await page.getByRole('button',{name:'任务配置',exact:true}).click();await page.getByLabel('场景布局',{exact:true}).selectOption('legacy');await page.waitForFunction(()=>window.__view?.world.layout==='legacy');assert.equal(await page.evaluate(()=>window.__view.world.operations??null),null);checks.push({name:'legacy layout clears rules without deleting historical geometry',pass:true});
+}catch(error){checks.push({name:'browser integration',pass:false,error:error.message});await shot('failure');process.exitCode=1;}
+finally{const report={checks,pageErrors:errors};fs.writeFileSync(out+'/browser-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));await browser.close();}
+})();

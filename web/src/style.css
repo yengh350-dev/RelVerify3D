@@ -2679,11 +2679,18 @@ progress {
 @media (max-width: 800px) {
   .sidebar {
     transform: translateX(-100%);
-    transition: transform 0.2s ease-out;
+    /* Keep drawer state immediate while an expensive WebGL frame is pending;
+       a transform transition can otherwise cover controls after closing. */
+    transition: none;
+    visibility: hidden;
+    pointer-events: none;
     width: 224px;
   }
   .sidebar.open {
     transform: none;
+    transition: none;
+    visibility: visible;
+    pointer-events: auto;
   }
   .sidebar-scrim {
     display: block;

@@ -1,0 +1,77 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || "playwright");
+const assert=require("node:assert/strict"),fs=require("node:fs/promises"),{fork}=require("node:child_process"),{once}=require("node:events");
+const {join,resolve}=require("node:path"),{tmpdir}=require("node:os"),{setTimeout:delay}=require("node:timers/promises");
+(async()=>{
+ const root=resolve(__dirname,".."),port=process.env.RV_QA_PORT||"4732",base="http://127.0.0.1:"+port;
+ const store=await fs.mkdtemp(join(tmpdir(),"rv48-survey-ui-"));
+ const child=fork(join(root,"server/index.mjs"),[],{cwd:root,env:{...process.env,PORT:String(port),RV_ORIGIN:base,RV_STORAGE:store,RV_TEST_MODE:"1"},stdio:["ignore","ignore","inherit","ipc"]});
+ const exited=once(child,"exit");let browser;
+ try {
+  await Promise.race([once(child,"message",{signal:AbortSignal.timeout(60000)}),exited.then(()=>{throw Error("service exited")})]);
+  browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:["--use-angle=swiftshader","--enable-unsafe-swiftshader"]});
+  const page=await browser.newPage({viewport:{width:1440,height:980}}),errors=[];
+  page.on("pageerror",e=>errors.push(e.message));
+  const post=async(path,data)=>{const r=await page.request.post(base+"/api/v1"+path,{data,headers:{"X-RV-Client":"web"}});assert.ok(r.ok(),await r.text());return (await r.json()).data;};
+  const get=async(path)=>(await (await page.request.get(base+"/api/v1"+path)).json()).data;
+  const p=await post("/projects",{name:"工位坐标复测",domain:"workcell"});
+  const {MISSION_TASKS}=await import("../dist/mission-catalog.js"),{configuredWorld}=await import("../dist/scenario-config.js");
+  const {DEVICES,clearance}=await import("../dist/mission-engine.js");
+  const raw=structuredClone(MISSION_TASKS.find(t=>t.id==="wc-redock").config);
+  const source=await post("/projects/"+p.id+"/scenarios",{name:"中间夹具原测量",config:raw});
+  await page.goto(base+"/simulate?scenario="+source.id);
+  const goalsTab=page.getByRole("button",{name:"任务点",exact:true});await goalsTab.click();
+  const submit=page.getByRole("button",{name:"提交服务端实验"}), x2=page.getByLabel("T2 X 坐标");
+  await page.getByLabel("坐标录入单位").selectOption("mm");
+  assert.equal(await x2.inputValue(),"780");
+  await x2.fill("789.25");await x2.press("Tab");
+  await page.getByRole("button",{name:"将 T4 对齐到 T2"}).waitFor();
+  assert.ok(await submit.isDisabled());assert.ok(await page.getByRole("button",{name:"执行预览",exact:true}).isDisabled());
+  assert.ok(await page.getByRole("button",{name:"应用 1 个站点坐标"}).isDisabled());
+  await page.getByRole("button",{name:"工况与校核",exact:true}).click();
+  await page.getByRole("button",{name:"继续编辑坐标"}).click();assert.equal(await x2.inputValue(),"789.25");
+  await page.getByRole("button",{name:"将 T4 对齐到 T2"}).click();
+  await x2.press("Enter");await page.waitForFunction(()=>!document.querySelector(".survey-pending"));
+  await page.waitForFunction(()=>document.activeElement?.getAttribute("aria-label")==="T2 X 坐标");
+  assert.equal(await page.getByLabel("T4 X 坐标").inputValue(),"789.25");
+  await x2.fill("-");await x2.press("Escape");assert.equal(await x2.inputValue(),"789.25");
+  await page.setViewportSize({width:390,height:844});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  if(process.env.RV_QA_SCREENSHOTS){await fs.mkdir(process.env.RV_QA_SCREENSHOTS,{recursive:true});await page.locator(".station-survey").screenshot({path:join(process.env.RV_QA_SCREENSHOTS,"station-survey-mobile.png")});}
+  await submit.click();await page.waitForURL(u=>u.pathname==="/experiments"&&u.searchParams.has("run"));
+  const id=new URL(page.url()).searchParams.get("run");let run;
+  for(let i=0;i<90;i++){run=await get("/runs/"+id);if(run.status==="completed")break;await delay(200);}
+  assert.equal(run?.result?.metrics.status,"completed");assert.equal(run.config.goals[1].pos[0],.78925);
+  assert.deepEqual(run.config.goals[1].pos,run.config.goals[3].pos);
+  assert.deepEqual((await get("/scenarios/"+source.id)).config.goals,source.config.goals);
+  const cfg=structuredClone(MISSION_TASKS.find(t=>t.id==="wh-crossdock-merge").config);
+  const w=configuredWorld(cfg),x=w.size[0]/2-DEVICES.robot.radius-.25;
+  for(let z=-w.size[1]/2+1;z<w.size[1]/2;z++){const pos=[x,w.start[1],z];if(Math.abs(clearance(w,pos,w.device,0,false)-.25)<1e-6){cfg.goals[0].pos=pos;break;}}
+  assert.ok(Math.abs(clearance(w,cfg.goals[0].pos,w.device,0,false)-.25)<1e-6);
+  const scene=await post("/projects/"+p.id+"/scenarios",{name:"边界站点",config:cfg});
+  await page.goto(base+"/simulate?scenario="+scene.id);await page.getByLabel("安全间距 / m").fill("0.6");
+  await page.getByRole("button",{name:"工况与校核",exact:true}).click();
+  await page.getByRole("button",{name:"校正 T1 坐标"}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute("aria-label")==="T1 X 坐标");
+  const axis=page.getByLabel("T1 X 坐标"),zAxis=page.getByLabel("T1 Z 坐标");
+  await axis.fill(String(w.obstacles[0].x));await zAxis.fill(String(w.obstacles[0].z));
+  const row=axis.locator("xpath=ancestor::div[contains(@class,'survey-station')]");
+  assert.ok((await row.innerText()).includes("净距"));await row.getByRole("button",{name:"定位限制障碍"}).click();
+  assert.ok(await submit.isDisabled());
+  await page.goto(base+"/simulate?task=cp-counterflow");
+  const arrival=page.getByLabel("到站判定半径 / m");
+  assert.equal(await arrival.inputValue(),"0.1");
+  await arrival.selectOption("0.005");
+  await page.reload();await page.waitForFunction(()=>document.querySelector(".world-canvas canvas"));
+  assert.equal(await arrival.inputValue(),"0.005");
+  const device=page.getByLabel("具身设备");
+  await device.selectOption("car");assert.equal(await arrival.count(),0);
+  await device.selectOption("robot");assert.equal(await arrival.inputValue(),"0.1");
+  await arrival.selectOption("0.005");
+  await page.getByRole("button",{name:"保存配置",exact:true}).click();
+  await page.waitForURL(u=>u.pathname==="/simulate"&&u.searchParams.has("scenario"));
+  const precision=await get("/scenarios/"+new URL(page.url()).searchParams.get("scenario"));
+  assert.equal(precision.config.arrivalTolerance_m,.005);
+  assert.deepEqual(errors,[]);
+  console.log(JSON.stringify({device:"arm",fixtureGoals:["T2","T4"],originalX_m:.78,appliedX_m:.78925,workerStatus:run.result.metrics.status,arrivalRadius_m:precision.config.arrivalTolerance_m,arrivalSurvivedReload:true,unsupportedDeviceClearsRadius:true,sourceUnchanged:true,draftSavedOnTabChange:true,keyboardCommitAndUndo:true,mobileWidth:390,obstacleIdentified:true,invalidSubmitBlocked:true,preflightFocusRestored:true,pageErrors:errors}));
+ }finally{try{await browser?.close();}finally{child.kill("SIGTERM");await exited;await fs.rm(store,{recursive:true,force:true});}}
+})().catch(e=>{console.error(e);process.exitCode=1;});

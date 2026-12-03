@@ -1,0 +1,547 @@
+{
+  "schema": "relverify3d.correction-scale.v1",
+  "synthetic": true,
+  "seed": 68468958,
+  "protocol": "Fixed-seed synthetic QA on a temporary disk database initialized by the production SQLite schema. Raw per-shift quantity sequences are the independent oracle. Each scope checks summary counts and every current/trailing audit CSV row, version, quantity and target outcome. No field data or throughput measurement.",
+  "command": "./runtime/node tests/v414-correction-scale.mjs",
+  "node": "v24.12.0",
+  "sqlite": "3.50.4",
+  "indices": [
+    "shift_correction_first",
+    "shift_correction_recent",
+    "sqlite_autoindex_shift_trial_corrections_1",
+    "sqlite_autoindex_shift_trial_corrections_2"
+  ],
+  "oracleInputSHA256": "f907f21e582cf6da8406498f07f3092d82a93988dc85a1a4e8e0e9fbffc7fef0",
+  "projects": 5,
+  "pilots": 24,
+  "scopesVerified": 30,
+  "distribution": {
+    "frozen": 569,
+    "closedUnmodified": 1339,
+    "oneToThreeChanges": 2607,
+    "fourToEightChanges": 185,
+    "twentyToFiftyChanges": 100,
+    "legacyUnversionedFrozen": 302,
+    "legacyUnversionedClosed": 674
+  },
+  "totals": {
+    "shifts": 4800,
+    "entries": 9883,
+    "revisedTrials": 2892,
+    "upgraded": 705,
+    "downgraded": 766
+  },
+  "scopes": [
+    {
+      "projectId": "factory-0",
+      "pilotId": null,
+      "shifts": 1200,
+      "entries": 2535,
+      "revisedTrials": 734,
+      "upgraded": 177,
+      "downgraded": 204,
+      "effectiveLedger": {
+        "dataRows": 1200,
+        "sha256": "1e5949f67294d2e99730de4a75b15f713c4760472fd4ba1baa213cc2cc57f20f"
+      },
+      "correctionLedger": {
+        "dataRows": 2535,
+        "sha256": "e6549a5ef7cbed3b3969fae2cb68a934ba1d524e59c56e292985e9b8493f6f5c"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-0",
+      "shifts": 240,
+      "entries": 589,
+      "revisedTrials": 145,
+      "upgraded": 35,
+      "downgraded": 37,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "eb10f32b7a497a28b99cf6e010de5de65464d87fbff9ca8c7546c43c7f6236f2"
+      },
+      "correctionLedger": {
+        "dataRows": 589,
+        "sha256": "ad65a30a56195f67fd2ffa72a0eac685a7647b38cb10dd4165f57ae0e592c46a"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-1",
+      "shifts": 240,
+      "entries": 451,
+      "revisedTrials": 152,
+      "upgraded": 33,
+      "downgraded": 42,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "5fa6e587fc7521a39a1e43c1bbca269d08c0ffa51cbb1c1bad53eb7c78b05ea0"
+      },
+      "correctionLedger": {
+        "dataRows": 451,
+        "sha256": "89cfbd67cbf583411301d5657b99721e5a3b640ad0442e504b96da2be06d6082"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-2",
+      "shifts": 240,
+      "entries": 529,
+      "revisedTrials": 143,
+      "upgraded": 43,
+      "downgraded": 40,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "534e955fd16fb0f09fd89aa40aad25b377a8cda5f9536651fe68d3826d88e501"
+      },
+      "correctionLedger": {
+        "dataRows": 529,
+        "sha256": "13e647760bd3c9afc814df0f272730fdf4be501bf68ce025ea03061b16924fb0"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-3",
+      "shifts": 240,
+      "entries": 497,
+      "revisedTrials": 147,
+      "upgraded": 31,
+      "downgraded": 38,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "dc7fafb654de6b985cd91dde2e33922f999c249c630692dd290237187339b986"
+      },
+      "correctionLedger": {
+        "dataRows": 497,
+        "sha256": "61e0a34fd93ea5346b4589e5369e0a49d9e4d9dd34b74faebfda2cbf73f76a22"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-4",
+      "shifts": 240,
+      "entries": 469,
+      "revisedTrials": 147,
+      "upgraded": 35,
+      "downgraded": 47,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "550a9a6155073d0018c4cd93e089de2cc5f385541c59eed2c2d93bb0959a2dec"
+      },
+      "correctionLedger": {
+        "dataRows": 469,
+        "sha256": "69f4215b73396e74d4727a1530a2b152a9c7474342d9ccc6c38fd7414756b8e6"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-0-pilot-5",
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": null,
+      "shifts": 1200,
+      "entries": 2108,
+      "revisedTrials": 715,
+      "upgraded": 184,
+      "downgraded": 182,
+      "effectiveLedger": {
+        "dataRows": 1200,
+        "sha256": "5c0d3214b11f6c69fd1b6dcead1ff891674026cc8c9bcb35f3fb5f202c128b0d"
+      },
+      "correctionLedger": {
+        "dataRows": 2108,
+        "sha256": "5562cb4716812f8c3d2a3cfea61f069a839521c2c04bece22122f7f33a540825"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-0",
+      "shifts": 240,
+      "entries": 411,
+      "revisedTrials": 153,
+      "upgraded": 45,
+      "downgraded": 32,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "6ad9f782dc60283b194d4fc3bd55ac961600e8c8bfcef518cdd1cfc2025a4e7a"
+      },
+      "correctionLedger": {
+        "dataRows": 411,
+        "sha256": "c68b8c3df6953d7e42799975709ee9f08672ead9eb0b4ebbb7c448ddb8daec17"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-1",
+      "shifts": 240,
+      "entries": 468,
+      "revisedTrials": 153,
+      "upgraded": 34,
+      "downgraded": 38,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "f9de8203e05156d5c1143f56f641a32adb5baca4d8749f48854376d70535ed72"
+      },
+      "correctionLedger": {
+        "dataRows": 468,
+        "sha256": "82154143fa8f60a2f6634c1c1f0aa29e36b2a5fbce79e4c1f45170a441e813ab"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-2",
+      "shifts": 240,
+      "entries": 370,
+      "revisedTrials": 136,
+      "upgraded": 34,
+      "downgraded": 35,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "cf3134709c1acc376f6bb57a35f081d8a0462cbef25da1270e211c62ce96e348"
+      },
+      "correctionLedger": {
+        "dataRows": 370,
+        "sha256": "1d5292ae67821aea6b9f2864f4875fb5279b1769c8841176164560ad94b4736b"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-3",
+      "shifts": 240,
+      "entries": 432,
+      "revisedTrials": 142,
+      "upgraded": 36,
+      "downgraded": 36,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "e45135f01c9c8e90e4464244b831c8460f2abcd88e2adfd9bf28f4718f6163a9"
+      },
+      "correctionLedger": {
+        "dataRows": 432,
+        "sha256": "29d44361240b0df81418d05a2e00caeaa70af06f1a5c29e00add60173ee1ac88"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-4",
+      "shifts": 240,
+      "entries": 427,
+      "revisedTrials": 131,
+      "upgraded": 35,
+      "downgraded": 41,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "d02c3ca5ac1724ded278aebd316c775c44c5a87cca4569b2205cddacaa963033"
+      },
+      "correctionLedger": {
+        "dataRows": 427,
+        "sha256": "b7f463a546e9a8a39f74d1531719cb57e7282ccf8f693d2ebb3f672ba6ebdf12"
+      }
+    },
+    {
+      "projectId": "factory-1",
+      "pilotId": "factory-1-pilot-5",
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": null,
+      "shifts": 1200,
+      "entries": 2834,
+      "revisedTrials": 735,
+      "upgraded": 178,
+      "downgraded": 188,
+      "effectiveLedger": {
+        "dataRows": 1200,
+        "sha256": "7dfe478719029d8e797de3b197ec3745229566aa48a529bc1c7a1c82b09ca314"
+      },
+      "correctionLedger": {
+        "dataRows": 2834,
+        "sha256": "469f40412e78bb33ddccade24b45f612841e5b5d5c722db67fb249e68b50f871"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-0",
+      "shifts": 240,
+      "entries": 687,
+      "revisedTrials": 141,
+      "upgraded": 39,
+      "downgraded": 27,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "0dcfce833630c4b1f1d6f3a45f5c73f1e9735babea2d7bb6e711a87b31beca41"
+      },
+      "correctionLedger": {
+        "dataRows": 687,
+        "sha256": "86a9312eecc06240a5c773f71814c8697138033f67a0abdee98b2040da671485"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-1",
+      "shifts": 240,
+      "entries": 379,
+      "revisedTrials": 135,
+      "upgraded": 27,
+      "downgraded": 38,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "45a92257a16f77e86fc5cce6fb329ad1645766ee5fbfe01fa1a88f9e409aaa94"
+      },
+      "correctionLedger": {
+        "dataRows": 379,
+        "sha256": "ecd84e5f742fb860c2fcaa90817d24b57acd344728bb169128ccfeecf4b868d7"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-2",
+      "shifts": 240,
+      "entries": 605,
+      "revisedTrials": 157,
+      "upgraded": 44,
+      "downgraded": 35,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "85358183067c4f04b98d481798ca2dedc475297fb503e058a630b2cfc0180c17"
+      },
+      "correctionLedger": {
+        "dataRows": 605,
+        "sha256": "617e81c843590b05ebac9cb8e00909d5e9ed98b032fb44e5587ddae500a7aa80"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-3",
+      "shifts": 240,
+      "entries": 595,
+      "revisedTrials": 153,
+      "upgraded": 33,
+      "downgraded": 51,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "75397294257d7857a894b9a80f25ece0360d5738230e36c771a88297a5d1722f"
+      },
+      "correctionLedger": {
+        "dataRows": 595,
+        "sha256": "c85d3d33b951bd2183e48d7b5d6f80a2e01feae4ce7ba300e51932202cae7848"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-4",
+      "shifts": 240,
+      "entries": 568,
+      "revisedTrials": 149,
+      "upgraded": 35,
+      "downgraded": 37,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "1b194bf49de8f66958dca6ec5e6375ac0f6f1f170a22bd9c746daebeb617697b"
+      },
+      "correctionLedger": {
+        "dataRows": 568,
+        "sha256": "10d0191ab9ccebe24f0b5baecedb8110e32f43129f4c8b9f6d10ff8f8c9b9d37"
+      }
+    },
+    {
+      "projectId": "factory-2",
+      "pilotId": "factory-2-pilot-5",
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": null,
+      "shifts": 1200,
+      "entries": 2406,
+      "revisedTrials": 708,
+      "upgraded": 166,
+      "downgraded": 192,
+      "effectiveLedger": {
+        "dataRows": 1200,
+        "sha256": "4f791e820f6d2e0b04f46d56ea3b6cdc905fc8e53a93e5dd632bf8a42ea9769a"
+      },
+      "correctionLedger": {
+        "dataRows": 2406,
+        "sha256": "7897c8c07409b8064111ae1a399f2fe1578f329b78bc37f5bbde783b7d39cdfd"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-0",
+      "shifts": 240,
+      "entries": 525,
+      "revisedTrials": 141,
+      "upgraded": 38,
+      "downgraded": 44,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "2c052093e4b7a765bb470f1f33146e594525db13c3fea78eb31f9ece65ee089c"
+      },
+      "correctionLedger": {
+        "dataRows": 525,
+        "sha256": "93b8a526cb63577911e810ca1fe0019d7bc78936910729fe4128d9f328be2b28"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-1",
+      "shifts": 240,
+      "entries": 513,
+      "revisedTrials": 136,
+      "upgraded": 32,
+      "downgraded": 37,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "7f129f78d4903ad448a3e087c5721e83617c3e2ecf45b2f8da0a5974ca861fc5"
+      },
+      "correctionLedger": {
+        "dataRows": 513,
+        "sha256": "6129ad910df2d8a617302cd623ba5d20593d2308c483923dd140564ec084ba6c"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-2",
+      "shifts": 240,
+      "entries": 463,
+      "revisedTrials": 149,
+      "upgraded": 25,
+      "downgraded": 38,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "641fd392e94e08924ee5a99ec21e44facdc77a2eb1745fe515ec8b409ac925b5"
+      },
+      "correctionLedger": {
+        "dataRows": 463,
+        "sha256": "d7a69e76b4a4ba09fa1c3de5f35a5730469240776dc5559880fcd46984a53cae"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-3",
+      "shifts": 240,
+      "entries": 447,
+      "revisedTrials": 142,
+      "upgraded": 35,
+      "downgraded": 40,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "4570be7b102a9810f1a00fa1ca6116895510b3eea071aa7b146cb6dde77736c1"
+      },
+      "correctionLedger": {
+        "dataRows": 447,
+        "sha256": "9eed99ea28f9afa24943e53572208b66c7ed984b4c40773ae91d1e97c1692997"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-4",
+      "shifts": 240,
+      "entries": 458,
+      "revisedTrials": 140,
+      "upgraded": 36,
+      "downgraded": 33,
+      "effectiveLedger": {
+        "dataRows": 240,
+        "sha256": "f2932bf6bbc941300cd17c10552bdb868e1a63ae659d7ef283f87f52a6ec77d4"
+      },
+      "correctionLedger": {
+        "dataRows": 458,
+        "sha256": "c50ef585f3161b929ebf7a6e8430aa145eb1824a2a4710d8878689021d2f8388"
+      }
+    },
+    {
+      "projectId": "factory-3",
+      "pilotId": "factory-3-pilot-5",
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    },
+    {
+      "projectId": "factory-4",
+      "pilotId": null,
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    },
+    {
+      "projectId": "factory-0",
+      "pilotId": "factory-1-pilot-0",
+      "shifts": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0,
+      "effectiveLedger": {
+        "dataRows": 0,
+        "sha256": "b70795d88a869f6f9d21a911d10d8511a4ad432e23bc21e0adc85347082bb1de"
+      },
+      "correctionLedger": {
+        "dataRows": 0,
+        "sha256": "6e94005e2f8eb425f3a2942d490cf7dc4ef9fcc4d79a676e3650b16a7f837ee6"
+      }
+    }
+  ]
+}

@@ -5,7 +5,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 3,
     "snippet": "Undocumented color #bfd3f5 is outside DESIGN.md colors",
     "ignoreValue": "#bfd3f5"
@@ -16,7 +16,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 3,
     "snippet": "Undocumented color #122c50 is outside DESIGN.md colors",
     "ignoreValue": "#122c50"
@@ -27,7 +27,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 3,
     "snippet": "Undocumented color #bdc7d2 is outside DESIGN.md colors",
     "ignoreValue": "#bdc7d2"
@@ -38,7 +38,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 3,
     "snippet": "Undocumented color #3977d4 is outside DESIGN.md colors",
     "ignoreValue": "#3977d4"
@@ -49,7 +49,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #15377016 is outside DESIGN.md colors",
     "ignoreValue": "#15377016"
@@ -60,7 +60,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #214f9c is outside DESIGN.md colors",
     "ignoreValue": "#214f9c"
@@ -71,7 +71,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #15377022 is outside DESIGN.md colors",
     "ignoreValue": "#15377022"
@@ -82,7 +82,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #cdd6e1 is outside DESIGN.md colors",
     "ignoreValue": "#cdd6e1"
@@ -93,7 +93,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #f0f4fb is outside DESIGN.md colors",
     "ignoreValue": "#f0f4fb"
@@ -104,7 +104,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #aabedb is outside DESIGN.md colors",
     "ignoreValue": "#aabedb"
@@ -115,7 +115,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #28714a is outside DESIGN.md colors",
     "ignoreValue": "#28714a"
@@ -126,7 +126,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #bdd9c8 is outside DESIGN.md colors",
     "ignoreValue": "#bdd9c8"
@@ -137,7 +137,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #926017 is outside DESIGN.md colors",
     "ignoreValue": "#926017"
@@ -148,7 +148,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #4f5e70 is outside DESIGN.md colors",
     "ignoreValue": "#4f5e70"
@@ -159,7 +159,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #c8d2dd is outside DESIGN.md colors",
     "ignoreValue": "#c8d2dd"
@@ -170,7 +170,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #739bd3 is outside DESIGN.md colors",
     "ignoreValue": "#739bd3"
@@ -181,7 +181,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "Undocumented color #536273 is outside DESIGN.md colors",
     "ignoreValue": "#536273"
@@ -192,7 +192,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 4,
     "snippet": "font-size: 11px is off the DESIGN.md type ramp",
     "ignoreValue": "11px"
@@ -203,7 +203,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #1d2532 is outside DESIGN.md colors",
     "ignoreValue": "#1d2532"
@@ -214,7 +214,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #111923 is outside DESIGN.md colors",
     "ignoreValue": "#111923"
@@ -225,7 +225,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #b8c8e1 is outside DESIGN.md colors",
     "ignoreValue": "#b8c8e1"
@@ -236,7 +236,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #a8bedf is outside DESIGN.md colors",
     "ignoreValue": "#a8bedf"
@@ -247,7 +247,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #9eafc5 is outside DESIGN.md colors",
     "ignoreValue": "#9eafc5"
@@ -258,7 +258,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #435065 is outside DESIGN.md colors",
     "ignoreValue": "#435065"
@@ -269,7 +269,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #b6c2d2 is outside DESIGN.md colors",
     "ignoreValue": "#b6c2d2"
@@ -280,7 +280,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #2b3545 is outside DESIGN.md colors",
     "ignoreValue": "#2b3545"
@@ -291,7 +291,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #354967 is outside DESIGN.md colors",
     "ignoreValue": "#354967"
@@ -302,7 +302,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #c0cddd is outside DESIGN.md colors",
     "ignoreValue": "#c0cddd"
@@ -313,7 +313,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #2d394b is outside DESIGN.md colors",
     "ignoreValue": "#2d394b"
@@ -324,7 +324,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #465970 is outside DESIGN.md colors",
     "ignoreValue": "#465970"
@@ -335,7 +335,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #e2e9f3 is outside DESIGN.md colors",
     "ignoreValue": "#e2e9f3"
@@ -346,7 +346,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #3a4960 is outside DESIGN.md colors",
     "ignoreValue": "#3a4960"
@@ -357,7 +357,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "Undocumented color #677386 is outside DESIGN.md colors",
     "ignoreValue": "#677386"
@@ -368,7 +368,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "font-size: 21px is off the DESIGN.md type ramp",
     "ignoreValue": "21px"
@@ -379,7 +379,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 5,
     "snippet": "font-size: 10px is off the DESIGN.md type ramp",
     "ignoreValue": "10px"
@@ -390,7 +390,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #d8e0e9 is outside DESIGN.md colors",
     "ignoreValue": "#d8e0e9"
@@ -401,7 +401,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #e8effa is outside DESIGN.md colors",
     "ignoreValue": "#e8effa"
@@ -412,7 +412,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #244f90 is outside DESIGN.md colors",
     "ignoreValue": "#244f90"
@@ -423,7 +423,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #a8bdda is outside DESIGN.md colors",
     "ignoreValue": "#a8bdda"
@@ -434,7 +434,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #edf3fb is outside DESIGN.md colors",
     "ignoreValue": "#edf3fb"
@@ -445,7 +445,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #cfd9e5 is outside DESIGN.md colors",
     "ignoreValue": "#cfd9e5"
@@ -456,7 +456,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #677588 is outside DESIGN.md colors",
     "ignoreValue": "#677588"
@@ -467,7 +467,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #244c85 is outside DESIGN.md colors",
     "ignoreValue": "#244c85"
@@ -478,7 +478,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #285fbb is outside DESIGN.md colors",
     "ignoreValue": "#285fbb"
@@ -489,7 +489,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #6c7a8b is outside DESIGN.md colors",
     "ignoreValue": "#6c7a8b"
@@ -500,7 +500,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #e1e6ed is outside DESIGN.md colors",
     "ignoreValue": "#e1e6ed"
@@ -511,7 +511,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #8baad4 is outside DESIGN.md colors",
     "ignoreValue": "#8baad4"
@@ -522,7 +522,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #edf3fc is outside DESIGN.md colors",
     "ignoreValue": "#edf3fc"
@@ -533,7 +533,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #f1f5fb is outside DESIGN.md colors",
     "ignoreValue": "#f1f5fb"
@@ -544,7 +544,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #dbe3ee is outside DESIGN.md colors",
     "ignoreValue": "#dbe3ee"
@@ -555,7 +555,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #45638c is outside DESIGN.md colors",
     "ignoreValue": "#45638c"
@@ -566,7 +566,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #d9e7fa is outside DESIGN.md colors",
     "ignoreValue": "#d9e7fa"
@@ -577,7 +577,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #aec5e8 is outside DESIGN.md colors",
     "ignoreValue": "#aec5e8"
@@ -588,7 +588,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #617286 is outside DESIGN.md colors",
     "ignoreValue": "#617286"
@@ -599,7 +599,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #617082 is outside DESIGN.md colors",
     "ignoreValue": "#617082"
@@ -610,7 +610,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #a93430 is outside DESIGN.md colors",
     "ignoreValue": "#a93430"
@@ -621,7 +621,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #fff3f1 is outside DESIGN.md colors",
     "ignoreValue": "#fff3f1"
@@ -632,7 +632,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "Undocumented color #efc8c2 is outside DESIGN.md colors",
     "ignoreValue": "#efc8c2"
@@ -643,7 +643,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "font-size: 9px is off the DESIGN.md type ramp",
     "ignoreValue": "9px"
@@ -654,7 +654,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 6,
     "snippet": "font-size: 13px is off the DESIGN.md type ramp",
     "ignoreValue": "13px"
@@ -665,7 +665,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #f3f6fa is outside DESIGN.md colors",
     "ignoreValue": "#f3f6fa"
@@ -676,7 +676,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #627387 is outside DESIGN.md colors",
     "ignoreValue": "#627387"
@@ -687,7 +687,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #d6dee8 is outside DESIGN.md colors",
     "ignoreValue": "#d6dee8"
@@ -698,7 +698,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #4b5d73 is outside DESIGN.md colors",
     "ignoreValue": "#4b5d73"
@@ -709,7 +709,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #e7effb is outside DESIGN.md colors",
     "ignoreValue": "#e7effb"
@@ -720,7 +720,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #b8cbe5 is outside DESIGN.md colors",
     "ignoreValue": "#b8cbe5"
@@ -731,7 +731,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #285fa5 is outside DESIGN.md colors",
     "ignoreValue": "#285fa5"
@@ -742,7 +742,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #5a6c81 is outside DESIGN.md colors",
     "ignoreValue": "#5a6c81"
@@ -753,7 +753,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #d9e0e7 is outside DESIGN.md colors",
     "ignoreValue": "#d9e0e7"
@@ -764,7 +764,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #3e526b is outside DESIGN.md colors",
     "ignoreValue": "#3e526b"
@@ -775,7 +775,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #c8d4e1 is outside DESIGN.md colors",
     "ignoreValue": "#c8d4e1"
@@ -786,7 +786,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #286dcc is outside DESIGN.md colors",
     "ignoreValue": "#286dcc"
@@ -797,7 +797,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #d9822b is outside DESIGN.md colors",
     "ignoreValue": "#d9822b"
@@ -808,7 +808,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #b7c7db is outside DESIGN.md colors",
     "ignoreValue": "#b7c7db"
@@ -819,7 +819,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #405875 is outside DESIGN.md colors",
     "ignoreValue": "#405875"
@@ -830,7 +830,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #263a5517 is outside DESIGN.md colors",
     "ignoreValue": "#263a5517"
@@ -841,7 +841,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #89a8d2 is outside DESIGN.md colors",
     "ignoreValue": "#89a8d2"
@@ -852,7 +852,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #315a8f is outside DESIGN.md colors",
     "ignoreValue": "#315a8f"
@@ -863,7 +863,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #e2edff is outside DESIGN.md colors",
     "ignoreValue": "#e2edff"
@@ -874,7 +874,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #2d66b8 is outside DESIGN.md colors",
     "ignoreValue": "#2d66b8"
@@ -885,7 +885,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #263a53 is outside DESIGN.md colors",
     "ignoreValue": "#263a53"
@@ -896,7 +896,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #eef4fd is outside DESIGN.md colors",
     "ignoreValue": "#eef4fd"
@@ -907,7 +907,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #5b6472 is outside DESIGN.md colors",
     "ignoreValue": "#5b6472"
@@ -918,7 +918,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #475c77 is outside DESIGN.md colors",
     "ignoreValue": "#475c77"
@@ -929,7 +929,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #334c6e is outside DESIGN.md colors",
     "ignoreValue": "#334c6e"
@@ -940,7 +940,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #344b68 is outside DESIGN.md colors",
     "ignoreValue": "#344b68"
@@ -951,7 +951,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #405675 is outside DESIGN.md colors",
     "ignoreValue": "#405675"
@@ -962,7 +962,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #bccbdc is outside DESIGN.md colors",
     "ignoreValue": "#bccbdc"
@@ -973,7 +973,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #536982 is outside DESIGN.md colors",
     "ignoreValue": "#536982"
@@ -984,7 +984,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #cbd6e3 is outside DESIGN.md colors",
     "ignoreValue": "#cbd6e3"
@@ -995,7 +995,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "Undocumented color #334c6b is outside DESIGN.md colors",
     "ignoreValue": "#334c6b"
@@ -1006,7 +1006,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "font-size: 19px is off the DESIGN.md type ramp",
     "ignoreValue": "19px"
@@ -1017,7 +1017,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 7,
     "snippet": "font-size: 11px is off the DESIGN.md type ramp",
     "ignoreValue": "11px"
@@ -1028,7 +1028,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #263b58 is outside DESIGN.md colors",
     "ignoreValue": "#263b58"
@@ -1039,7 +1039,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #dce3eb is outside DESIGN.md colors",
     "ignoreValue": "#dce3eb"
@@ -1050,7 +1050,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #e0e6ee is outside DESIGN.md colors",
     "ignoreValue": "#e0e6ee"
@@ -1061,7 +1061,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #ad4947 is outside DESIGN.md colors",
     "ignoreValue": "#ad4947"
@@ -1072,7 +1072,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #347958 is outside DESIGN.md colors",
     "ignoreValue": "#347958"
@@ -1083,7 +1083,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #356bbb is outside DESIGN.md colors",
     "ignoreValue": "#356bbb"
@@ -1094,7 +1094,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #798695 is outside DESIGN.md colors",
     "ignoreValue": "#798695"
@@ -1105,7 +1105,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #64768b is outside DESIGN.md colors",
     "ignoreValue": "#64768b"
@@ -1116,7 +1116,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #62748a is outside DESIGN.md colors",
     "ignoreValue": "#62748a"
@@ -1127,7 +1127,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #304b70 is outside DESIGN.md colors",
     "ignoreValue": "#304b70"
@@ -1138,7 +1138,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #61758c is outside DESIGN.md colors",
     "ignoreValue": "#61758c"
@@ -1149,7 +1149,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #7c8797 is outside DESIGN.md colors",
     "ignoreValue": "#7c8797"
@@ -1160,7 +1160,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #637389 is outside DESIGN.md colors",
     "ignoreValue": "#637389"
@@ -1171,7 +1171,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #506580 is outside DESIGN.md colors",
     "ignoreValue": "#506580"
@@ -1182,7 +1182,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #61738b is outside DESIGN.md colors",
     "ignoreValue": "#61738b"
@@ -1193,7 +1193,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #354e70 is outside DESIGN.md colors",
     "ignoreValue": "#354e70"
@@ -1204,7 +1204,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #dce3ed is outside DESIGN.md colors",
     "ignoreValue": "#dce3ed"
@@ -1215,7 +1215,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #6e7d90 is outside DESIGN.md colors",
     "ignoreValue": "#6e7d90"
@@ -1226,7 +1226,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #fdf4e7 is outside DESIGN.md colors",
     "ignoreValue": "#fdf4e7"
@@ -1237,7 +1237,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #8b641f is outside DESIGN.md colors",
     "ignoreValue": "#8b641f"
@@ -1248,7 +1248,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #dbc7a5 is outside DESIGN.md colors",
     "ignoreValue": "#dbc7a5"
@@ -1259,7 +1259,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #c4dece is outside DESIGN.md colors",
     "ignoreValue": "#c4dece"
@@ -1270,7 +1270,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #e0e6ef is outside DESIGN.md colors",
     "ignoreValue": "#e0e6ef"
@@ -1281,7 +1281,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #6a7b90 is outside DESIGN.md colors",
     "ignoreValue": "#6a7b90"
@@ -1292,7 +1292,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #2a4365 is outside DESIGN.md colors",
     "ignoreValue": "#2a4365"
@@ -1303,7 +1303,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #61728a is outside DESIGN.md colors",
     "ignoreValue": "#61728a"
@@ -1314,7 +1314,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #e2e8ef is outside DESIGN.md colors",
     "ignoreValue": "#e2e8ef"
@@ -1325,7 +1325,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #8e7454 is outside DESIGN.md colors",
     "ignoreValue": "#8e7454"
@@ -1336,7 +1336,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #617188 is outside DESIGN.md colors",
     "ignoreValue": "#617188"
@@ -1347,7 +1347,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #fff8eb is outside DESIGN.md colors",
     "ignoreValue": "#fff8eb"
@@ -1358,7 +1358,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #e9d4ac is outside DESIGN.md colors",
     "ignoreValue": "#e9d4ac"
@@ -1369,7 +1369,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "Undocumented color #7b5c2b is outside DESIGN.md colors",
     "ignoreValue": "#7b5c2b"
@@ -1380,7 +1380,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "font-size: 10px is off the DESIGN.md type ramp",
     "ignoreValue": "10px"
@@ -1391,7 +1391,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "font-size: 15px is off the DESIGN.md type ramp",
     "ignoreValue": "15px"
@@ -1402,7 +1402,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 8,
     "snippet": "font-size: 17px is off the DESIGN.md type ramp",
     "ignoreValue": "17px"
@@ -1413,7 +1413,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #293f5d is outside DESIGN.md colors",
     "ignoreValue": "#293f5d"
@@ -1424,7 +1424,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #63748b is outside DESIGN.md colors",
     "ignoreValue": "#63748b"
@@ -1435,7 +1435,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #d8e1ed is outside DESIGN.md colors",
     "ignoreValue": "#d8e1ed"
@@ -1446,7 +1446,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #4a607e is outside DESIGN.md colors",
     "ignoreValue": "#4a607e"
@@ -1457,7 +1457,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #eaf1fb is outside DESIGN.md colors",
     "ignoreValue": "#eaf1fb"
@@ -1468,7 +1468,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #265793 is outside DESIGN.md colors",
     "ignoreValue": "#265793"
@@ -1479,7 +1479,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #61748d is outside DESIGN.md colors",
     "ignoreValue": "#61748d"
@@ -1490,7 +1490,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #64758c is outside DESIGN.md colors",
     "ignoreValue": "#64758c"
@@ -1501,7 +1501,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #5b6e87 is outside DESIGN.md colors",
     "ignoreValue": "#5b6e87"
@@ -1512,7 +1512,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #748196 is outside DESIGN.md colors",
     "ignoreValue": "#748196"
@@ -1523,7 +1523,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #d7e0ec is outside DESIGN.md colors",
     "ignoreValue": "#d7e0ec"
@@ -1534,7 +1534,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #5c708b is outside DESIGN.md colors",
     "ignoreValue": "#5c708b"
@@ -1545,7 +1545,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #647388 is outside DESIGN.md colors",
     "ignoreValue": "#647388"
@@ -1556,7 +1556,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #39608f is outside DESIGN.md colors",
     "ignoreValue": "#39608f"
@@ -1567,7 +1567,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #283e5b is outside DESIGN.md colors",
     "ignoreValue": "#283e5b"
@@ -1578,7 +1578,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #285fbb is outside DESIGN.md colors",
     "ignoreValue": "#285fbb"
@@ -1589,7 +1589,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "Undocumented color #265e99 is outside DESIGN.md colors",
     "ignoreValue": "#265e99"
@@ -1600,7 +1600,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 9,
     "snippet": "font-size: 25px is off the DESIGN.md type ramp",
     "ignoreValue": "25px"
@@ -1611,7 +1611,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 10,
     "snippet": "font-size: 11px is off the DESIGN.md type ramp",
     "ignoreValue": "11px"
@@ -1622,7 +1622,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "Undocumented color #405b7e is outside DESIGN.md colors",
     "ignoreValue": "#405b7e"
@@ -1633,7 +1633,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "Undocumented color #d3deed is outside DESIGN.md colors",
     "ignoreValue": "#d3deed"
@@ -1644,7 +1644,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 19px is off the DESIGN.md type ramp",
     "ignoreValue": "19px"
@@ -1655,7 +1655,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 9px is off the DESIGN.md type ramp",
     "ignoreValue": "9px"
@@ -1666,7 +1666,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 15px is off the DESIGN.md type ramp",
     "ignoreValue": "15px"
@@ -1677,7 +1677,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 17px is off the DESIGN.md type ramp",
     "ignoreValue": "17px"
@@ -1688,7 +1688,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 10px is off the DESIGN.md type ramp",
     "ignoreValue": "10px"
@@ -1699,7 +1699,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 8px is off the DESIGN.md type ramp",
     "ignoreValue": "8px"
@@ -1710,7 +1710,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 11,
     "snippet": "font-size: 13px is off the DESIGN.md type ramp",
     "ignoreValue": "13px"
@@ -1721,7 +1721,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 14,
     "snippet": "Undocumented color #4e77a4 is outside DESIGN.md colors",
     "ignoreValue": "#4e77a4"
@@ -1732,7 +1732,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 14,
     "snippet": "Undocumented color #fff7e8 is outside DESIGN.md colors",
     "ignoreValue": "#fff7e8"
@@ -1743,7 +1743,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 14,
     "snippet": "Undocumented color #d7ab62 is outside DESIGN.md colors",
     "ignoreValue": "#d7ab62"
@@ -1754,7 +1754,7 @@
     "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/engineering.css",
     "line": 14,
     "snippet": "font-size: 10px is off the DESIGN.md type ramp",
     "ignoreValue": "10px"
@@ -1765,7 +1765,7 @@
     "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
     "severity": "advisory",
     "category": "quality",
-    "file": "/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/missions.js",
+    "file": "~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v3/dist/missions.js",
     "line": 45,
     "snippet": "Undocumented color #286dcc is outside DESIGN.md colors",
     "ignoreValue": "#286dcc"

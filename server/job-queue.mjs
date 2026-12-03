@@ -1,5 +1,7 @@
 /** Worker lifecycle with a single terminal transition per recorded run. */
-export function createJobQueue({ db, Worker, workerURL, now, maxWorkers = 2 }) {
+export function createJobQueue({ db, Worker, workerURL, now, maxWorkers = 2, maxRuntimeMs = 300_000 }) {
+  if (!Number.isSafeInteger(maxRuntimeMs) || maxRuntimeMs < 1)
+    throw new Error("maxRuntimeMs 必须为正整数毫秒数");
   const active = new Map(),
     queue = [];
   let suspended = 0;
@@ -13,9 +15,21 @@ export function createJobQueue({ db, Worker, workerURL, now, maxWorkers = 2 }) {
         )
         .run(pending.id);
       if (!started.changes) continue;
-      const job = { ...pending, settled: false, worker: null };
+      const job = { ...pending, settled: false, worker: null, timer: null, stopping: null };
       active.set(job.id, job);
       const current = () => !job.settled && active.get(job.id) === job;
+      job.stop = () => {
+        clearTimeout(job.timer);
+        if (job.stopping) return job.stopping;
+        // A terminating worker still consumes CPU/memory and must retain its slot.
+        let termination;
+        try { termination = job.worker?.terminate(); } catch {}
+        job.stopping = Promise.resolve(termination).catch(() => {}).finally(() => {
+          if (active.get(job.id) === job) active.delete(job.id);
+          pump();
+        });
+        return job.stopping;
+      };
       const finish = (status, result, error) => {
         if (!current()) return;
         job.settled = true;
@@ -29,17 +43,18 @@ export function createJobQueue({ db, Worker, workerURL, now, maxWorkers = 2 }) {
           now(),
           job.id,
         );
-        active.delete(job.id);
-        job.worker?.terminate().catch(() => {});
-        pump();
+        job.stop();
       };
       try {
         job.worker = new Worker(workerURL, {
           workerData: { config: job.config },
         });
+        job.timer = setTimeout(() => finish("failed", null,
+          `仿真计算超过 ${maxRuntimeMs / 1000} 秒墙钟时限，已终止；请简化配置或由维护者调整 RV_JOB_TIMEOUT_MS`), maxRuntimeMs);
+        job.timer.unref?.();
         job.worker.on("message", (message) => {
           if (!current()) return;
-          if (message.type === "progress")
+          if (message.type === "progress" && Number.isFinite(message.progress) && message.progress >= 0 && message.progress <= 1)
             db.prepare(
               "UPDATE runs SET progress=? WHERE id=? AND status='running'",
             ).run(message.progress, job.id);
@@ -73,10 +88,9 @@ export function createJobQueue({ db, Worker, workerURL, now, maxWorkers = 2 }) {
     const at = queue.findIndex((job) => job.id === id);
     if (at >= 0) queue.splice(at, 1);
     const job = active.get(id);
-    if (job) {
+    if (job && !job.settled) {
       job.settled = true;
-      active.delete(id);
-      await job.worker?.terminate().catch(() => {});
+      await job.stop();
     }
     pump();
     return {

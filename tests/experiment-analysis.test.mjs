@@ -7,7 +7,7 @@ import { parseQuery, createScene, mutateScenario, runEpisode, benchmark } from "
 function fixture(id, ordering = "exact", distance = 10) {
   return { id, name: id, status: "completed",
     config: { domain: "warehouse", device: "robot", speed: 1, margin: .12, ordering, dynamic: false, mapId: 0 },
-    result: { source: "server-worker", engine: "deterministic kinematic simulation", schemaVersion: 4, step_s: .05,
+    result: { source: "server-worker", engine: "deterministic kinematic simulation", engineVersion: "a".repeat(64), schemaVersion: 5, step_s: .05,
       world: { size: [24, 18], start: [-10, .35, -7], geometryHash: "a".repeat(64),
         goals: [{ id: "T1", name: "Pick", pos: [0, .35, -7] }] },
       metrics: { metricVersion: METRIC_VERSION, status: "completed", completed: ["T1"],

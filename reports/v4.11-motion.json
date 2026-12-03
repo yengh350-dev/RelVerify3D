@@ -1,0 +1,2335 @@
+{
+  "schema": "relverify3d.shared-aisle-benchmark.v1",
+  "previousHash": "651b7d902ab66b0822d9d3e60b754e64a1936dab545ce254aa952640a3ae5dda",
+  "currentHash": "e5ac09c7ddcceb0a570a6398e83b2c904b6579e1359ca6d636bfeb6743357257",
+  "protocol": "Paired deterministic CPU simulations. Same initial poses, obstacles, service, speed and authored sinusoid for both engines. 24 seeded aisle layouts are drawn from one parametric family. Independent point-to-circle/box measurements at eight substeps per simulation tick. Velocity/acceleration and angular speed use actual successive controller states. Timing is eight warm measurements on this host.",
+  "summary": {
+    "cases": 24,
+    "beforeSafe": 16,
+    "afterSafe": 24,
+    "requestedMargin_m": 0.12,
+    "sampledPoses": 80336,
+    "lowestIndependentGap_m": 0.15427369192211404,
+    "largestWindowChecks": 76
+  },
+  "catalog": {
+    "before": {
+      "status": "completed",
+      "completed": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "simTime_s": 85.49999999999729,
+      "distance_m": 88.98026087912922,
+      "overlaps": 3,
+      "lowerBound_m": -1.4354946930409558,
+      "independentSampleMinimum_m": -1.4232198662777686,
+      "independentSamples": 13681,
+      "served_s": 0,
+      "clearanceEpisodes": 3,
+      "scheduledLegs": 0,
+      "windowChecks": 0,
+      "peakSpeed_mps": 0,
+      "peakAcceleration_mps2": 0,
+      "peakTurn_radps": 0,
+      "terminal": {
+        "t": 85.5,
+        "kind": "complete",
+        "text": "全部任务点已完成"
+      }
+    },
+    "after": {
+      "status": "completed",
+      "completed": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "simTime_s": 98.04999999999657,
+      "distance_m": 98.40436236966649,
+      "overlaps": 0,
+      "lowerBound_m": 0.23933439999999956,
+      "independentSampleMinimum_m": 0.2400059842824509,
+      "independentSamples": 15689,
+      "served_s": 0,
+      "clearanceEpisodes": 0,
+      "scheduledLegs": 2,
+      "windowChecks": 48,
+      "peakSpeed_mps": 1.2,
+      "peakAcceleration_mps2": 0.8000000000000018,
+      "peakTurn_radps": 1.8000000000000107,
+      "terminal": {
+        "t": 98.05,
+        "kind": "complete",
+        "text": "全部任务点已完成"
+      }
+    }
+  },
+  "controls": [
+    {
+      "type": "closed",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 0,
+        "lowerBound_m": null,
+        "independentSampleMinimum_m": 0.5149999999999999,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+        }
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 0,
+        "lowerBound_m": 0.5149999999999999,
+        "independentSampleMinimum_m": 0.5149999999999999,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 4,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "R · 共用通道在直行和两侧让行候选中无可验证的连续时窗，停在当前位置。",
+          "evidence": {
+            "kind": "aisle-window-unverified",
+            "goalIds": [
+              "R"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "off",
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 12.650000000000045,
+        "distance_m": 12.095159094264037,
+        "overlaps": 0,
+        "lowerBound_m": 5.178594567943365,
+        "independentSampleMinimum_m": 5.178594567943365,
+        "independentSamples": 2025,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 12.65,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 12.650000000000045,
+        "distance_m": 12.095159094264037,
+        "overlaps": 0,
+        "lowerBound_m": 5.178594567943365,
+        "independentSampleMinimum_m": 5.178594567943365,
+        "independentSamples": 2025,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 12.65,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "type": "overlap",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 0,
+        "lowerBound_m": null,
+        "independentSampleMinimum_m": -1.0834111292473974,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+        }
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 1,
+        "lowerBound_m": -1.0834111292473974,
+        "independentSampleMinimum_m": -1.0834111292473974,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "初始位置的实测包络净距低于工单要求，未开始行驶。",
+          "evidence": {
+            "kind": "initial-clearance",
+            "minimum_m": -1.0834111292473974,
+            "required_m": 0.12,
+            "proxy": {
+              "kind": "dynamic",
+              "id": "dynamic"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "gap",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 0,
+        "lowerBound_m": null,
+        "independentSampleMinimum_m": 0.050000000000000044,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+        }
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "distance_m": 0,
+        "overlaps": 0,
+        "lowerBound_m": 0.050000000000000044,
+        "independentSampleMinimum_m": 0.050000000000000044,
+        "independentSamples": 1,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 0,
+          "kind": "error",
+          "text": "初始位置的实测包络净距低于工单要求，未开始行驶。",
+          "evidence": {
+            "kind": "initial-clearance",
+            "minimum_m": 0.050000000000000044,
+            "required_m": 0.12,
+            "proxy": {
+              "kind": "dynamic",
+              "id": "dynamic"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "dt": 0.05,
+      "result": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 98.04999999999657,
+        "distance_m": 98.40436236966649,
+        "overlaps": 0,
+        "lowerBound_m": 0.23933439999999956,
+        "independentSampleMinimum_m": 0.2400059842824509,
+        "independentSamples": 15689,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 2,
+        "windowChecks": 48,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000018,
+        "peakTurn_radps": 1.8000000000000107,
+        "terminal": {
+          "t": 98.05,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "dt": 0.025,
+      "result": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 97.97500000000515,
+        "distance_m": 98.40752338380456,
+        "overlaps": 0,
+        "lowerBound_m": 0.23983359999999954,
+        "independentSampleMinimum_m": 0.2400000753517726,
+        "independentSamples": 31353,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 2,
+        "windowChecks": 48,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000054,
+        "peakTurn_radps": 1.8000000000000145,
+        "terminal": {
+          "t": 97.98,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "dt": 0.01,
+      "result": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 97.9300000000132,
+        "distance_m": 98.40902258678827,
+        "overlaps": 0,
+        "lowerBound_m": 0.23997337599999954,
+        "independentSampleMinimum_m": 0.24000023327832798,
+        "independentSamples": 78345,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 2,
+        "windowChecks": 49,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000134,
+        "peakTurn_radps": 1.8000000000000356,
+        "terminal": {
+          "t": 97.93,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    }
+  ],
+  "medianWall_ms": {
+    "before": 16.78310449999998,
+    "after": 3.3587914999999953
+  },
+  "medianPlanning_ms": {
+    "before": 0.03877100000011069,
+    "after": 0.5325419999999212
+  },
+  "cases": [
+    {
+      "seed": 402,
+      "route": {
+        "center": [
+          0,
+          0.24148050416260958
+        ],
+        "span": 6.175592145649716,
+        "maxSpeed": 2.2015928785549477
+      },
+      "start": [
+        -6.475592145649716,
+        0.35,
+        0.24148050416260958
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.932236601319164,
+          0.35,
+          0.24148050416260958
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 30.900000000000304,
+        "distance_m": 14.131125359201095,
+        "overlaps": 0,
+        "lowerBound_m": 0.1819821730256134,
+        "independentSampleMinimum_m": 0.18239739061329674,
+        "independentSamples": 4945,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 30.9,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 14.800000000000075,
+        "distance_m": 12.808754031430546,
+        "overlaps": 0,
+        "lowerBound_m": 0.47912871313937117,
+        "independentSampleMinimum_m": 0.4793755506725643,
+        "independentSamples": 2369,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 74,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.800000000000001,
+        "terminal": {
+          "t": 14.8,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 403,
+      "route": {
+        "center": [
+          0,
+          0.3321842693258077
+        ],
+        "span": 6.1767548029311,
+        "maxSpeed": 4.4009315291885285
+      },
+      "start": [
+        6.4767548029311,
+        0.35,
+        0.3321842693258077
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.522574295196682,
+          0.35,
+          0.3321842693258077
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -0.6978157306741923,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.80000000000016,
+        "distance_m": 12.68858422162115,
+        "overlaps": 1,
+        "lowerBound_m": -0.9168761926111413,
+        "independentSampleMinimum_m": -0.9158884179951186,
+        "independentSamples": 3329,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 20.8,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 28.200000000000266,
+        "distance_m": 16.45606887329369,
+        "overlaps": 0,
+        "lowerBound_m": 0.20064017725168967,
+        "independentSampleMinimum_m": 0.20152128266631575,
+        "independentSamples": 4513,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 30,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000163,
+        "terminal": {
+          "t": 28.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 404,
+      "route": {
+        "center": [
+          0,
+          0.4228880344890058
+        ],
+        "span": 6.177917460212484,
+        "maxSpeed": 3.3002701798221095
+      },
+      "start": [
+        -6.477917460212484,
+        0.35,
+        0.4228880344890058
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.7129119890742,
+          0.35,
+          0.4228880344890058
+        ],
+        "service_s": 0
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 1.4528880344890058,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 31.050000000000306,
+        "distance_m": 17.212665072658787,
+        "overlaps": 0,
+        "lowerBound_m": 0.16030795268953052,
+        "independentSampleMinimum_m": 0.16090703621363167,
+        "independentSamples": 4969,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 31.05,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.35000000000014,
+        "distance_m": 14.748812429597596,
+        "overlaps": 0,
+        "lowerBound_m": 0.23944905669416658,
+        "independentSampleMinimum_m": 0.24000122315684702,
+        "independentSamples": 3097,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 40,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.800000000000005,
+        "terminal": {
+          "t": 19.35,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 405,
+      "route": {
+        "center": [
+          0,
+          -0.4864082003477961
+        ],
+        "span": 6.179080117493868,
+        "maxSpeed": 2.1996088304556904
+      },
+      "start": [
+        6.479080117493868,
+        0.35,
+        -0.4864082003477961
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.903249682951719,
+          0.35,
+          -0.4864082003477961
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 21.250000000000167,
+        "distance_m": 13.477142029385886,
+        "overlaps": 0,
+        "lowerBound_m": 0.171052901762844,
+        "independentSampleMinimum_m": 0.17130112475141623,
+        "independentSamples": 3401,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 21.25,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.900000000000148,
+        "distance_m": 14.969925873484462,
+        "overlaps": 0,
+        "lowerBound_m": 0.23975530950223295,
+        "independentSampleMinimum_m": 0.24000052193595578,
+        "independentSamples": 3185,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 21,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 19.9,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 406,
+      "route": {
+        "center": [
+          0,
+          -0.39570443518459797
+        ],
+        "span": 6.180242774775252,
+        "maxSpeed": 4.398947481089271
+      },
+      "start": [
+        -6.480242774775252,
+        0.35,
+        -0.39570443518459797
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.493587376829237,
+          0.35,
+          -0.39570443518459797
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -1.425704435184598,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.550000000000214,
+        "distance_m": 16.730156581945717,
+        "overlaps": 0,
+        "lowerBound_m": 0.18407429082336985,
+        "independentSampleMinimum_m": 0.18526864880340121,
+        "independentSamples": 3929,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 24.55,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 23.700000000000202,
+        "distance_m": 14.59103931737132,
+        "overlaps": 0,
+        "lowerBound_m": 0.23041549327247257,
+        "independentSampleMinimum_m": 0.23134777011355379,
+        "independentSamples": 3793,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 48,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000045,
+        "terminal": {
+          "t": 23.7,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 407,
+      "route": {
+        "center": [
+          0,
+          -0.30500067002139986
+        ],
+        "span": 6.181405432056636,
+        "maxSpeed": 3.2982861317228522
+      },
+      "start": [
+        6.481405432056635,
+        0.35,
+        -0.30500067002139986
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.683925070706755,
+          0.35,
+          -0.30500067002139986
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -1.3350006700213999,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 26.200000000000237,
+        "distance_m": 17.849864167937444,
+        "overlaps": 1,
+        "lowerBound_m": -0.9124152256320849,
+        "independentSampleMinimum_m": -0.9118579307721167,
+        "independentSamples": 4193,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 26.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.850000000000218,
+        "distance_m": 16.85897501975296,
+        "overlaps": 0,
+        "lowerBound_m": 0.21554634610068077,
+        "independentSampleMinimum_m": 0.21601956556632618,
+        "independentSamples": 3977,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 19,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000116,
+        "terminal": {
+          "t": 24.85,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 408,
+      "route": {
+        "center": [
+          0,
+          -0.21429690485820174
+        ],
+        "span": 6.1825680893380195,
+        "maxSpeed": 2.197624782356433
+      },
+      "start": [
+        -6.482568089338019,
+        0.35,
+        -0.21429690485820174
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.874262764584273,
+          0.35,
+          -0.21429690485820174
+        ],
+        "service_s": 0
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 17.700000000000117,
+        "distance_m": 12.84574810771425,
+        "overlaps": 0,
+        "lowerBound_m": 0.5838062148614193,
+        "independentSampleMinimum_m": 0.5840509175993915,
+        "independentSamples": 2833,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 17.7,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 14.000000000000064,
+        "distance_m": 12.708684021118234,
+        "overlaps": 0,
+        "lowerBound_m": 0.3437516684313347,
+        "independentSampleMinimum_m": 0.34401179135468274,
+        "independentSamples": 2241,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 26,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000014,
+        "terminal": {
+          "t": 14,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 409,
+      "route": {
+        "center": [
+          0,
+          -0.12359313969500363
+        ],
+        "span": 6.183730746619403,
+        "maxSpeed": 4.396963432990014
+      },
+      "start": [
+        6.483730746619403,
+        0.35,
+        -0.12359313969500363
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.464600458461791,
+          0.35,
+          -0.12359313969500363
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 0.9064068603049964,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.300000000000153,
+        "distance_m": 12.77188880785689,
+        "overlaps": 1,
+        "lowerBound_m": -0.9977300202942809,
+        "independentSampleMinimum_m": -0.9966960886563362,
+        "independentSamples": 3249,
+        "served_s": 0.35,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 20.3,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 22.80000000000019,
+        "distance_m": 16.7604280929826,
+        "overlaps": 0,
+        "lowerBound_m": 0.23557420687306052,
+        "independentSampleMinimum_m": 0.2358411064039877,
+        "independentSamples": 3649,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 10,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.800000000000008,
+        "terminal": {
+          "t": 22.8,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 410,
+      "route": {
+        "center": [
+          0,
+          -0.032889374531805515
+        ],
+        "span": 6.184893403900787,
+        "maxSpeed": 3.296302083623595
+      },
+      "start": [
+        -6.484893403900787,
+        0.35,
+        -0.032889374531805515
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.65493815233931,
+          0.35,
+          -0.032889374531805515
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -1.0628893745318055,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.500000000000213,
+        "distance_m": 12.526907050781539,
+        "overlaps": 0,
+        "lowerBound_m": 0.16039099059721876,
+        "independentSampleMinimum_m": 0.1610254864258296,
+        "independentSamples": 3921,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 24.5,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.200000000000152,
+        "distance_m": 14.875493092918768,
+        "overlaps": 0,
+        "lowerBound_m": 0.23945100067227693,
+        "independentSampleMinimum_m": 0.2400009368265985,
+        "independentSamples": 3233,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 62,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000045,
+        "terminal": {
+          "t": 20.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 411,
+      "route": {
+        "center": [
+          0,
+          0.0578143906313926
+        ],
+        "span": 6.186056061182171,
+        "maxSpeed": 2.1956407342571764
+      },
+      "start": [
+        6.486056061182171,
+        0.35,
+        0.0578143906313926
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.845275846216827,
+          0.35,
+          0.0578143906313926
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 26.45000000000024,
+        "distance_m": 14.466017835352615,
+        "overlaps": 0,
+        "lowerBound_m": 0.19956083469687638,
+        "independentSampleMinimum_m": 0.2000644698404186,
+        "independentSamples": 4233,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 26.45,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.75000000000016,
+        "distance_m": 15.096606536805616,
+        "overlaps": 0,
+        "lowerBound_m": 0.2397564664896015,
+        "independentSampleMinimum_m": 0.24000694886910745,
+        "independentSamples": 3321,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 20,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 20.75,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 412,
+      "route": {
+        "center": [
+          0,
+          0.1485181557945907
+        ],
+        "span": 6.187218718463555,
+        "maxSpeed": 4.394979384890758
+      },
+      "start": [
+        -6.487218718463555,
+        0.35,
+        0.1485181557945907
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.435613540094346,
+          0.35,
+          0.1485181557945907
+        ],
+        "service_s": 0
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 1.1785181557945907,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 17.400000000000112,
+        "distance_m": 12.67283287152086,
+        "overlaps": 0,
+        "lowerBound_m": 0.1561293866943324,
+        "independentSampleMinimum_m": 0.1573265706174729,
+        "independentSamples": 2785,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 17.4,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 23.100000000000193,
+        "distance_m": 14.717719980692479,
+        "overlaps": 0,
+        "lowerBound_m": 0.22619494713745986,
+        "independentSampleMinimum_m": 0.22715203411818607,
+        "independentSamples": 3697,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 47,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.8000000000000045,
+        "terminal": {
+          "t": 23.1,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 413,
+      "route": {
+        "center": [
+          0,
+          0.23922192095778883
+        ],
+        "span": 6.188381375744939,
+        "maxSpeed": 3.2943180355243387
+      },
+      "start": [
+        6.488381375744939,
+        0.35,
+        0.23922192095778883
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.625951233971864,
+          0.35,
+          0.23922192095778883
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 1.2692219209577889,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 25.550000000000228,
+        "distance_m": 14.552202413242245,
+        "overlaps": 1,
+        "lowerBound_m": -0.9974770719670627,
+        "independentSampleMinimum_m": -0.9969285607388869,
+        "independentSamples": 4089,
+        "served_s": 0.35,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 25.55,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.450000000000212,
+        "distance_m": 17.163334239441888,
+        "overlaps": 0,
+        "lowerBound_m": 0.23636191540979867,
+        "independentSampleMinimum_m": 0.23687969573329126,
+        "independentSamples": 3913,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 17,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 24.45,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 414,
+      "route": {
+        "center": [
+          0,
+          0.32992568612098694
+        ],
+        "span": 6.189544033026323,
+        "maxSpeed": 2.1936566861579196
+      },
+      "start": [
+        -6.4895440330263225,
+        0.35,
+        0.32992568612098694
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.816288927849382,
+          0.35,
+          0.32992568612098694
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 32.15000000000031,
+        "distance_m": 14.902825486663373,
+        "overlaps": 0,
+        "lowerBound_m": 0.1924032820833645,
+        "independentSampleMinimum_m": 0.19278615831764234,
+        "independentSamples": 5145,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 32.15,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 14.750000000000075,
+        "distance_m": 12.716861369606487,
+        "overlaps": 0,
+        "lowerBound_m": 0.37125425871296625,
+        "independentSampleMinimum_m": 0.3714972505196933,
+        "independentSamples": 2361,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 76,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000007,
+        "terminal": {
+          "t": 14.75,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 415,
+      "route": {
+        "center": [
+          0,
+          0.42062945128418505
+        ],
+        "span": 6.190706690307707,
+        "maxSpeed": 4.3929953367915004
+      },
+      "start": [
+        6.490706690307706,
+        0.35,
+        0.42062945128418505
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.4066266217269,
+          0.35,
+          0.42062945128418505
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -0.609370548715815,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.65000000000016,
+        "distance_m": 12.485753589800062,
+        "overlaps": 1,
+        "lowerBound_m": -0.7051033213885283,
+        "independentSampleMinimum_m": -0.704114440405547,
+        "independentSamples": 3305,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 20.65,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 22.20000000000018,
+        "distance_m": 15.464787312671534,
+        "overlaps": 0,
+        "lowerBound_m": 0.23902583779029177,
+        "independentSampleMinimum_m": 0.24000188976708536,
+        "independentSamples": 3553,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 10,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.800000000000008,
+        "terminal": {
+          "t": 22.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 416,
+      "route": {
+        "center": [
+          0,
+          -0.48866678355261683
+        ],
+        "span": 6.1918693475890905,
+        "maxSpeed": 3.2923339874250814
+      },
+      "start": [
+        -6.49186934758909,
+        0.35,
+        -0.48866678355261683
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.596964315604419,
+          0.35,
+          -0.48866678355261683
+        ],
+        "service_s": 0
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 0.5413332164473832,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.35000000000014,
+        "distance_m": 13.318797728088454,
+        "overlaps": 0,
+        "lowerBound_m": 0.16619137419925495,
+        "independentSampleMinimum_m": 0.1668118501628229,
+        "independentSamples": 3097,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 19.35,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 18.800000000000132,
+        "distance_m": 14.202173756239931,
+        "overlaps": 0,
+        "lowerBound_m": 0.23945293868073853,
+        "independentSampleMinimum_m": 0.24000445534383347,
+        "independentSamples": 3009,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 41,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000045,
+        "terminal": {
+          "t": 18.8,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 417,
+      "route": {
+        "center": [
+          0,
+          -0.3979630183894187
+        ],
+        "span": 6.193032004870474,
+        "maxSpeed": 2.1916726380586624
+      },
+      "start": [
+        6.493032004870474,
+        0.35,
+        -0.3979630183894187
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.7873020094819365,
+          0.35,
+          -0.3979630183894187
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 26.50000000000024,
+        "distance_m": 12.98782734187076,
+        "overlaps": 0,
+        "lowerBound_m": 0.19896834132613325,
+        "independentSampleMinimum_m": 0.19935185643930192,
+        "independentSamples": 4241,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 26.5,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.35000000000014,
+        "distance_m": 14.423287200126794,
+        "overlaps": 0,
+        "lowerBound_m": 0.23975761928140374,
+        "independentSampleMinimum_m": 0.24000008923632404,
+        "independentSamples": 3097,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 21,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 19.35,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 418,
+      "route": {
+        "center": [
+          0,
+          -0.3072592532262206
+        ],
+        "span": 6.194194662151858,
+        "maxSpeed": 4.391011288692243
+      },
+      "start": [
+        -6.494194662151858,
+        0.35,
+        -0.3072592532262206
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.977639703359455,
+          0.35,
+          -0.3072592532262206
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -1.3372592532262206,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 18.300000000000125,
+        "distance_m": 12.907334165869733,
+        "overlaps": 0,
+        "lowerBound_m": 0.16033161108242192,
+        "independentSampleMinimum_m": 0.16135370751563183,
+        "independentSamples": 2929,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 18.3,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 23.150000000000194,
+        "distance_m": 14.64440064401365,
+        "overlaps": 0,
+        "lowerBound_m": 0.2030591383349584,
+        "independentSampleMinimum_m": 0.20391250339365274,
+        "independentSamples": 3705,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 46,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.800000000000005,
+        "terminal": {
+          "t": 23.15,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 419,
+      "route": {
+        "center": [
+          0,
+          -0.2165554880630225
+        ],
+        "span": 6.195357319433242,
+        "maxSpeed": 3.290349939325824
+      },
+      "start": [
+        6.495357319433242,
+        0.35,
+        -0.2165554880630225
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.567977397236973,
+          0.35,
+          -0.2165554880630225
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -1.2465554880630225,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.200000000000138,
+        "distance_m": 12.458233025505438,
+        "overlaps": 1,
+        "lowerBound_m": -0.7065351047423684,
+        "independentSampleMinimum_m": -0.7059889464453772,
+        "independentSamples": 3073,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 19.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.850000000000218,
+        "distance_m": 15.867693459130813,
+        "overlaps": 0,
+        "lowerBound_m": 0.22954911255323862,
+        "independentSampleMinimum_m": 0.23005727497810136,
+        "independentSamples": 3977,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 23,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000163,
+        "terminal": {
+          "t": 24.85,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 420,
+      "route": {
+        "center": [
+          0,
+          -0.12585172289982438
+        ],
+        "span": 6.196519976714626,
+        "maxSpeed": 2.189688589959405
+      },
+      "start": [
+        -6.496519976714626,
+        0.35,
+        -0.12585172289982438
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.758315091114492,
+          0.35,
+          -0.12585172289982438
+        ],
+        "service_s": 0
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 28.950000000000276,
+        "distance_m": 21.125708285523118,
+        "overlaps": 0,
+        "lowerBound_m": 0.24604811330309792,
+        "independentSampleMinimum_m": 0.246842223882202,
+        "independentSamples": 4633,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 28.95,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 13.70000000000006,
+        "distance_m": 12.461389341921357,
+        "overlaps": 0,
+        "lowerBound_m": 0.15403003842771942,
+        "independentSampleMinimum_m": 0.15427369192211404,
+        "independentSamples": 2193,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 34,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000005,
+        "terminal": {
+          "t": 13.7,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 421,
+      "route": {
+        "center": [
+          0,
+          -0.03514795773662627
+        ],
+        "span": 6.19768263399601,
+        "maxSpeed": 4.389027240592986
+      },
+      "start": [
+        6.49768263399601,
+        0.35,
+        -0.03514795773662627
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.948652784992009,
+          0.35,
+          -0.03514795773662627
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 0.9948520422633738,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.200000000000152,
+        "distance_m": 12.994156892707487,
+        "overlaps": 1,
+        "lowerBound_m": -0.7842205567292878,
+        "independentSampleMinimum_m": -0.7832346123819847,
+        "independentSamples": 3233,
+        "served_s": 0.35,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 20.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 22.350000000000183,
+        "distance_m": 16.36914653236045,
+        "overlaps": 0,
+        "lowerBound_m": 0.23902869138473443,
+        "independentSampleMinimum_m": 0.2400006585422214,
+        "independentSamples": 3577,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 10,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 22.35,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 422,
+      "route": {
+        "center": [
+          0,
+          0.055555807426571846
+        ],
+        "span": 6.198845291277394,
+        "maxSpeed": 3.288365891226567
+      },
+      "start": [
+        -6.4988452912773935,
+        0.35,
+        0.055555807426571846
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.538990478869527,
+          0.35,
+          0.055555807426571846
+        ],
+        "service_s": 0.7
+      },
+      "obstacles": [
+        {
+          "id": "guard--1",
+          "x": 0,
+          "z": -0.9744441925734282,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.300000000000153,
+        "distance_m": 12.778507157762583,
+        "overlaps": 0,
+        "lowerBound_m": 0.1480060615359923,
+        "independentSampleMinimum_m": 0.14862016223359853,
+        "independentSamples": 3249,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 20.3,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 19.650000000000144,
+        "distance_m": 14.328854419561097,
+        "overlaps": 0,
+        "lowerBound_m": 0.23945487073970687,
+        "independentSampleMinimum_m": 0.24000343206752484,
+        "independentSamples": 3145,
+        "served_s": 0.7,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 41,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.800000000000005,
+        "terminal": {
+          "t": 19.65,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 423,
+      "route": {
+        "center": [
+          0,
+          0.14625957258976996
+        ],
+        "span": 6.200007948558778,
+        "maxSpeed": 2.187704541860148
+      },
+      "start": [
+        6.500007948558777,
+        0.35,
+        0.14625957258976996
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.729328172747046,
+          0.35,
+          0.14625957258976996
+        ],
+        "service_s": 1.0499999999999998
+      },
+      "obstacles": [],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 21.750000000000174,
+        "distance_m": 13.230024703829924,
+        "overlaps": 0,
+        "lowerBound_m": 0.1625231605006291,
+        "independentSampleMinimum_m": 0.1629151764665152,
+        "independentSamples": 3481,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 21.75,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 20.200000000000152,
+        "distance_m": 14.549967863447963,
+        "overlaps": 0,
+        "lowerBound_m": 0.23975876789180237,
+        "independentSampleMinimum_m": 0.24000001212357935,
+        "independentSamples": 3233,
+        "served_s": 1.0499999999999996,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 21,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.8000000000000071,
+        "terminal": {
+          "t": 20.2,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 424,
+      "route": {
+        "center": [
+          0,
+          0.23696333775296807
+        ],
+        "span": 6.201170605840161,
+        "maxSpeed": 4.387043192493729
+      },
+      "start": [
+        -6.501170605840161,
+        0.35,
+        0.23696333775296807
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          5.919665866624564,
+          0.35,
+          0.23696333775296807
+        ],
+        "service_s": 0
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 1.266963337752968,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 23.850000000000204,
+        "distance_m": 14.277006678714047,
+        "overlaps": 0,
+        "lowerBound_m": 0.15292708756731488,
+        "independentSampleMinimum_m": 0.1538908675221342,
+        "independentSamples": 3817,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 23.85,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 22.600000000000186,
+        "distance_m": 14.771081307334825,
+        "overlaps": 0,
+        "lowerBound_m": 0.19244769355905358,
+        "independentSampleMinimum_m": 0.1933623756247007,
+        "independentSamples": 3617,
+        "served_s": 0,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 46,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000027,
+        "peakTurn_radps": 1.8000000000000045,
+        "terminal": {
+          "t": 22.6,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    },
+    {
+      "seed": 425,
+      "route": {
+        "center": [
+          0,
+          0.3276671029161662
+        ],
+        "span": 6.202333263121545,
+        "maxSpeed": 3.2863818431273097
+      },
+      "start": [
+        6.502333263121545,
+        0.35,
+        0.3276671029161662
+      ],
+      "goal": {
+        "id": "R",
+        "name": "交接位",
+        "pos": [
+          -5.510003560502082,
+          0.35,
+          0.3276671029161662
+        ],
+        "service_s": 0.35
+      },
+      "obstacles": [
+        {
+          "id": "guard-1",
+          "x": 0,
+          "z": 1.3576671029161662,
+          "sx": 21,
+          "sz": 0.35,
+          "h": 2
+        }
+      ],
+      "before": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 18.100000000000122,
+        "distance_m": 12.489768492667618,
+        "overlaps": 1,
+        "lowerBound_m": -0.7925054475170169,
+        "independentSampleMinimum_m": -0.7919586960379866,
+        "independentSamples": 2897,
+        "served_s": 0.35,
+        "clearanceEpisodes": 1,
+        "scheduledLegs": 0,
+        "windowChecks": 0,
+        "peakSpeed_mps": 0,
+        "peakAcceleration_mps2": 0,
+        "peakTurn_radps": 0,
+        "terminal": {
+          "t": 18.1,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "R"
+        ],
+        "simTime_s": 24.25000000000021,
+        "distance_m": 16.172052678819732,
+        "overlaps": 0,
+        "lowerBound_m": 0.20536986277553584,
+        "independentSampleMinimum_m": 0.20584996422809543,
+        "independentSamples": 3881,
+        "served_s": 0.35,
+        "clearanceEpisodes": 0,
+        "scheduledLegs": 1,
+        "windowChecks": 22,
+        "peakSpeed_mps": 1.2,
+        "peakAcceleration_mps2": 0.8000000000000036,
+        "peakTurn_radps": 1.800000000000008,
+        "terminal": {
+          "t": 24.25,
+          "kind": "complete",
+          "text": "全部任务点已完成"
+        }
+      }
+    }
+  ]
+}

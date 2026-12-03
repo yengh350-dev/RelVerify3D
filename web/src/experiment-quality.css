@@ -1,6 +1,35 @@
 .experiment-workspace {
   scroll-margin-top: 120px;
 }
+.run-diagnostics { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 24px; }
+.run-diagnostics .section-heading { align-items: flex-start; gap: 18px; }
+.run-diagnostics .section-heading p { max-width: 65ch; line-height: 1.7; margin-top: 8px; }
+.diagnostic-findings { padding: 0; list-style: none; }
+.diagnostic-findings li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.diagnostic-findings p { margin: 7px 0; line-height: 1.7; max-width: 75ch; }
+.diagnostic-tasks { margin: 20px 0; }
+.diagnostic-tasks summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
+.diagnostic-tasks ul { padding: 0; list-style: none; }
+.diagnostic-tasks li { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.event-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin: 20px 0 10px; }
+.event-controls label { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.recorded-events { padding: 0; list-style: none; margin-bottom: 18px; }
+.recorded-events li { display: grid; grid-template-columns: 90px 120px minmax(0,1fr); gap: 16px; border-bottom: 1px solid var(--line); padding: 14px 0; line-height: 1.6; }
+.recorded-events a { color: var(--blue); text-underline-offset: 4px; font-variant-numeric: tabular-nums; }
+.recorded-events p { overflow-wrap: anywhere; }
+.replay-timeline { padding: 16px 18px; background: var(--panel); border-top: 1px solid var(--line); }
+.replay-timeline label { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; }
+.replay-timeline input[type="range"] { width: 100%; accent-color: var(--blue); padding: 0; margin: 8px 0; min-height: 32px; }
+.replay-timeline select { min-width: 0; width: min(78%,520px); }
+.replay-timeline p { color: var(--muted); font-size: 13px; line-height: 1.6; margin-top: 10px; }
+.replay-timeline span { font-variant-numeric: tabular-nums; }
+@media(max-width:600px) {
+  .run-diagnostics .section-heading { flex-direction: column; }
+  .recorded-events li { grid-template-columns: 80px minmax(0,1fr); gap: 8px 14px; }
+  .recorded-events p { grid-column: 1 / -1; }
+  .diagnostic-tasks li { flex-direction: column; gap: 6px; }
+  .replay-timeline select { font-size: 16px; }
+}
 .experiment-workspace table th small {
   display: block;
   font-size: 12px;

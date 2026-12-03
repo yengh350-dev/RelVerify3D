@@ -1,0 +1,2862 @@
+{
+  "schema": "relverify3d.route-aisles.v1",
+  "previousHash": "7bd00b137e003d4e3ad106611e182f62149a1edc4b0646d35097b540611f62e4",
+  "currentHash": "96e19f7337e1a66033cfbd078e6b42f7d4e5d22e126d89ad130e126f70d41adf",
+  "protocol": "One published v4.8 miss plus 48 new axis-aligned synthetic 2–5 gate layouts. Seeds 400–447 are held out from development (seeds 0–31 and 108–155) after the controller fix, from the same procedural family; these are not real-site validation. Each new layout is paired with a single undersized aperture. Width, centre, wall depth, axis, direction and requested clearance vary. Analytic continuous distance oracle independently checks all returned segments. Feasible labelled by a constructive witness; a full-width, subdiameter separating wall labels each sealed case. Runs use dynamic=false, 5 mm arrival tolerance. No measured-world scenes.",
+  "published57": {
+    "feasible": 41,
+    "closed": 16,
+    "summary": {
+      "previous": {
+        "feasibleFound": 40,
+        "feasibleMissed": 1,
+        "closedIncorrectlyAccepted": 0
+      },
+      "current": {
+        "feasibleFound": 41,
+        "feasibleMissed": 0,
+        "closedIncorrectlyAccepted": 0
+      }
+    }
+  },
+  "heldOutFeasible": 48,
+  "heldOutClosed": 48,
+  "timingMethod": "6 warmed, interleaved 97-case batches in one Node process; median is local wall time, no latency guarantee.",
+  "nodeVersion": "v24.12.0",
+  "summary": {
+    "previous": {
+      "heldOutFound": 0,
+      "heldOutUnexpectedAcceptance": 0,
+      "heldOutExecuted": 0,
+      "maxGraphSegmentTests": 0,
+      "medianBatch_ms": 13.635416999999961
+    },
+    "current": {
+      "heldOutFound": 48,
+      "heldOutUnexpectedAcceptance": 0,
+      "heldOutExecuted": 48,
+      "maxGraphSegmentTests": 66,
+      "medianBatch_ms": 14.82020799999998
+    }
+  },
+  "rows": [
+    {
+      "id": "4.8-published-offset",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.14499999999999996,
+        "length_m": 11.982747810872587,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1445359352410447
+        }
+      }
+    },
+    {
+      "id": "seed-400-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13878866637102388,
+        "length_m": 13.509607009196671,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.138274638795026
+        }
+      }
+    },
+    {
+      "id": "seed-400-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-401-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.15090647772164073,
+        "length_m": 13.243674770753497,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.15067013877794128
+        }
+      }
+    },
+    {
+      "id": "seed-401-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-402-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.22892388481972753,
+        "length_m": 14.691740614102654,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.22846392192206205
+        }
+      }
+    },
+    {
+      "id": "seed-402-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-403-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.2319412919178137,
+        "length_m": 12.47001267720675,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.23164402396889355
+        }
+      }
+    },
+    {
+      "id": "seed-403-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-404-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.1299586990159008,
+        "length_m": 11.863907527026159,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1296122867450759
+        }
+      }
+    },
+    {
+      "id": "seed-404-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-405-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.12581898529175667,
+        "length_m": 13.22825741518593,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.12557779934699953
+        }
+      }
+    },
+    {
+      "id": "seed-405-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-406-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.17822504907590325,
+        "length_m": 12.72524052311997,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.17788769873528015
+        }
+      }
+    },
+    {
+      "id": "seed-406-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-407-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.21401092031016028,
+        "length_m": 12.696806069430052,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.2137500091005488
+        }
+      }
+    },
+    {
+      "id": "seed-407-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-408-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.09303717664419647,
+        "length_m": 13.74473400001021,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.09270292668369595
+        }
+      }
+    },
+    {
+      "id": "seed-408-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-409-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13544324042834371,
+        "length_m": 13.212062882825636,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.13515689296857275
+        }
+      }
+    },
+    {
+      "id": "seed-409-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-410-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.18784930421249008,
+        "length_m": 12.967785860110794,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.187462840122205
+        }
+      }
+    },
+    {
+      "id": "seed-410-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-411-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.23025536799663665,
+        "length_m": 14.679107873811741,
+        "graphNodes": 6,
+        "graphSegmentTests": 15,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.22993892141980882
+        }
+      }
+    },
+    {
+      "id": "seed-411-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 2,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-412-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.09409795580059305,
+        "length_m": 16.1416123825243,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.09374302205503571
+        }
+      }
+    },
+    {
+      "id": "seed-412-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-413-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.14506749556493032,
+        "length_m": 15.987948189735842,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.14470623175898434
+        }
+      }
+    },
+    {
+      "id": "seed-413-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-414-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.17513276999676625,
+        "length_m": 15.336832609232284,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.17485805503013413
+        }
+      }
+    },
+    {
+      "id": "seed-414-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-415-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.23987962313322325,
+        "length_m": 15.148700789563005,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.2393598094013218
+        }
+      }
+    },
+    {
+      "id": "seed-415-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-416-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.1122856869173699,
+        "length_m": 14.460435754582084,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.11198858622970798
+        }
+      }
+    },
+    {
+      "id": "seed-416-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-417-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.14418499129102563,
+        "length_m": 15.82599183615914,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.14376336538671292
+        }
+      }
+    },
+    {
+      "id": "seed-417-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-418-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.20709781448566372,
+        "length_m": 15.679703148001554,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.20669895636759267
+        }
+      }
+    },
+    {
+      "id": "seed-418-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-419-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.22521980548719905,
+        "length_m": 15.43341872024753,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.22492262642124622
+        }
+      }
+    },
+    {
+      "id": "seed-419-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-420-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.12190994205395694,
+        "length_m": 16.527779430017503,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.12154390826295419
+        }
+      }
+    },
+    {
+      "id": "seed-420-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-421-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.1262546196833721,
+        "length_m": 16.056411646156526,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1260055252454536
+        }
+      }
+    },
+    {
+      "id": "seed-421-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-422-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.1774368579171129,
+        "length_m": 15.510335468171892,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.17720179440100386
+        }
+      }
+    },
+    {
+      "id": "seed-422-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-423-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.22117100999783706,
+        "length_m": 17.487065418674344,
+        "graphNodes": 8,
+        "graphSegmentTests": 28,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.2209525395858471
+        }
+      }
+    },
+    {
+      "id": "seed-423-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 3,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-424-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.09490516207856153,
+        "length_m": 22.370007047077657,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.09465410346826242
+        }
+      }
+    },
+    {
+      "id": "seed-424-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-425-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13863931415928504,
+        "length_m": 20.664023868974446,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1384240378181784
+        }
+      }
+    },
+    {
+      "id": "seed-425-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-426-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.18634165517380447,
+        "length_m": 21.33565037839818,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1861180726860428
+        }
+      }
+    },
+    {
+      "id": "seed-426-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-427-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.23610761832073318,
+        "length_m": 21.669561249514913,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.23582953841874882
+        }
+      }
+    },
+    {
+      "id": "seed-427-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-428-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.08737646936997773,
+        "length_m": 19.592003245479862,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.08696928119818009
+        }
+      }
+    },
+    {
+      "id": "seed-428-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-429-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.15357592248218116,
+        "length_m": 21.90161904552954,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.15319318113880526
+        }
+      }
+    },
+    {
+      "id": "seed-429-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-430-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.20731007456290512,
+        "length_m": 22.1682084133327,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.20702660393896694
+        }
+      }
+    },
+    {
+      "id": "seed-430-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-431-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.2364286906642376,
+        "length_m": 22.49831126249429,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.236141973652312
+        }
+      }
+    },
+    {
+      "id": "seed-431-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-432-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.0857827074637168,
+        "length_m": 22.61817838858234,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.08537043203330918
+        }
+      }
+    },
+    {
+      "id": "seed-432-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-433-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.12818877124786382,
+        "length_m": 22.703278902201298,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.127756966092624
+        }
+      }
+    },
+    {
+      "id": "seed-433-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-434-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.18059483503201018,
+        "length_m": 21.18526773183221,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.18029414467876387
+        }
+      }
+    },
+    {
+      "id": "seed-434-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-435-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.21849831905658396,
+        "length_m": 23.93611874730495,
+        "graphNodes": 10,
+        "graphSegmentTests": 45,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.21803684968778497
+        }
+      }
+    },
+    {
+      "id": "seed-435-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 4,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-436-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.093550704829162,
+        "length_m": 23.9956622036691,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.09311619609692784
+        }
+      }
+    },
+    {
+      "id": "seed-436-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-437-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13781302638445042,
+        "length_m": 22.388932050268302,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1374974895985826
+        }
+      }
+    },
+    {
+      "id": "seed-437-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-438-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.17914308398240247,
+        "length_m": 24.480995180332364,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1789284152675789
+        }
+      }
+    },
+    {
+      "id": "seed-438-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-439-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.21591744328942158,
+        "length_m": 23.343276605958376,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.2156881678194889
+        }
+      }
+    },
+    {
+      "id": "seed-439-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-440-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.08473546313564279,
+        "length_m": 23.00709002052949,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.0842500063693764
+        }
+      }
+    },
+    {
+      "id": "seed-440-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-441-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13338574745086956,
+        "length_m": 23.232259505710807,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1331367894328787
+        }
+      }
+    },
+    {
+      "id": "seed-441-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-442-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.17962016874318937,
+        "length_m": 25.766886358726268,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.17924650852946283
+        }
+      }
+    },
+    {
+      "id": "seed-442-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-443-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.230752445759485,
+        "length_m": 24.29310828315644,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.2304759759727974
+        }
+      }
+    },
+    {
+      "id": "seed-443-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-444-open",
+      "feasible": true,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.09924842621525781,
+        "length_m": 25.601803981226162,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.0989207571028412
+        }
+      }
+    },
+    {
+      "id": "seed-444-closed",
+      "feasible": false,
+      "margin_m": 0.08,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-445-open",
+      "feasible": true,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.13774440667103055,
+        "length_m": 26.15740207633493,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.1373153489852767
+        }
+      }
+    },
+    {
+      "id": "seed-445-closed",
+      "feasible": false,
+      "margin_m": 0.12,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-446-open",
+      "feasible": true,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.18624038712680352,
+        "length_m": 24.738518584656514,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.18591353698485275
+        }
+      }
+    },
+    {
+      "id": "seed-446-closed",
+      "feasible": false,
+      "margin_m": 0.17,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    },
+    {
+      "id": "seed-447-open",
+      "feasible": true,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": {
+          "status": "blocked",
+          "arrivals": 0,
+          "overlaps": 0,
+          "minimum_m": null
+        }
+      },
+      "current": {
+        "found": true,
+        "method": "opening-graph",
+        "minimum_m": 0.2247363675825767,
+        "length_m": 25.383898231411145,
+        "graphNodes": 12,
+        "graphSegmentTests": 66,
+        "execution": {
+          "status": "completed",
+          "arrivals": 1,
+          "overlaps": 0,
+          "minimum_m": 0.22451252742288214
+        }
+      }
+    },
+    {
+      "id": "seed-447-closed",
+      "feasible": false,
+      "margin_m": 0.21,
+      "gates": 5,
+      "previous": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      },
+      "current": {
+        "found": false,
+        "method": "refined-grid",
+        "minimum_m": null,
+        "length_m": null,
+        "graphNodes": 0,
+        "graphSegmentTests": 0,
+        "execution": null
+      }
+    }
+  ]
+}

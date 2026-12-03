@@ -1,0 +1,57 @@
+{
+  "renderer": "RelVerify3D SpatialView · Three.js WebGL",
+  "geometry": "dist/view.js + dist/engine.js + dist/relation-catalog.js",
+  "description": "平台程序化复核单元的原始初始布局，未施加任务变化。仅作场地导览，实验结论取自本次观测。",
+  "projection": {
+    "camera": [
+      6.35,
+      6.7,
+      8.15
+    ],
+    "target": [
+      0,
+      0.7,
+      0
+    ],
+    "fov_deg": 38,
+    "width": 640,
+    "height": 480
+  },
+  "scenes": [
+    {
+      "scene": "receiving",
+      "file": "relation-receiving.webp",
+      "objects": 10
+    },
+    {
+      "scene": "coldstore",
+      "file": "relation-coldstore.webp",
+      "objects": 9
+    },
+    {
+      "scene": "assembly",
+      "file": "relation-assembly.webp",
+      "objects": 9
+    },
+    {
+      "scene": "pumpbay",
+      "file": "relation-pumpbay.webp",
+      "objects": 9
+    },
+    {
+      "scene": "concourse",
+      "file": "relation-concourse.webp",
+      "objects": 9
+    },
+    {
+      "scene": "baggage",
+      "file": "relation-baggage.webp",
+      "objects": 9
+    },
+    {
+      "scene": "metrology",
+      "file": "relation-metrology.webp",
+      "objects": 9
+    }
+  ]
+}

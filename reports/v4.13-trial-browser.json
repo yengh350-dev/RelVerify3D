@@ -1,0 +1,56 @@
+{
+  "version": "4.13.0",
+  "template": "wh-crossdock-merge",
+  "dataOrigin": "Real worker run and isolated SQLite, illustrative shift counts and ledger, controlled test clocks.",
+  "nominal": 680,
+  "baseline": 640,
+  "actual": 600,
+  "target": 680,
+  "checkedAtPlannedEnd": true,
+  "tenMinuteTerminalLag": true,
+  "earlyResultBlocked": true,
+  "quotedLedgerVerified": true,
+  "orderLimitedExcluded": true,
+  "immutableClosure": true,
+  "crossProjectIsolation": true,
+  "reopenedExportMatches": true,
+  "summary": {
+    "asOf": "2031-03-20T23:00:00.000Z",
+    "total": 4,
+    "open": 1,
+    "overdue": 1,
+    "comparable": 1,
+    "changed": 1,
+    "demandLimited": 1,
+    "model": {
+      "mae": 80,
+      "bias": 80,
+      "falsePass": 1,
+      "falsePassDenominator": 1
+    },
+    "baseline": {
+      "mae": 40,
+      "bias": 40,
+      "falsePass": 0,
+      "falsePassDenominator": 0
+    },
+    "modelBetter": 0,
+    "baselineBetter": 1,
+    "ties": 0,
+    "allRecorded": {
+      "count": 3,
+      "modelFalsePass": 3,
+      "baselineFalsePass": 2
+    }
+  },
+  "printBytes": 253982,
+  "mobileWidth": 390,
+  "pageErrors": [],
+  "pdfInspection": {
+    "paper": "A4",
+    "pages": 1,
+    "predictionBaselineSupplyAndActualMatch": true
+  },
+  "uiAssetSHA256": "f16722210f2c112c663e4c73a768f41f0ffa9a9267f0a9fca548d110df37de73",
+  "demandLimitLabelsVerified": true
+}

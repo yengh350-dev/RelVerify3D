@@ -1,0 +1,97 @@
+{
+  "definition": "Metric model coordinates; terminal yaw unconstrained. Two original campus vehicle tasks. Separate open-space geometric sweep of 4 headings × 4 signed travel lengths × 3 curvatures; commanded controls integrated independently.",
+  "previous": {
+    "missionEngineSHA256": "af6f0bc57dc15dddea35ecd7b18d4a7253951bd80d6033bb42e921cc1aecbcc9",
+    "tasks": [
+      {
+        "id": "cp-south-road",
+        "points": [
+          {
+            "goalId": "T1",
+            "error_m": 0.40000000000000213
+          },
+          {
+            "goalId": "T2",
+            "error_m": 0.2000000000000135
+          }
+        ],
+        "overlapEpisodes": 0
+      },
+      {
+        "id": "cp-depot-dispatch",
+        "points": [
+          {
+            "goalId": "T1",
+            "error_m": 0.20720138109269912
+          },
+          {
+            "goalId": "T2",
+            "error_m": 0.11459127243074982
+          },
+          {
+            "goalId": "T3",
+            "error_m": 0.1546047650299841
+          },
+          {
+            "goalId": "T4",
+            "error_m": 0.049684470691903154
+          }
+        ],
+        "overlapEpisodes": 0
+      }
+    ],
+    "openSpace": {
+      "completed": 48,
+      "within1mm": 0,
+      "p95_m": 0.4699999999999999,
+      "max_m": 0.6793093195272221
+    }
+  },
+  "current": {
+    "missionEngineSHA256": "7bd00b137e003d4e3ad106611e182f62149a1edc4b0646d35097b540611f62e4",
+    "tasks": [
+      {
+        "id": "cp-south-road",
+        "points": [
+          {
+            "goalId": "T1",
+            "error_m": 5.861977570020827e-14
+          },
+          {
+            "goalId": "T2",
+            "error_m": 7.460698725481052e-14
+          }
+        ],
+        "overlapEpisodes": 0
+      },
+      {
+        "id": "cp-depot-dispatch",
+        "points": [
+          {
+            "goalId": "T1",
+            "error_m": 6.225490845990242e-14
+          },
+          {
+            "goalId": "T2",
+            "error_m": 1.6480915838802732e-13
+          },
+          {
+            "goalId": "T3",
+            "error_m": 3.0598745581946894e-13
+          },
+          {
+            "goalId": "T4",
+            "error_m": 1.2294455581659483e-13
+          }
+        ],
+        "overlapEpisodes": 0
+      }
+    ],
+    "openSpace": {
+      "completed": 48,
+      "within1mm": 48,
+      "p95_m": 1.807312143953211e-15,
+      "max_m": 3.580361673049448e-15
+    }
+  }
+}

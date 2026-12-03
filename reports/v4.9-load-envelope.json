@@ -1,0 +1,965 @@
+{
+  "extraRadius_mm": 150,
+  "tasks": 28,
+  "stations": 107,
+  "counts": {
+    "original": 47,
+    "alternative": 60,
+    "blocked": 0,
+    "unverified": 0
+  },
+  "sampledReferencePoints": 64004,
+  "hashes": {
+    "route-envelope.js": "61ea3eaf178668d75c72f9e79df57a543fe23df09114bdaaa840de2cf9795a85",
+    "section-barrier.js": "06e33e72c99271c06f36b575a69c7f0164610987699ac3019078674413fe1d90",
+    "scene-preflight.js": "84e34dbe37aef19ce1aaf6cd4488c3dc250bdeda1543997622954af6acfae19a",
+    "mission-engine.js": "96e19f7337e1a66033cfbd078e6b42f7d4e5d22e126d89ad130e126f70d41adf"
+  },
+  "rows": [
+    {
+      "task": "wh-crossdock-merge",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.6599999999999999,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.41186043761263297,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1966563145999492,
+          "alternative_m": 0.3631879848252518,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1966563145999492,
+          "alternative_m": 0.29936201309100613,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-crossdock-divert",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.6649875621120889,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.21215713847411982,
+          "alternative_m": 0.32180528747669584,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1966563145999492,
+          "alternative_m": 0.3036103427687223,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1966563145999492,
+          "alternative_m": 0.3100000000000021,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-crossdock-flight",
+      "device": "drone",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.525362404707371,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 1.0805765533279001,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "original",
+          "nominal_m": 0.5081149908314991,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1782592991214682,
+          "alternative_m": 0.3011126984333906,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-returns-grade",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 1.0600000000000003,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.28053909004911187,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1549747468305827,
+          "alternative_m": 0.2747987704036882,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1805338138374703,
+          "alternative_m": 0.42555413391574387,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-quarantine-detour",
+      "device": "robot",
+      "margin_m": 0.23,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "alternative",
+          "nominal_m": 0.26288573790407227,
+          "alternative_m": 0.38483660111658263,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.5054889030309733,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "original",
+          "nominal_m": 2.66,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-rack-cycle",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "alternative",
+          "nominal_m": 0.24668144844644452,
+          "alternative_m": 0.3504353922908599,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.12465447730420226,
+          "alternative_m": 0.27558363986189266,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.12017899330842241,
+          "alternative_m": 0.30158818914851143,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "wh-handoff-window",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 2.66,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.1320548380709678,
+          "alternative_m": 0.34256443399075337,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "original",
+          "nominal_m": 2.66,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.24668144844644452,
+          "alternative_m": 0.42886462723512236,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-kit-join",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "alternative",
+          "nominal_m": 0.1551364886056722,
+          "alternative_m": 0.3797598895760557,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.15386479832479572,
+          "alternative_m": 0.3099336836196818,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.14299068313995322,
+          "alternative_m": 0.274960808165945,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.12342755709079345,
+          "alternative_m": 0.3084104254802436,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-line-clear",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.8599999999999992,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.12342755709079345,
+          "alternative_m": 0.32350878098109886,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.18150980533851874,
+          "alternative_m": 0.2963961030678924,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.13434164902525714,
+          "alternative_m": 0.2701702158477513,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-assembly-aerial",
+      "device": "drone",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 1.1800000000000002,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.1932162743874829,
+          "alternative_m": 0.4234750051752444,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1934549956262438,
+          "alternative_m": 0.30490996299563655,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.12500449354644072,
+          "alternative_m": 0.27626127701552206,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-metrology-transfer",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "alternative",
+          "nominal_m": 0.20810016703468365,
+          "alternative_m": 0.4600362836474304,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.14411871762500666,
+          "alternative_m": 0.3251248132291074,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1636058159442117,
+          "alternative_m": 0.3099336836196818,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.20810016703468365,
+          "alternative_m": 0.4600362836474304,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-metrology-samples",
+      "device": "robot",
+      "margin_m": 0.24,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.7599999999999996,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.3099336836196818,
+          "alternative_m": 0.44783859715833624,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.3099336836196818,
+          "alternative_m": 0.4902675847551102,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.3263493436037718,
+          "alternative_m": 0.4366208416857044,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-staggered-supply",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.32258915644908076,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.12989671174421774,
+          "alternative_m": 0.28445817068272,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1551364886056722,
+          "alternative_m": 0.3797598895760557,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.12989671174421774,
+          "alternative_m": 0.30993368361968016,
+          "proof": null
+        },
+        {
+          "id": "T5",
+          "status": "alternative",
+          "nominal_m": 0.12342755709079345,
+          "alternative_m": 0.3084104254802436,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "mf-maintenance-scan",
+      "device": "robot",
+      "margin_m": 0.3,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.8806555615733698,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.3099336836196818,
+          "alternative_m": 0.4773885283996209,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.30993368361968016,
+          "alternative_m": 0.4600000000000007,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.30345222762126706,
+          "alternative_m": 0.5020898298289442,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "cp-south-road",
+      "device": "car",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 4.4,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 4.4,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "cp-depot-dispatch",
+      "device": "car",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 4.17377325507952,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 2.574602179486655,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.17276820991985578,
+          "alternative_m": 0.34122497891018155,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1720388127040833,
+          "alternative_m": 0.31187148435429934,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "cp-gate-perimeter",
+      "device": "drone",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 1.1800000000000002,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.18280895672418185,
+          "alternative_m": 0.6181003735659837,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.18280895672418185,
+          "alternative_m": 0.3470391522989281,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 0.3573241483001396,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "cp-counterflow",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 4.16,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.7104830264499353,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1565635331614194,
+          "alternative_m": 0.27254909008738043,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 0.6616233508011005,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "cp-depot-dock",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.45056941504209486,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.15999999999999998,
+          "alternative_m": 0.5645117981100933,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "original",
+          "nominal_m": 0.7024922080641465,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 5.162040440962746,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "pv-row-sweep",
+      "device": "drone",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 1.0658860086802302,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.771584253171307,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "original",
+          "nominal_m": 0.3764653826018981,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 1.1800000000000002,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "pv-tower-height",
+      "device": "drone",
+      "margin_m": 0.25,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 1.1800000000000002,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.7324091256058282,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.2984543448405136,
+          "alternative_m": 0.4527922061357871,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 1.1800000000000002,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "pv-inverter-round",
+      "device": "robot",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.3876068751089981,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.39803056791096697,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.24208550008719915,
+          "alternative_m": 0.3308203932499369,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.24208550008719915,
+          "alternative_m": 0.2846950475544246,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "pv-storage-overflight",
+      "device": "drone",
+      "margin_m": 0.12,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.49780234835116854,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.43229311084252886,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.1309007364763748,
+          "alternative_m": 0.28831802000242257,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.1583917404664903,
+          "alternative_m": 0.28831802000242257,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "pv-crossing-return",
+      "device": "robot",
+      "margin_m": 0.2,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "alternative",
+          "nominal_m": 0.20571469888386223,
+          "alternative_m": 0.720660171779822,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.3464064729836441,
+          "alternative_m": 0.38846439676794847,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.33082039324993656,
+          "alternative_m": 0.3980858850018532,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "alternative",
+          "nominal_m": 0.27816302916352226,
+          "alternative_m": 0.9716804557427579,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "bn-portal",
+      "device": "robot",
+      "margin_m": 0.04,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.8099999999999993,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "original",
+          "nominal_m": 0.3316990566028306,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.04105295472262563,
+          "alternative_m": 0.21512224790234546,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "bn-sequence",
+      "device": "robot",
+      "margin_m": 0.06,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.8099999999999993,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.08499999999999985,
+          "alternative_m": 0.23499999999999976,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.07243902329161192,
+          "alternative_m": 0.21699525951529958,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 0.7819544457292893,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "bn-model-join",
+      "device": "robot",
+      "margin_m": 0.04,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.46207972893961513,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.05923283184849465,
+          "alternative_m": 0.19903883317977078,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.05923283184849465,
+          "alternative_m": 0.19903883317977078,
+          "proof": null
+        }
+      ]
+    },
+    {
+      "task": "bn-tight-loop",
+      "device": "robot",
+      "margin_m": 0.06,
+      "stations": [
+        {
+          "id": "T1",
+          "status": "original",
+          "nominal_m": 0.6739410298049853,
+          "alternative_m": null,
+          "proof": null
+        },
+        {
+          "id": "T2",
+          "status": "alternative",
+          "nominal_m": 0.08499999999999985,
+          "alternative_m": 0.23499999999999976,
+          "proof": null
+        },
+        {
+          "id": "T3",
+          "status": "alternative",
+          "nominal_m": 0.06745169920402291,
+          "alternative_m": 0.21501942637473803,
+          "proof": null
+        },
+        {
+          "id": "T4",
+          "status": "original",
+          "nominal_m": 0.8099999999999993,
+          "alternative_m": null,
+          "proof": null
+        }
+      ]
+    }
+  ]
+}

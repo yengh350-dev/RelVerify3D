@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "真实后台完成五个检修任务",
+    "诊断清单与任务事件筛选",
+    "事件深链接定位到原始采样帧",
+    "时间轴前后跳转清除未来轨迹",
+    "事件选择、重置及连续键盘定位",
+    {
+      "failed": "The expression evaluated to a falsy value:\n\n  assert.ok(await page.locator('.sidebar').evaluate(e=>e.getBoundingClientRect().right<=1))\n"
+    }
+  ],
+  "errors": []
+}

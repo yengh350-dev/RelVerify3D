@@ -1,0 +1,19 @@
+vite v8.3.3 building client environment for production...
+transforming...
+
+/assets/lab-sans.woff2 referenced in /assets/lab-sans.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2054 modules transformed.
+rendering chunks...
+computing gzip size...
+platform-dist/index.html                             1.39 kB │ gzip:   0.84 kB
+platform-dist/assets/CircularGallery-DJvpLW0a.css    0.18 kB │ gzip:   0.14 kB
+platform-dist/assets/index-B93_yQ5x.css             65.48 kB │ gzip:  14.16 kB
+platform-dist/assets/CircularGallery-CRhT06Zp.js    67.52 kB │ gzip:  19.81 kB
+platform-dist/assets/index-yS-99UDX.js             634.22 kB │ gzip: 216.42 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 194ms

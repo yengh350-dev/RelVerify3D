@@ -1,0 +1,12 @@
+.station-accuracy{background:#fff;border:1px solid #cdd9df;border-radius:8px;padding:14px 16px;margin:12px 0;min-width:0;max-width:100%}
+.station-accuracy summary{font-weight:650;color:#27445b;cursor:pointer}
+.station-accuracy p{font-size:.9rem;color:#435c6a}
+.station-controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.station-controls label{display:flex;align-items:center;gap:8px}.station-controls input{width:105px}
+.station-table{max-width:100%;overflow:auto}.station-table th,.station-table td{text-align:left;white-space:nowrap}
+.station-controls input,.station-table,.station-verdict{font-variant-numeric:tabular-nums}
+.station-table:focus-visible{outline:2px solid #316585;outline-offset:2px}
+.station-result-indeterminate{color:#865516;font-weight:650}
+.station-result-outside{color:#9f3e32;font-weight:650}
+.station-accuracy .station-interval-note{margin-top:0;line-height:1.6}
+@media(max-width:640px){.station-controls{align-items:stretch;gap:10px}.station-controls label{width:100%;justify-content:space-between}.station-controls input{font-size:16px}}

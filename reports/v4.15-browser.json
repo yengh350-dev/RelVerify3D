@@ -1,0 +1,28 @@
+{
+  "version": "4.15.0",
+  "fixture": "Official warehouse worker, isolated SQLite, controlled test clocks and synthetic shift ledgers.",
+  "task": "wh-crossdock-merge",
+  "archives": 2,
+  "frozenShifts": 18,
+  "comparableModelMissesBefore": {
+    "project": 14,
+    "archive": 13
+  },
+  "archiveMissesAfter": 12,
+  "archiveDeliveryMissesAfter": 14,
+  "overdueOrder": [
+    "一线-0317-夜班待交单",
+    "一线-0317-早班待交单"
+  ],
+  "firstPage": 12,
+  "pageTwo": 1,
+  "filteredCSVRows": 13,
+  "staleCSVStatus": 409,
+  "revisedTrialRemoved": true,
+  "otherArchiveEditKeepsSnapshot": true,
+  "mobileWidth": 390,
+  "detailReturnKeepsPageAndScope": true,
+  "emptyComparableBaseline": true,
+  "overdueRefillRemovesOnlyResolvedShift": true,
+  "pageErrors": []
+}

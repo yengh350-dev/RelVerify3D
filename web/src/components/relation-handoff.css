@@ -1,0 +1,24 @@
+.relation-record,.relation-fork-note,.relation-followup{min-width:0;overflow-wrap:anywhere}
+.relation-record-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr));gap:.75rem 1.1rem;margin:1rem 0}
+.relation-record-facts dt{color:#526b7d;font-size:.79rem}
+.relation-record-facts dd{margin:.24rem 0 0;color:#23384b;font-weight:600}
+.relation-work .relation-record-actions,.relation-fork-note{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}
+.relation-record-actions a{text-decoration:none}
+.relation-record-actions button,.relation-record-actions a,.relation-fork-note a{min-height:40px}
+.relation-fork-note{padding:.8rem 1rem;margin-bottom:1rem;background:#f0f4f8;border:1px solid #cbd7e2;border-radius:8px;justify-content:space-between}
+.relation-fork-note p{margin:.32rem 0}
+.relation-followup{margin:.5rem .8rem;padding:.65rem .8rem;border-left:3px solid #9a7438;background:#faf7ef}
+.relation-followup p{font-size:.86rem;margin:.65rem 0;color:#504e46}
+.relation-followup .field-label{max-width:25rem}
+.relation-handoff .relation-record{padding:1rem 1.3rem;border:1px solid #cdd8e2;border-radius:8px;background:#fff}
+.relation-record .observed-dependency,.relation-record .pending-dependency{display:inline-block;font-size:.8rem;margin:.15rem .35rem .15rem 0;padding:.2rem .5rem;border:1px solid #cdd8e2;border-radius:.3rem}
+.relation-record .pending-dependency{border-color:#cead75;color:#805c23}
+@media(max-width:640px){.relation-work .relation-record-actions button,.relation-work .relation-record-actions a{min-height:44px}.relation-followup{margin:.4rem}.relation-handoff .relation-record{padding:.8rem}}
+.relation-turn{min-width:0;margin:.9rem 0;padding:.75rem 1rem;border:1px solid #c9d5df;border-radius:6px;background:#f8fafb;color:#294251;overflow-wrap:anywhere}
+.relation-turn summary{cursor:pointer;font-weight:650}.relation-turn p{font-size:.88rem;line-height:1.55}
+.relation-turn .turn-inputs{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr));margin-bottom:.85rem}
+.relation-turn label{display:grid;gap:.25rem;font-size:.85rem}.relation-turn input,.relation-turn select{width:100%;min-width:0;min-height:36px}
+.relation-turn svg[role=img]{display:block;width:100%;max-height:190px;background:#fff;border:1px solid #d2dce3}
+.relation-turn svg :is(rect,polygon){vector-effect:non-scaling-stroke;stroke-width:2}
+.turn-zone{fill:#eff3f6;stroke:#526679}.turn-inset{fill:none;stroke:#697686;stroke-dasharray:2 3}
+.turn-start{stroke:#165d91;stroke-dasharray:7 4;fill:none}.turn-worst{stroke:#9a540f;fill:#b0651724}

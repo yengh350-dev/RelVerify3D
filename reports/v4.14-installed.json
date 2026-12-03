@@ -1,0 +1,95 @@
+{
+  "version": "4.14.0",
+  "dataOrigin": "Isolated SQLite and official job worker. Illustrative WMS counts. Controlled QA clock. The original closed row has the v4.13 shape with no actualVersion.",
+  "run": "wh-crossdock-merge",
+  "predicted": 680,
+  "target": 680,
+  "baseline": 640,
+  "versions": [
+    {
+      "version": 1,
+      "delivered": 600,
+      "available": 900,
+      "supplyLimited": false,
+      "modelFalsePass": true
+    },
+    {
+      "version": 2,
+      "delivered": 700,
+      "available": 900,
+      "supplyLimited": false,
+      "modelFalsePass": false
+    },
+    {
+      "version": 3,
+      "delivered": 700,
+      "available": 700,
+      "supplyLimited": true,
+      "modelFalsePass": false
+    }
+  ],
+  "summaries": [
+    {
+      "comparable": 1,
+      "modelMAE": 80,
+      "modelFalsePass": 1,
+      "baselineMAE": 40,
+      "limited": 0,
+      "entries": 0,
+      "revisedTrials": 0,
+      "upgraded": 0,
+      "downgraded": 0
+    },
+    {
+      "comparable": 1,
+      "modelMAE": 20,
+      "modelFalsePass": 0,
+      "baselineMAE": 60,
+      "limited": 0,
+      "entries": 1,
+      "revisedTrials": 1,
+      "upgraded": 1,
+      "downgraded": 0
+    },
+    {
+      "comparable": 0,
+      "modelMAE": null,
+      "modelFalsePass": 0,
+      "baselineMAE": null,
+      "limited": 1,
+      "entries": 2,
+      "revisedTrials": 1,
+      "upgraded": 1,
+      "downgraded": 0
+    }
+  ],
+  "immutablePredictionChecked": [
+    "id",
+    "projectId",
+    "pilotId",
+    "runId",
+    "createdAt",
+    "plannedStart",
+    "plannedEnd",
+    "shiftMinutes",
+    "targetUnits",
+    "predictedUnits",
+    "baselineUnits",
+    "baselineSource",
+    "basis",
+    "geometryHash",
+    "engineVersion",
+    "frozenBy"
+  ],
+  "staleWrite": "TRIAL_VERSION_CONFLICT",
+  "staleDraftPreserved": true,
+  "originalPreserved": true,
+  "refreshKeepsDraft": true,
+  "exactLookupClearsStaleDetails": true,
+  "confirmedOlderExportVersion": 2,
+  "archiveMatchesHistory": true,
+  "exportedCorrectionRows": 2,
+  "mobileWidth": 390,
+  "printBytes": 336540,
+  "pageErrors": []
+}

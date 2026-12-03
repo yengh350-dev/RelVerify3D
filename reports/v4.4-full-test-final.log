@@ -1,0 +1,278 @@
+(node:22554) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+▶ full-stack security, persistence, assets and actual worker experiment
+  ✔ origin and CSRF protections (1.634042ms)
+  ✔ registration is closed outside administrator control (0.703459ms)
+  ✔ configuration validation (9.654875ms)
+  ✔ uploads reject false formats and preserve hashes (52.821416ms)
+  ✔ real worker computes reproducible experiment and export (110.19575ms)
+  ✔ role isolation and revocation (146.440709ms)
+  ✔ relation verification persists actual server evidence (9.62375ms)
+  ✔ catalog evidence and audit persist (3.285667ms)
+  ✔ project deletion cascades stored records (2.286625ms)
+  ✔ example research creates real queued jobs once per account (3.39775ms)
+  ✔ local password recovery revokes sessions and accepts the replacement (11167.610042ms)
+✔ full-stack security, persistence, assets and actual worker experiment (12615.397959ms)
+(node:22555) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Chinese relation parser identifies target and both anchors (0.938375ms)
+✔ English and Chinese proximity agree (0.318917ms)
+✔ Unsupported relation inputs receive useful validation (0.105916ms)
+✔ Between excludes degenerate anchors and outer points (0.099583ms)
+✔ Actual target swap changes geometric truth (0.355375ms)
+✔ No fresh observations cannot yield a verified result (1.430625ms)
+✔ Planner decisions use the same belief regardless of hidden changes (5.16825ms)
+✔ Simulated occlusion decreases target visibility (0.422125ms)
+✔ Observation writes only objects admitted by the sensor (4.018583ms)
+✔ Budget and view uniqueness are enforced (1.625708ms)
+✔ Anchor changes are found as new observed evidence (7.165791ms)
+✔ Removed known target never gets a false fresh confirmation (5.024209ms)
+✔ Multiple matches remain ambiguous rather than arbitrary certainty (0.153083ms)
+✔ Scene JSON rejects invalid bounds and duplicate identities (0.333917ms)
+✔ Seeded experiments repeat identical episode predictions (32.092125ms)
+✔ CSV escapes quoted strings and preserves unicode (0.230292ms)
+✔ Minimal imported scenes survive all preset changes (0.179ms)
+(node:22556) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ exact ordering accounts for all candidate searches, including unselected paths (21.264375ms)
+✔ two shelves queries use distinct instances in Chinese and English (0.881083ms)
+✔ all observation strategies share the same evidence gate while retaining native decisions (11.015375ms)
+✔ warehouse benchmark uses the real parser and exports the common acceptance protocol (17.526125ms)
+✔ equal-condition completed runs rank distance and expose computation tradeoffs (0.808625ms)
+✔ changed controlled conditions never yield an algorithm ranking (0.349834ms)
+✔ effective geometry and engine metadata must match, not just scene names (0.520417ms)
+✔ BARN map changes are detected even with identical task coordinates (0.448834ms)
+✔ short failed trajectories cannot outrank completed missions (0.155584ms)
+✔ unmodelled arm collision fields are unknown, including legacy numeric zeroes (0.0985ms)
+✔ completed navigation must meet clearance and collision constraints (0.075916ms)
+✔ historical results remain inspectable but incomplete evidence is not ranked (0.53575ms)
+✔ goal labels do not change equivalence; pending, missing or partial records remain ineligible (0.1575ms)
+(node:22557) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ industrial fixture details, including all instances, remain inside their collision AABB (14.823625ms)
+✔ high racks are deterministic, richly detailed and batched instead of one draw per bolt (3.836667ms)
+✔ unknown fixtures fall through without altering their parent (0.094583ms)
+(node:22558) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ industrial rules survive API validation, worker execution, evidence analysis and replay (761.334625ms)
+(node:22559) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ legacy/baseline scenes have no invisible operational layer or changed fixture geometry (0.835667ms)
+✔ warehouse rules have selectable measured footprints, bounded paint and optional exact exclusion volume (4.422042ms)
+✔ warehouse maintenance cones and barricades fit inside the actual reserved footprint (7.673958ms)
+✔ factory rules have selectable measured footprints, bounded paint and optional exact exclusion volume (0.882375ms)
+✔ factory maintenance cones and barricades fit inside the actual reserved footprint (4.891834ms)
+✔ worker faces trajectory, stops walking in place, and keeps finite frame-independent animation (0.8145ms)
+✔ task status in the scene follows recorded evidence without inventing a historical replay target (0.203ms)
+✔ detailed PPE stays in the declared dynamic body envelope during the actual sampled gait (30.856167ms)
+(node:22560) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ historical configuration without operations remains the same geometric baseline (1.194083ms)
+✔ applying maintenance twice and restoring baseline never accumulates or loses equipment (0.486ms)
+✔ unsupported operating profile is rejected before mutating the input world (0.290625ms)
+✔ configured world clones user goals and normalizes unsupported dynamic domains (0.106ms)
+✔ modern replay uses recorded geometry and rules without accepting unrelated snapshot fields (0.24275ms)
+✔ speed policy includes boundary contact, is full-height, and applies the strictest overlap (0.115166ms)
+✔ a segment crossing a thin speed zone is limited even when both endpoints are outside (0.1335ms)
+✔ maintenance keepout excludes the device footprint and cannot be flown over (0.303208ms)
+✔ summary reports only services attached to active goals and separates physical obstacles (0.118875ms)
+✔ preflight distinguishes endpoint clearance from disconnected static reachability (3.6175ms)
+✔ preflight reports blocked start and targets inside a maintenance keepout (0.191459ms)
+✔ preflight flags a person route through equipment without asserting dynamic navigation success (0.378625ms)
+✔ preflight does not certify vehicle curvature or arm collision with point reachability (0.184791ms)
+✔ changed operating profile is a controlled-condition difference even before ranking (0.587583ms)
+✔ completed operational runs need service and rule evidence before they can rank (0.363125ms)
+✔ operating profile mismatch and partial service cannot count as completed work (0.1475ms)
+✔ zero collision with recorded zone overspeed is ineligible for successful performance ranking (0.3525ms)
+✔ identical operation records rank but changed effective rules or metric versions do not (1.720958ms)
+(node:22560) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22560) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ worker evidence fingerprints all executable modules and distinguishes identical geometry with different policies (122.894708ms)
+(node:22561) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ lattice heuristic is the exact obstacle-free 8/26-neighbour cost (0.773208ms)
+✔ grid heuristic preserves the reference grid objective and reduces aggregate expansions (193.634625ms)
+✔ continuous actor sweep detects a crossing missed by both endpoint checks (0.64975ms)
+✔ moving actor clearance lower bound contains densely sampled closest approach (1.519375ms)
+✔ industrial walking speed is bounded while geometric baseline keeps legacy phase (0.252875ms)
+✔ anticipatory speed envelope brakes before a zone without ideal-stop intervention (16.058791ms)
+✔ warehouse/shift dynamic industrial tasks complete with continuous clearance and service evidence (412.534958ms)
+✔ warehouse/maintenance dynamic industrial tasks complete with continuous clearance and service evidence (422.173458ms)
+✔ factory/shift dynamic industrial tasks complete with continuous clearance and service evidence (162.37025ms)
+✔ factory/maintenance dynamic industrial tasks complete with continuous clearance and service evidence (381.877916ms)
+(node:22562) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ legacy geometry stays unchanged when the layout field is absent (1.0895ms)
+✔ industrial layouts contain bounded real obstacles, free task points and a free dynamic aisle (3.415833ms)
+✔ industrial worker height participates in drone clearance, segments and measurement (0.480583ms)
+✔ industrial architectural instances do not introduce unmodelled obstacles inside the navigation volume (55.914333ms)
+✔ industrial AMR and animated PPE worker geometry fit their declared planning bounds (76.099208ms)
+✔ warehouse industrial robot completes all five operational tasks for every supported geometric ordering (178.423792ms)
+✔ warehouse industrial drone uses a bounded 3D search lattice and completes the operational route (73.658625ms)
+✔ factory industrial robot completes all five operational tasks for every supported geometric ordering (80.850167ms)
+✔ factory industrial drone uses a bounded 3D search lattice and completes the operational route (87.22275ms)
+✔ industrial layout version is validated, persisted and executed by the actual API worker (470.230375ms)
+(node:22563) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ precision workcell dressing stays in the 6×5 m footprint and never alters tasks or collision evidence (24.267542ms)
+(node:22565) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ binary heap preserves priority for 1000 shuffled entries (1.238625ms)
+✔ A* finds detour and every returned segment passes continuous envelope checks (2.883958ms)
+✔ blocked task returns readable failure (0.141375ms)
+✔ full obstacle wall has no corner-cutting escape (0.877625ms)
+✔ swept checks catch tunneling across a small obstacle (0.081292ms)
+✔ drone clearance handles height and overhead detour (1.760375ms)
+✔ four-axis analytic inverse and forward agree on all authored targets (0.237541ms)
+✔ bicycle straight and bounded steering produce finite consistent poses (3.389917ms)
+✔ pause prevents state advancement and fixed dt clamps oversized requests (1.690708ms)
+✔ static robot mission finishes while maintaining envelope and acceleration (2.815917ms)
+✔ arm mission reaches every target through deterministic kinematic interpolation (2.311125ms)
+✔ training maps do not leak across split IDs and weights are finite (6.820083ms)
+✔ exact bicycle arc is invariant to integration step subdivision (0.10525ms)
+✔ dynamic actors are checked during stationary as well as moving steps (0.139583ms)
+✔ default moving-obstacle warehouse completes with no observed overlap (126.970333ms)
+(node:22566) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Held–Karp matches exhaustive open-route optimum and keeps all goals (2.352583ms)
+✔ unsupported heading-dependent car and ordered arm return explicit scope (0.119958ms)
+✔ unreachable geometry is reported instead of inventing a finite cost (0.103083ms)
+✔ analytic segment clearance catches a sub-sample corner violation (1.99675ms)
+✔ warehouse seed 1003 finishes safely instead of repeating the same corner replan (55.980292ms)
+(node:22567) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22567) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+✔ cancel commits before worker termination and ignores delayed progress/results (1.318625ms)
+✔ project cancellation does not start the project's queued jobs (0.296333ms)
+✔ a finished result cannot be rewritten by cancellation or a late worker error (0.196916ms)
+(node:22571) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ replay reports the recorded per-frame distance, progress and events (1.611292ms)
+✔ legacy replay derives sampled distance and clearly identifies its source (0.11325ms)
+(node:22572) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22572) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+▶ research workflow API preserves evidence, project scope and recoverable examples
+  ✔ scene deep links are scoped; explicit run snapshots retain their source (5.33675ms)
+  ✔ ground goals and unsupported strategies are rejected before a run is recorded (12.609375ms)
+  ✔ strategy batch is atomic and uses one explicit normalized configuration (134.103166ms)
+  ✔ short concurrent database writes wait instead of failing the user request (288.06525ms)
+  ✔ server filters before pagination, retains older projects and literal search (10.858667ms)
+  ✔ effective permissions match project scope and global readonly policy (143.239125ms)
+  ✔ examples can be recreated once every previous example project is deleted (24.59675ms)
+✔ research workflow API preserves evidence, project scope and recoverable examples (1118.954875ms)
+(node:22573) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ actual renderer obstacle meshes stay inside their declared planner AABBs (39.19775ms)
+✔ all drone renderer vertices including rotating propellers fit the spherical navigation proxy (27.661167ms)
+(node:22574) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 3D metrology includes height, known 3-4-12 triangle and consistent AABB dimensions (0.768042ms)
+✔ displayed nearest-envelope distance matches conservative planner in all navigation domains (1.479625ms)
+✔ arm stages move the real payload, pause freezes it, release remains at T2 and checks remain unmodelled (2.7925ms)
+(node:22575) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22575) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+✔ passwordless entry is local, isolated, persistent and can be disabled (1422.451125ms)
+(node:22576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ GLB admits a complete BIN-backed asset and embedded data URI (0.713209ms)
+✔ GLB rejects the previously accepted header-only file and wrong version (0.253167ms)
+✔ GLB rejects malformed chunks and truncated BIN even when total length is rewritten (0.109375ms)
+✔ GLB rejects external buffers/textures and out-of-bounds views (0.160209ms)
+✔ PLY admits complete ASCII and both binary byte orders (0.554125ms)
+✔ PLY rejects fake headers, truncated elements, nonfinite coordinates and extra data (0.19475ms)
+✔ PLY accepts valid mesh indices and rejects nonexistent vertex references (0.156625ms)
+✔ SPLAT rejects nonfinite positions and negative scales; JSON is parsed (0.104333ms)
+(node:22576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ upload validation worker preserves errors, cancellation and bounded admission (130.350084ms)
+(node:22577) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ preflight retains terminating workers in its two-slot limit and removes response listeners (8.323958ms)
+✔ preflight timeout and constructor failure restore capacity (27.3655ms)
+(node:22579) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22579) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+✔ wall-clock timeout frees the slot and preserves failure after late messages (50.407333ms)
+✔ settled worker retains its concurrency slot until termination completes (3.981083ms)
+✔ cancelling a running job does not let a new enqueue overtake its terminating worker (4.403666ms)
+✔ invalid progress never contaminates recorded results (2.231334ms)
+(node:22581) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ asset API rejects broken models without orphan files and accepts bundled assets with exact hashes (753.229541ms)
+(node:22582) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ blocked links recorded error, without inventing a cause (0.710833ms)
+✔ historical missing metrics do not become zero or fake events (0.077208ms)
+✔ operational evidence is independent of task completion (0.345625ms)
+✔ tasks use saved IDs and service requirements; input is unchanged (0.159208ms)
+(node:22583) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ dominated-edge pruning retains thin-barrier protection for robot (13.336375ms)
+✔ dominated-edge pruning retains thin-barrier protection for drone (85.913917ms)
+✔ 3D planning retains a safe route above a low obstacle (3.352459ms)
+✔ unreachable full-height wall does not become traversable after pruning (2.486208ms)
+✔ editing geometry immediately invalidates formerly direct connections (1.919416ms)
+✔ repeat search preserves exact tie ordering and waypoint positions (6.899916ms)
+✔ a dynamic snapshot still blocks the current direct edge (1.326166ms)
+✔ an endpoint inside an obstacle remains explicitly rejected (0.143833ms)
+(node:22584) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./tests/local-three-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ random forward and backward seeks match persisted-observation reference (7.277875ms)
+✔ seeking does not interpolate task completion, service state or clearance (0.164542ms)
+✔ duplicate timestamps select the last frame and include all equal-time events (0.090542ms)
+✔ empty and missing trajectories produce no replay state and zero duration (0.076875ms)
+✔ seek helpers clamp invalid, negative and beyond-end times (0.118833ms)
+✔ history keeps measured distance, estimates missing distance and does not invent targets (0.473ms)
+✔ preparation and random seeks leave deeply frozen source evidence unchanged (0.463417ms)
+✔ out-of-order imported records are indexed chronologically without changing source order (0.29875ms)
+✔ repeated rendering within one event interval reuses the immutable event prefix (0.233541ms)
+✔ large trajectory selection reads logarithmically many timestamps after indexing (74.1475ms)
+ℹ tests 171
+ℹ suites 0
+ℹ pass 171
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12698.465333

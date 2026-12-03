@@ -1,0 +1,20 @@
+✔ replay reports the recorded per-frame distance, progress and events (0.614833ms)
+✔ legacy replay derives sampled distance and clearly identifies its source (0.073292ms)
+✔ random forward and backward seeks match persisted-observation reference (4.72225ms)
+✔ seeking does not interpolate task completion, service state or clearance (0.144833ms)
+✔ duplicate timestamps select the last frame and include all equal-time events (0.088333ms)
+✔ empty and missing trajectories produce no replay state and zero duration (0.070667ms)
+✔ seek helpers clamp invalid, negative and beyond-end times (0.093709ms)
+✔ history keeps measured distance, estimates missing distance and does not invent targets (0.074791ms)
+✔ preparation and random seeks leave deeply frozen source evidence unchanged (0.132625ms)
+✔ out-of-order imported records are indexed chronologically without changing source order (0.095917ms)
+✔ repeated rendering within one event interval reuses the immutable event prefix (0.077667ms)
+✔ large trajectory selection reads logarithmically many timestamps after indexing (62.25925ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 111.669708

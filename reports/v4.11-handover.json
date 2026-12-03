@@ -1,0 +1,185 @@
+{
+  "schema": "relverify3d.stopped-workorder-benchmark.v1",
+  "scope": "Re-interpretation of identical archived 4.10 worker records. The 12 controlled perturbations each change one saved field. Three unmodified stopped runs are separate positive controls; no field measurements.",
+  "previousReviewHash": "4c949d1d4372c4cc0a58d577c14ed1d2a9d4e201396aada199089bbe6565efd3",
+  "currentReviewHash": "c9a046d2d25f0a5e3dcb29a61884110f7d56fb2f094c63904abc36e7431e63d9",
+  "silentDiscrepanciesBefore": 12,
+  "discrepanciesIdentified": 12,
+  "results": [
+    {
+      "condition": "total distance",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "totals"
+    },
+    {
+      "condition": "total work",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "totals"
+    },
+    {
+      "condition": "total time",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "totals"
+    },
+    {
+      "condition": "missing stop frame",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "incorrect stop pose",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "wrong frame clock",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "wrong frame distance",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "wrong frame work",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "wrong frame remaining work",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "station-balance"
+    },
+    {
+      "condition": "wrong frame completion",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "wrong frame destination",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "stop-frame"
+    },
+    {
+      "condition": "unaccounted pending dependency",
+      "previous": "partial",
+      "current": "inconsistent",
+      "reason": "pending-station"
+    }
+  ],
+  "controls": [
+    {
+      "kind": "service deadline",
+      "missionStatus": "timeout",
+      "completed": [
+        "T1",
+        "T2"
+      ],
+      "status": "timeout",
+      "time_s": 360.0000000000476,
+      "phase": "at-station",
+      "activeId": "T3",
+      "nextListedId": "T3",
+      "remainingAtActive_s": 67.64999999998813,
+      "unstarted": [
+        {
+          "id": "T4",
+          "name": "发运交接",
+          "required_s": 120,
+          "missingPredecessors": [
+            "T3"
+          ]
+        }
+      ],
+      "terminalFrame_s": 360,
+      "events": [
+        {
+          "time_s": 360,
+          "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+        }
+      ]
+    },
+    {
+      "kind": "between stops",
+      "missionStatus": "blocked",
+      "completed": [
+        "A"
+      ],
+      "status": "blocked",
+      "time_s": 0.1,
+      "phase": "between-stations",
+      "activeId": null,
+      "nextListedId": "B",
+      "remainingAtActive_s": null,
+      "unstarted": [
+        {
+          "id": "B",
+          "name": "路口交接",
+          "required_s": 0,
+          "missingPredecessors": []
+        },
+        {
+          "id": "C",
+          "name": "归档",
+          "required_s": 0,
+          "missingPredecessors": [
+            "B"
+          ]
+        }
+      ],
+      "terminalFrame_s": 0.1,
+      "events": [
+        {
+          "time_s": 0.1,
+          "text": "当前允许执行的工序无法到达；请检查移动障碍、间距及未完成的前置任务。"
+        }
+      ]
+    },
+    {
+      "kind": "before departure",
+      "missionStatus": "blocked",
+      "completed": [],
+      "status": "blocked",
+      "time_s": 0,
+      "phase": "before-first",
+      "activeId": null,
+      "nextListedId": "B",
+      "remainingAtActive_s": null,
+      "unstarted": [
+        {
+          "id": "B",
+          "name": "路口交接",
+          "required_s": 0,
+          "missingPredecessors": []
+        },
+        {
+          "id": "C",
+          "name": "归档",
+          "required_s": 0,
+          "missingPredecessors": [
+            "B"
+          ]
+        }
+      ],
+      "terminalFrame_s": 0,
+      "events": [
+        {
+          "time_s": 0,
+          "text": "当前允许执行的工序无法到达；请检查移动障碍、间距及未完成的前置任务。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7599 @@
+{
+  "schema": "relverify3d.planning-pruning-benchmark.v1",
+  "generatedAt": "2026-11-13T10:41:55.965Z",
+  "referenceSHA256": "f58dd848e977a84581fb1fa7b47390e771260b3b9630d41af614974b129b6743",
+  "candidateSHA256": "08264e14dc7ff0a161767907cc0e298617c18dc36f607980e3064fe575f9663b",
+  "method": "Identical world, endpoints, heuristic, collision kernel, neighbour ordering and shortcut mode. Strict equality of all planning fields except elapsed time. Whole-suite wall time after warmup, seven repetitions, alternating order. Instrumented total segmentSafe calls, including endpoints, anchors and smoothing.",
+  "scope": "Controlled authored static industrial queries and frozen synthetic-person snapshots. Not execution, hardware, perception or safety performance.",
+  "summary": {
+    "queryCount": 300,
+    "exactEquivalentResults": 300,
+    "referenceSegmentChecks": 3123943,
+    "candidateSegmentChecks": 557833,
+    "segmentCheckReductionPercent": 82.1433041511961,
+    "referenceMedianMS": 1009.4289580000004,
+    "candidateMedianMS": 486.68675000000076
+  },
+  "timings": {
+    "reference": [
+      1015.3662499999996,
+      1012.5315,
+      1008.8476250000003,
+      1004.0633330000001,
+      1002.4797079999989,
+      1010.3249590000014,
+      1009.4289580000004
+    ],
+    "candidate": [
+      486.8488749999997,
+      494.56895799999984,
+      486.2765419999996,
+      481.11654199999975,
+      486.68675000000076,
+      483.16829099999995,
+      491.9084590000002
+    ]
+  },
+  "queries": [
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 70,
+      "gridLength": 9.131370849898477,
+      "length": 9.414213562373096,
+      "referenceSegmentChecks": 579,
+      "candidateSegmentChecks": 181
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 523,
+      "gridLength": 20.816652224137037,
+      "length": 21.016652224137047,
+      "referenceSegmentChecks": 4066,
+      "candidateSegmentChecks": 1124
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 715,
+      "gridLength": 24.92548339959388,
+      "length": 25.125483399593907,
+      "referenceSegmentChecks": 5389,
+      "candidateSegmentChecks": 1259
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2212,
+      "gridLength": 46.21076477383239,
+      "length": 46.49360748630707,
+      "referenceSegmentChecks": 16182,
+      "candidateSegmentChecks": 3830
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 899,
+      "gridLength": 36.45685424949232,
+      "length": 36.739696961967006,
+      "referenceSegmentChecks": 6637,
+      "candidateSegmentChecks": 1386
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 262,
+      "gridLength": 13.091168824543146,
+      "length": 13.574011537017757,
+      "referenceSegmentChecks": 1997,
+      "candidateSegmentChecks": 601
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 528,
+      "gridLength": 23.462741699796936,
+      "length": 23.945584412271568,
+      "referenceSegmentChecks": 3941,
+      "candidateSegmentChecks": 974
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1038,
+      "gridLength": 38.719595949289264,
+      "length": 39.28528137423858,
+      "referenceSegmentChecks": 7657,
+      "candidateSegmentChecks": 1932
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1170,
+      "gridLength": 39.188225099390785,
+      "length": 39.75391052434009,
+      "referenceSegmentChecks": 8529,
+      "candidateSegmentChecks": 2045
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 355,
+      "gridLength": 19.656854249492373,
+      "length": 20.05685424949238,
+      "referenceSegmentChecks": 2566,
+      "candidateSegmentChecks": 699
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 332,
+      "gridLength": 28.691168824543112,
+      "length": 29.17401153701776,
+      "referenceSegmentChecks": 2483,
+      "candidateSegmentChecks": 639
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1351,
+      "gridLength": 37.21665222413698,
+      "length": 37.69949493661167,
+      "referenceSegmentChecks": 9679,
+      "candidateSegmentChecks": 2395
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 384,
+      "gridLength": 21.28528137423856,
+      "length": 21.76812408671319,
+      "referenceSegmentChecks": 2812,
+      "candidateSegmentChecks": 784
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 127,
+      "gridLength": 17.55979797464467,
+      "length": 18.042640687119277,
+      "referenceSegmentChecks": 848,
+      "candidateSegmentChecks": 271
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        17,
+        0.35,
+        5
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 93,
+      "gridLength": 16.331370849898484,
+      "length": 16.897056274847714,
+      "referenceSegmentChecks": 749,
+      "candidateSegmentChecks": 231
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 523,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 4102,
+      "candidateSegmentChecks": 1160
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 715,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 5402,
+      "candidateSegmentChecks": 1272
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2212,
+      "gridLength": 46.21076477383239,
+      "length": 43.69875179371807,
+      "referenceSegmentChecks": 16326,
+      "candidateSegmentChecks": 3974
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 899,
+      "gridLength": 36.45685424949232,
+      "length": 35.39708629055545,
+      "referenceSegmentChecks": 6718,
+      "candidateSegmentChecks": 1467
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 262,
+      "gridLength": 13.091168824543146,
+      "length": 11.979467550109177,
+      "referenceSegmentChecks": 2012,
+      "candidateSegmentChecks": 616
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 528,
+      "gridLength": 23.462741699796936,
+      "length": 22.77527374035116,
+      "referenceSegmentChecks": 4001,
+      "candidateSegmentChecks": 1034
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1038,
+      "gridLength": 38.719595949289264,
+      "length": 37.45853430274494,
+      "referenceSegmentChecks": 7723,
+      "candidateSegmentChecks": 1998
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1170,
+      "gridLength": 39.188225099390785,
+      "length": 38.301239739478284,
+      "referenceSegmentChecks": 8619,
+      "candidateSegmentChecks": 2135
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 355,
+      "gridLength": 19.656854249492373,
+      "length": 18.46872838693103,
+      "referenceSegmentChecks": 2614,
+      "candidateSegmentChecks": 747
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 332,
+      "gridLength": 28.691168824543112,
+      "length": 28.177571980833978,
+      "referenceSegmentChecks": 2558,
+      "candidateSegmentChecks": 714
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1351,
+      "gridLength": 37.21665222413698,
+      "length": 35.552756274261306,
+      "referenceSegmentChecks": 9879,
+      "candidateSegmentChecks": 2595
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 384,
+      "gridLength": 21.28528137423856,
+      "length": 20.209254617988645,
+      "referenceSegmentChecks": 2867,
+      "candidateSegmentChecks": 839
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 127,
+      "gridLength": 17.55979797464467,
+      "length": 16.73959684533564,
+      "referenceSegmentChecks": 893,
+      "candidateSegmentChecks": 316
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        17,
+        0.35,
+        5
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 93,
+      "gridLength": 16.331370849898484,
+      "length": 16.26021201687065,
+      "referenceSegmentChecks": 755,
+      "candidateSegmentChecks": 237
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 60,
+      "gridLength": 9.131370849898477,
+      "length": 9.414213562373096,
+      "referenceSegmentChecks": 499,
+      "candidateSegmentChecks": 171
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 413,
+      "gridLength": 20.816652224137037,
+      "length": 21.016652224137047,
+      "referenceSegmentChecks": 3201,
+      "candidateSegmentChecks": 882
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 586,
+      "gridLength": 24.92548339959388,
+      "length": 25.1254833995939,
+      "referenceSegmentChecks": 4450,
+      "candidateSegmentChecks": 1219
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1911,
+      "gridLength": 46.210764773832395,
+      "length": 46.49360748630708,
+      "referenceSegmentChecks": 14000,
+      "candidateSegmentChecks": 3473
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 422,
+      "gridLength": 36.456854249492324,
+      "length": 36.739696961967006,
+      "referenceSegmentChecks": 3257,
+      "candidateSegmentChecks": 930
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 228,
+      "gridLength": 13.091168824543148,
+      "length": 13.574011537017759,
+      "referenceSegmentChecks": 1734,
+      "candidateSegmentChecks": 520
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 443,
+      "gridLength": 23.46274169979694,
+      "length": 23.945584412271565,
+      "referenceSegmentChecks": 3310,
+      "candidateSegmentChecks": 931
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 764,
+      "gridLength": 38.71959594928927,
+      "length": 39.28528137423857,
+      "referenceSegmentChecks": 5597,
+      "candidateSegmentChecks": 1568
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 813,
+      "gridLength": 39.188225099390785,
+      "length": 39.75391052434009,
+      "referenceSegmentChecks": 5984,
+      "candidateSegmentChecks": 1764
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 319,
+      "gridLength": 19.656854249492373,
+      "length": 20.056854249492375,
+      "referenceSegmentChecks": 2303,
+      "candidateSegmentChecks": 655
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 180,
+      "gridLength": 28.691168824543112,
+      "length": 29.17401153701776,
+      "referenceSegmentChecks": 1305,
+      "candidateSegmentChecks": 450
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1036,
+      "gridLength": 37.216652224136986,
+      "length": 37.699494936611664,
+      "referenceSegmentChecks": 7469,
+      "candidateSegmentChecks": 2001
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 300,
+      "gridLength": 21.28528137423856,
+      "length": 21.768124086713186,
+      "referenceSegmentChecks": 2192,
+      "candidateSegmentChecks": 621
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 90,
+      "gridLength": 17.55979797464467,
+      "length": 18.042640687119285,
+      "referenceSegmentChecks": 594,
+      "candidateSegmentChecks": 236
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        17,
+        0.35,
+        5
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 94,
+      "gridLength": 16.331370849898484,
+      "length": 16.897056274847714,
+      "referenceSegmentChecks": 757,
+      "candidateSegmentChecks": 253
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 413,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 3237,
+      "candidateSegmentChecks": 918
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 586,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 4463,
+      "candidateSegmentChecks": 1232
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1911,
+      "gridLength": 46.210764773832395,
+      "length": 43.81216857246141,
+      "referenceSegmentChecks": 14173,
+      "candidateSegmentChecks": 3646
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 422,
+      "gridLength": 36.456854249492324,
+      "length": 35.39629533151415,
+      "referenceSegmentChecks": 3349,
+      "candidateSegmentChecks": 1022
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 228,
+      "gridLength": 13.091168824543148,
+      "length": 11.979467550109177,
+      "referenceSegmentChecks": 1749,
+      "candidateSegmentChecks": 535
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 443,
+      "gridLength": 23.46274169979694,
+      "length": 22.77527374035116,
+      "referenceSegmentChecks": 3370,
+      "candidateSegmentChecks": 991
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 764,
+      "gridLength": 38.71959594928927,
+      "length": 37.415964925309915,
+      "referenceSegmentChecks": 5687,
+      "candidateSegmentChecks": 1658
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -17,
+        0.35,
+        -3
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 813,
+      "gridLength": 39.188225099390785,
+      "length": 38.301239739478284,
+      "referenceSegmentChecks": 6074,
+      "candidateSegmentChecks": 1854
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 319,
+      "gridLength": 19.656854249492373,
+      "length": 18.46872838693103,
+      "referenceSegmentChecks": 2351,
+      "candidateSegmentChecks": 703
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 180,
+      "gridLength": 28.691168824543112,
+      "length": 28.177571980833978,
+      "referenceSegmentChecks": 1380,
+      "candidateSegmentChecks": 525
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -9,
+        0.35,
+        4
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1036,
+      "gridLength": 37.216652224136986,
+      "length": 35.14825827370428,
+      "referenceSegmentChecks": 7612,
+      "candidateSegmentChecks": 2144
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 300,
+      "gridLength": 21.28528137423856,
+      "length": 20.209254617988645,
+      "referenceSegmentChecks": 2247,
+      "candidateSegmentChecks": 676
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        3,
+        0.35,
+        -6
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 90,
+      "gridLength": 17.55979797464467,
+      "length": 16.73959684533564,
+      "referenceSegmentChecks": 639,
+      "candidateSegmentChecks": 281
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        17,
+        0.35,
+        5
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 94,
+      "gridLength": 16.331370849898484,
+      "length": 16.443843832875576,
+      "referenceSegmentChecks": 762,
+      "candidateSegmentChecks": 258
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 40,
+      "gridLength": 9.385640646055101,
+      "length": 10.297736232518112,
+      "referenceSegmentChecks": 1004,
+      "candidateSegmentChecks": 237
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 903,
+      "gridLength": 22.242494895547487,
+      "length": 23.036118652561214,
+      "referenceSegmentChecks": 19001,
+      "candidateSegmentChecks": 2481
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1016,
+      "gridLength": 26.048382345852065,
+      "length": 26.84200610286579,
+      "referenceSegmentChecks": 20217,
+      "candidateSegmentChecks": 2283
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3077,
+      "gridLength": 48.03660744524287,
+      "length": 48.78301760675666,
+      "referenceSegmentChecks": 57891,
+      "candidateSegmentChecks": 7027
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 150,
+      "gridLength": 35.78564064605511,
+      "length": 36.53205080756887,
+      "referenceSegmentChecks": 3629,
+      "candidateSegmentChecks": 763
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 371,
+      "gridLength": 13.794112549695432,
+      "length": 14.80701157014462,
+      "referenceSegmentChecks": 7858,
+      "candidateSegmentChecks": 1256
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 793,
+      "gridLength": 24.662741699796964,
+      "length": 25.67564072024614,
+      "referenceSegmentChecks": 15365,
+      "candidateSegmentChecks": 2000
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1249,
+      "gridLength": 39.588225099390854,
+      "length": 40.553910524340075,
+      "referenceSegmentChecks": 23171,
+      "candidateSegmentChecks": 3239
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1126,
+      "gridLength": 40.056854249492375,
+      "length": 41.02253967444162,
+      "referenceSegmentChecks": 21550,
+      "candidateSegmentChecks": 3087
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 435,
+      "gridLength": 20.66274169979696,
+      "length": 21.557168890796863,
+      "referenceSegmentChecks": 7281,
+      "candidateSegmentChecks": 1120
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 301,
+      "gridLength": 30.12548339959392,
+      "length": 30.972696995093855,
+      "referenceSegmentChecks": 5669,
+      "candidateSegmentChecks": 990
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1761,
+      "gridLength": 39.25685424949237,
+      "length": 40.10406784499233,
+      "referenceSegmentChecks": 31166,
+      "candidateSegmentChecks": 4309
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 447,
+      "gridLength": 22.45685424949239,
+      "length": 23.304067844992336,
+      "referenceSegmentChecks": 7672,
+      "candidateSegmentChecks": 1240
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 132,
+      "gridLength": 18.594112549695435,
+      "length": 19.441326145195383,
+      "referenceSegmentChecks": 2294,
+      "candidateSegmentChecks": 485
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        17,
+        3,
+        5
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 21,
+      "gridLength": 16.000000000000004,
+      "length": 16.799999999999997,
+      "referenceSegmentChecks": 497,
+      "candidateSegmentChecks": 210
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 903,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 19024,
+      "candidateSegmentChecks": 2504
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1016,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 20226,
+      "candidateSegmentChecks": 2292
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3077,
+      "gridLength": 48.03660744524287,
+      "length": 46.209326327235914,
+      "referenceSegmentChecks": 57947,
+      "candidateSegmentChecks": 7083
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 150,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 3646,
+      "candidateSegmentChecks": 780
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 371,
+      "gridLength": 13.794112549695432,
+      "length": 12.874727563349182,
+      "referenceSegmentChecks": 7868,
+      "candidateSegmentChecks": 1266
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 793,
+      "gridLength": 24.662741699796964,
+      "length": 23.979706322342352,
+      "referenceSegmentChecks": 15400,
+      "candidateSegmentChecks": 2035
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1249,
+      "gridLength": 39.588225099390854,
+      "length": 38.23466163166988,
+      "referenceSegmentChecks": 23225,
+      "candidateSegmentChecks": 3293
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1126,
+      "gridLength": 40.056854249492375,
+      "length": 39.301946689736866,
+      "referenceSegmentChecks": 21593,
+      "candidateSegmentChecks": 3130
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 435,
+      "gridLength": 20.66274169979696,
+      "length": 20.46351418163414,
+      "referenceSegmentChecks": 7311,
+      "candidateSegmentChecks": 1150
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 301,
+      "gridLength": 30.12548339959392,
+      "length": 29.350649060446973,
+      "referenceSegmentChecks": 5710,
+      "candidateSegmentChecks": 1031
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1761,
+      "gridLength": 39.25685424949237,
+      "length": 38.030622630484004,
+      "referenceSegmentChecks": 31274,
+      "candidateSegmentChecks": 4417
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 447,
+      "gridLength": 22.45685424949239,
+      "length": 21.90973746860176,
+      "referenceSegmentChecks": 7706,
+      "candidateSegmentChecks": 1274
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 132,
+      "gridLength": 18.594112549695435,
+      "length": 17.560194204467578,
+      "referenceSegmentChecks": 2314,
+      "candidateSegmentChecks": 505
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        17,
+        3,
+        5
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 16,
+      "length": 16,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 12,
+      "gridLength": 9.385640646055101,
+      "length": 10.297736232518115,
+      "referenceSegmentChecks": 303,
+      "candidateSegmentChecks": 143
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 682,
+      "gridLength": 22.242494895547487,
+      "length": 23.036118652561214,
+      "referenceSegmentChecks": 14691,
+      "candidateSegmentChecks": 2229
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 792,
+      "gridLength": 26.048382345852065,
+      "length": 26.84200610286579,
+      "referenceSegmentChecks": 16137,
+      "candidateSegmentChecks": 2404
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2577,
+      "gridLength": 48.03660744524287,
+      "length": 48.78301760675666,
+      "referenceSegmentChecks": 48546,
+      "candidateSegmentChecks": 6495
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 61,
+      "gridLength": 35.78564064605511,
+      "length": 36.53205080756887,
+      "referenceSegmentChecks": 1541,
+      "candidateSegmentChecks": 577
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 274,
+      "gridLength": 13.794112549695432,
+      "length": 14.80701157014462,
+      "referenceSegmentChecks": 5852,
+      "candidateSegmentChecks": 1029
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 615,
+      "gridLength": 24.662741699796964,
+      "length": 25.67564072024614,
+      "referenceSegmentChecks": 11901,
+      "candidateSegmentChecks": 1846
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 770,
+      "gridLength": 39.588225099390854,
+      "length": 40.55391052434008,
+      "referenceSegmentChecks": 14167,
+      "candidateSegmentChecks": 2523
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 522,
+      "gridLength": 40.05685424949237,
+      "length": 41.02253967444162,
+      "referenceSegmentChecks": 10569,
+      "candidateSegmentChecks": 2271
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 367,
+      "gridLength": 20.66274169979696,
+      "length": 21.557168890796863,
+      "referenceSegmentChecks": 6232,
+      "candidateSegmentChecks": 1073
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 103,
+      "gridLength": 30.12548339959392,
+      "length": 30.972696995093855,
+      "referenceSegmentChecks": 1788,
+      "candidateSegmentChecks": 515
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1316,
+      "gridLength": 39.25685424949237,
+      "length": 40.10406784499231,
+      "referenceSegmentChecks": 23410,
+      "candidateSegmentChecks": 3790
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 327,
+      "gridLength": 22.45685424949239,
+      "length": 23.304067844992336,
+      "referenceSegmentChecks": 5742,
+      "candidateSegmentChecks": 980
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 71,
+      "gridLength": 18.594112549695435,
+      "length": 19.441326145195383,
+      "referenceSegmentChecks": 1395,
+      "candidateSegmentChecks": 440
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        17,
+        3,
+        5
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 21,
+      "gridLength": 16.000000000000004,
+      "length": 16.799999999999997,
+      "referenceSegmentChecks": 497,
+      "candidateSegmentChecks": 210
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 682,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 14714,
+      "candidateSegmentChecks": 2252
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 792,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 16146,
+      "candidateSegmentChecks": 2413
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2577,
+      "gridLength": 48.03660744524287,
+      "length": 46.17110054420978,
+      "referenceSegmentChecks": 48602,
+      "candidateSegmentChecks": 6551
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 61,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 1558,
+      "candidateSegmentChecks": 594
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 274,
+      "gridLength": 13.794112549695432,
+      "length": 12.874727563349182,
+      "referenceSegmentChecks": 5862,
+      "candidateSegmentChecks": 1039
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 615,
+      "gridLength": 24.662741699796964,
+      "length": 23.979706322342352,
+      "referenceSegmentChecks": 11936,
+      "candidateSegmentChecks": 1881
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 770,
+      "gridLength": 39.588225099390854,
+      "length": 38.23466163166988,
+      "referenceSegmentChecks": 14221,
+      "candidateSegmentChecks": 2577
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -17,
+        3,
+        -3
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 522,
+      "gridLength": 40.05685424949237,
+      "length": 39.301946689736866,
+      "referenceSegmentChecks": 10612,
+      "candidateSegmentChecks": 2314
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 367,
+      "gridLength": 20.66274169979696,
+      "length": 20.46351418163414,
+      "referenceSegmentChecks": 6262,
+      "candidateSegmentChecks": 1103
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 103,
+      "gridLength": 30.12548339959392,
+      "length": 29.350649060446973,
+      "referenceSegmentChecks": 1829,
+      "candidateSegmentChecks": 556
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -9,
+        3,
+        4
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1316,
+      "gridLength": 39.25685424949237,
+      "length": 37.73765494647261,
+      "referenceSegmentChecks": 23469,
+      "candidateSegmentChecks": 3849
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 327,
+      "gridLength": 22.45685424949239,
+      "length": 21.90973746860176,
+      "referenceSegmentChecks": 5776,
+      "candidateSegmentChecks": 1014
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        3,
+        3,
+        -6
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 71,
+      "gridLength": 18.594112549695435,
+      "length": 17.560194204467578,
+      "referenceSegmentChecks": 1415,
+      "candidateSegmentChecks": 460
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        17,
+        3,
+        5
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 16,
+      "length": 16,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 314,
+      "gridLength": 24.925483399593883,
+      "length": 25.14909019734388,
+      "referenceSegmentChecks": 2240,
+      "candidateSegmentChecks": 578
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 632,
+      "gridLength": 24.319595949289308,
+      "length": 24.602438661763934,
+      "referenceSegmentChecks": 4626,
+      "candidateSegmentChecks": 1216
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 761,
+      "gridLength": 25.519595949289307,
+      "length": 25.71959594928933,
+      "referenceSegmentChecks": 5734,
+      "candidateSegmentChecks": 1312
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2793,
+      "gridLength": 51.8225396744415,
+      "length": 51.92253967444157,
+      "referenceSegmentChecks": 20458,
+      "candidateSegmentChecks": 4552
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 587,
+      "gridLength": 37.9597979746446,
+      "length": 38.183404772394645,
+      "referenceSegmentChecks": 4484,
+      "candidateSegmentChecks": 1036
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 240,
+      "gridLength": 14.456854249492386,
+      "length": 14.963303759716977,
+      "referenceSegmentChecks": 1778,
+      "candidateSegmentChecks": 502
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 868,
+      "gridLength": 30.67939392393396,
+      "length": 31.10300072168398,
+      "referenceSegmentChecks": 6342,
+      "candidateSegmentChecks": 1635
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3003,
+      "gridLength": 52.319595949289216,
+      "length": 52.643202747039304,
+      "referenceSegmentChecks": 21881,
+      "candidateSegmentChecks": 4438
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2382,
+      "gridLength": 50.99898987322324,
+      "length": 51.44620346872329,
+      "referenceSegmentChecks": 17471,
+      "candidateSegmentChecks": 4152
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 249,
+      "gridLength": 16.222539674441624,
+      "length": 16.705382386916238,
+      "referenceSegmentChecks": 1828,
+      "candidateSegmentChecks": 516
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3109,
+      "gridLength": 46.542135623730864,
+      "length": 46.92497833620555,
+      "referenceSegmentChecks": 22822,
+      "candidateSegmentChecks": 4785
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1089,
+      "gridLength": 36.54213562373089,
+      "length": 37.04858513395554,
+      "referenceSegmentChecks": 8088,
+      "candidateSegmentChecks": 2026
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1624,
+      "gridLength": 32.856854249492336,
+      "length": 33.15685424949235,
+      "referenceSegmentChecks": 11997,
+      "candidateSegmentChecks": 2699
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 338,
+      "gridLength": 20.319595949289326,
+      "length": 20.74320274703931,
+      "referenceSegmentChecks": 2583,
+      "candidateSegmentChecks": 651
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        19.5,
+        0.35,
+        3
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 164,
+      "gridLength": 16.26274169979696,
+      "length": 16.586348497546922,
+      "referenceSegmentChecks": 1257,
+      "candidateSegmentChecks": 308
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 314,
+      "gridLength": 24.925483399593883,
+      "length": 24.013209086492974,
+      "referenceSegmentChecks": 2295,
+      "candidateSegmentChecks": 633
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 632,
+      "gridLength": 24.319595949289308,
+      "length": 23.237842219347655,
+      "referenceSegmentChecks": 4661,
+      "candidateSegmentChecks": 1251
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 761,
+      "gridLength": 25.519595949289307,
+      "length": 24.147395040734196,
+      "referenceSegmentChecks": 5783,
+      "candidateSegmentChecks": 1361
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2793,
+      "gridLength": 51.8225396744415,
+      "length": 50.56793153239785,
+      "referenceSegmentChecks": 20602,
+      "candidateSegmentChecks": 4696
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 587,
+      "gridLength": 37.9597979746446,
+      "length": 37.50638616240247,
+      "referenceSegmentChecks": 4573,
+      "candidateSegmentChecks": 1125
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 240,
+      "gridLength": 14.456854249492386,
+      "length": 12.818618130598308,
+      "referenceSegmentChecks": 1791,
+      "candidateSegmentChecks": 515
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 868,
+      "gridLength": 30.67939392393396,
+      "length": 28.3876321970471,
+      "referenceSegmentChecks": 6429,
+      "candidateSegmentChecks": 1722
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3003,
+      "gridLength": 52.319595949289216,
+      "length": 50.55393043757491,
+      "referenceSegmentChecks": 22045,
+      "candidateSegmentChecks": 4602
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2382,
+      "gridLength": 50.99898987322324,
+      "length": 47.36218960845896,
+      "referenceSegmentChecks": 17731,
+      "candidateSegmentChecks": 4412
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 249,
+      "gridLength": 16.222539674441624,
+      "length": 15.41146729539722,
+      "referenceSegmentChecks": 1868,
+      "candidateSegmentChecks": 556
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3109,
+      "gridLength": 46.542135623730864,
+      "length": 43.7180309655438,
+      "referenceSegmentChecks": 23140,
+      "candidateSegmentChecks": 5103
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1089,
+      "gridLength": 36.54213562373089,
+      "length": 34.38602470680908,
+      "referenceSegmentChecks": 8256,
+      "candidateSegmentChecks": 2194
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1624,
+      "gridLength": 32.856854249492336,
+      "length": 31.57705679832785,
+      "referenceSegmentChecks": 12104,
+      "candidateSegmentChecks": 2806
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 338,
+      "gridLength": 20.319595949289326,
+      "length": 18.97455741141186,
+      "referenceSegmentChecks": 2623,
+      "candidateSegmentChecks": 691
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        19.5,
+        0.35,
+        3
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 15.572411502397438,
+      "length": 15.572411502397438,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 174,
+      "gridLength": 24.925483399593883,
+      "length": 25.149090197343877,
+      "referenceSegmentChecks": 1337,
+      "candidateSegmentChecks": 449
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 520,
+      "gridLength": 24.31959594928931,
+      "length": 24.60243866176394,
+      "referenceSegmentChecks": 3788,
+      "candidateSegmentChecks": 1029
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 602,
+      "gridLength": 25.519595949289307,
+      "length": 25.719595949289328,
+      "referenceSegmentChecks": 4580,
+      "candidateSegmentChecks": 1180
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2665,
+      "gridLength": 51.8225396744415,
+      "length": 51.92253967444157,
+      "referenceSegmentChecks": 19542,
+      "candidateSegmentChecks": 4618
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 298,
+      "gridLength": 37.9597979746446,
+      "length": 38.183404772394645,
+      "referenceSegmentChecks": 2329,
+      "candidateSegmentChecks": 714
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 213,
+      "gridLength": 14.456854249492386,
+      "length": 14.963303759716979,
+      "referenceSegmentChecks": 1586,
+      "candidateSegmentChecks": 458
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 626,
+      "gridLength": 30.67939392393396,
+      "length": 31.10300072168397,
+      "referenceSegmentChecks": 4593,
+      "candidateSegmentChecks": 1206
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2861,
+      "gridLength": 52.31959594928922,
+      "length": 52.6432027470393,
+      "referenceSegmentChecks": 20891,
+      "candidateSegmentChecks": 5080
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1718,
+      "gridLength": 50.998989873223245,
+      "length": 51.44620346872328,
+      "referenceSegmentChecks": 12636,
+      "candidateSegmentChecks": 3299
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 222,
+      "gridLength": 16.222539674441627,
+      "length": 16.705382386916234,
+      "referenceSegmentChecks": 1639,
+      "candidateSegmentChecks": 463
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2905,
+      "gridLength": 46.542135623730864,
+      "length": 46.924978336205555,
+      "referenceSegmentChecks": 21344,
+      "candidateSegmentChecks": 5042
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 666,
+      "gridLength": 36.54213562373091,
+      "length": 37.04858513395554,
+      "referenceSegmentChecks": 4922,
+      "candidateSegmentChecks": 1364
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1510,
+      "gridLength": 32.856854249492336,
+      "length": 33.15685424949235,
+      "referenceSegmentChecks": 11153,
+      "candidateSegmentChecks": 2607
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 220,
+      "gridLength": 20.319595949289326,
+      "length": 20.743202747039312,
+      "referenceSegmentChecks": 1672,
+      "candidateSegmentChecks": 516
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        19.5,
+        0.35,
+        3
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 122,
+      "gridLength": 16.262741699796962,
+      "length": 16.586348497546922,
+      "referenceSegmentChecks": 924,
+      "candidateSegmentChecks": 296
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 174,
+      "gridLength": 24.925483399593883,
+      "length": 23.98445785547368,
+      "referenceSegmentChecks": 1393,
+      "candidateSegmentChecks": 505
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 520,
+      "gridLength": 24.31959594928931,
+      "length": 23.237842219347655,
+      "referenceSegmentChecks": 3823,
+      "candidateSegmentChecks": 1064
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 602,
+      "gridLength": 25.519595949289307,
+      "length": 24.092863677506195,
+      "referenceSegmentChecks": 4631,
+      "candidateSegmentChecks": 1231
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2665,
+      "gridLength": 51.8225396744415,
+      "length": 50.62960618912149,
+      "referenceSegmentChecks": 19683,
+      "candidateSegmentChecks": 4759
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -19,
+        0.35,
+        -13
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 298,
+      "gridLength": 37.9597979746446,
+      "length": 37.78095428128082,
+      "referenceSegmentChecks": 2414,
+      "candidateSegmentChecks": 799
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        -8,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 213,
+      "gridLength": 14.456854249492386,
+      "length": 13.062937540463684,
+      "referenceSegmentChecks": 1599,
+      "candidateSegmentChecks": 471
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 626,
+      "gridLength": 30.67939392393396,
+      "length": 28.226795530017217,
+      "referenceSegmentChecks": 4680,
+      "candidateSegmentChecks": 1293
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2861,
+      "gridLength": 52.31959594928922,
+      "length": 50.55393043757491,
+      "referenceSegmentChecks": 21055,
+      "candidateSegmentChecks": 5244
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        10.5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1718,
+      "gridLength": 50.998989873223245,
+      "length": 47.989875847322864,
+      "referenceSegmentChecks": 12842,
+      "candidateSegmentChecks": 3505
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        2,
+        0.35,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 222,
+      "gridLength": 16.222539674441627,
+      "length": 15.41146729539722,
+      "referenceSegmentChecks": 1679,
+      "candidateSegmentChecks": 503
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2905,
+      "gridLength": 46.542135623730864,
+      "length": 43.7180309655438,
+      "referenceSegmentChecks": 21662,
+      "candidateSegmentChecks": 5360
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        -8,
+        0.35,
+        4
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 666,
+      "gridLength": 36.54213562373091,
+      "length": 34.67792355058812,
+      "referenceSegmentChecks": 5036,
+      "candidateSegmentChecks": 1478
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        19.5,
+        0.35,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1510,
+      "gridLength": 32.856854249492336,
+      "length": 31.57705679832785,
+      "referenceSegmentChecks": 11260,
+      "candidateSegmentChecks": 2714
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        2,
+        0.35,
+        -5
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 220,
+      "gridLength": 20.319595949289326,
+      "length": 18.97455741141186,
+      "referenceSegmentChecks": 1712,
+      "candidateSegmentChecks": 556
+    },
+    {
+      "kind": "factory",
+      "device": "robot",
+      "start": [
+        19.5,
+        0.35,
+        3
+      ],
+      "goal": [
+        18,
+        0.35,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 15.572411502397438,
+      "length": 15.572411502397438,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -18,
+        3,
+        10.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 457,
+      "gridLength": 26.92820323027552,
+      "length": 27.774613391789284,
+      "referenceSegmentChecks": 8178,
+      "candidateSegmentChecks": 1240
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 593,
+      "gridLength": 23.219080471675042,
+      "length": 23.965490633188818,
+      "referenceSegmentChecks": 11819,
+      "candidateSegmentChecks": 1966
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1486,
+      "gridLength": 26.71112404564902,
+      "length": 27.50474780266274,
+      "referenceSegmentChecks": 29971,
+      "candidateSegmentChecks": 3410
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3335,
+      "gridLength": 46.80730557106586,
+      "length": 47.514270860126054,
+      "referenceSegmentChecks": 65876,
+      "candidateSegmentChecks": 7657
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 428,
+      "gridLength": 38.048382345852055,
+      "length": 38.80710306992759,
+      "referenceSegmentChecks": 9039,
+      "candidateSegmentChecks": 1487
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 429,
+      "gridLength": 15.725483399593907,
+      "length": 16.6254833995939,
+      "referenceSegmentChecks": 8584,
+      "candidateSegmentChecks": 1416
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1148,
+      "gridLength": 29.24449618259603,
+      "length": 30.19170977809598,
+      "referenceSegmentChecks": 21902,
+      "candidateSegmentChecks": 3553
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1376,
+      "gridLength": 40.91370849898476,
+      "length": 41.774263626531166,
+      "referenceSegmentChecks": 28869,
+      "candidateSegmentChecks": 3374
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2676,
+      "gridLength": 47.135373423995524,
+      "length": 48.047683986557296,
+      "referenceSegmentChecks": 53033,
+      "candidateSegmentChecks": 7519
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 416,
+      "gridLength": 16.953618941196485,
+      "length": 17.800832536696443,
+      "referenceSegmentChecks": 7380,
+      "candidateSegmentChecks": 1337
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 439,
+      "gridLength": 30.379753195750546,
+      "length": 31.140308323296928,
+      "referenceSegmentChecks": 8679,
+      "candidateSegmentChecks": 1220
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1491,
+      "gridLength": 34.844496182596025,
+      "length": 35.65680674515779,
+      "referenceSegmentChecks": 28903,
+      "candidateSegmentChecks": 4133
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 607,
+      "gridLength": 22.788225099390864,
+      "length": 23.595993822437208,
+      "referenceSegmentChecks": 11886,
+      "candidateSegmentChecks": 1821
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 592,
+      "gridLength": 20.856854249492386,
+      "length": 21.7163784075541,
+      "referenceSegmentChecks": 12406,
+      "candidateSegmentChecks": 1728
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        19.5,
+        3,
+        3
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 101,
+      "gridLength": 15.862741699796954,
+      "length": 16.635607389905115,
+      "referenceSegmentChecks": 2514,
+      "candidateSegmentChecks": 491
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -18,
+        3,
+        10.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 457,
+      "gridLength": 26.92820323027552,
+      "length": 25.56972796818026,
+      "referenceSegmentChecks": 8209,
+      "candidateSegmentChecks": 1271
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 593,
+      "gridLength": 23.219080471675042,
+      "length": 21.71332792162776,
+      "referenceSegmentChecks": 11845,
+      "candidateSegmentChecks": 1992
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1486,
+      "gridLength": 26.71112404564902,
+      "length": 25.553953960940913,
+      "referenceSegmentChecks": 30005,
+      "candidateSegmentChecks": 3444
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 3335,
+      "gridLength": 46.80730557106586,
+      "length": 43.42228361156551,
+      "referenceSegmentChecks": 65960,
+      "candidateSegmentChecks": 7741
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 428,
+      "gridLength": 38.048382345852055,
+      "length": 37.23858091271825,
+      "referenceSegmentChecks": 9079,
+      "candidateSegmentChecks": 1527
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 429,
+      "gridLength": 15.725483399593907,
+      "length": 13.908766709670447,
+      "referenceSegmentChecks": 8594,
+      "candidateSegmentChecks": 1426
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1148,
+      "gridLength": 29.24449618259603,
+      "length": 26.901192039128325,
+      "referenceSegmentChecks": 21930,
+      "candidateSegmentChecks": 3581
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1376,
+      "gridLength": 40.91370849898476,
+      "length": 39.25502719288361,
+      "referenceSegmentChecks": 28924,
+      "candidateSegmentChecks": 3429
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 2676,
+      "gridLength": 47.135373423995524,
+      "length": 44.42409661232842,
+      "referenceSegmentChecks": 53091,
+      "candidateSegmentChecks": 7577
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 416,
+      "gridLength": 16.953618941196485,
+      "length": 16.072308781584645,
+      "referenceSegmentChecks": 7400,
+      "candidateSegmentChecks": 1357
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 439,
+      "gridLength": 30.379753195750546,
+      "length": 29.321142023121354,
+      "referenceSegmentChecks": 8720,
+      "candidateSegmentChecks": 1261
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1491,
+      "gridLength": 34.844496182596025,
+      "length": 32.47716232954926,
+      "referenceSegmentChecks": 28944,
+      "candidateSegmentChecks": 4174
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 607,
+      "gridLength": 22.788225099390864,
+      "length": 21.72333812819835,
+      "referenceSegmentChecks": 11922,
+      "candidateSegmentChecks": 1857
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 592,
+      "gridLength": 20.856854249492386,
+      "length": 19.531508814391913,
+      "referenceSegmentChecks": 12428,
+      "candidateSegmentChecks": 1750
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        19.5,
+        3,
+        3
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 15.572411502397438,
+      "length": 15.572411502397438,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -18,
+        3,
+        10.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 208,
+      "gridLength": 26.92820323027552,
+      "length": 27.774613391789284,
+      "referenceSegmentChecks": 4155,
+      "candidateSegmentChecks": 816
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 240,
+      "gridLength": 23.219080471675042,
+      "length": 23.965490633188814,
+      "referenceSegmentChecks": 4952,
+      "candidateSegmentChecks": 1046
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1152,
+      "gridLength": 26.71112404564902,
+      "length": 27.50474780266274,
+      "referenceSegmentChecks": 23570,
+      "candidateSegmentChecks": 3550
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1323,
+      "gridLength": 46.807305571065875,
+      "length": 47.514270860126075,
+      "referenceSegmentChecks": 27664,
+      "candidateSegmentChecks": 5010
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 158,
+      "gridLength": 38.04838234585205,
+      "length": 38.80710306992759,
+      "referenceSegmentChecks": 3700,
+      "candidateSegmentChecks": 1004
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 319,
+      "gridLength": 15.725483399593909,
+      "length": 16.6254833995939,
+      "referenceSegmentChecks": 6416,
+      "candidateSegmentChecks": 1238
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 748,
+      "gridLength": 29.244496182596034,
+      "length": 30.191709778095976,
+      "referenceSegmentChecks": 14462,
+      "candidateSegmentChecks": 2570
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 109,
+      "gridLength": 40.91370849898476,
+      "length": 41.77426362653115,
+      "referenceSegmentChecks": 2158,
+      "candidateSegmentChecks": 764
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 806,
+      "gridLength": 47.135373423995524,
+      "length": 48.047683986557296,
+      "referenceSegmentChecks": 16339,
+      "candidateSegmentChecks": 3624
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 291,
+      "gridLength": 16.953618941196485,
+      "length": 17.800832536696443,
+      "referenceSegmentChecks": 5141,
+      "candidateSegmentChecks": 990
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 163,
+      "gridLength": 30.379753195750546,
+      "length": 31.14030832329692,
+      "referenceSegmentChecks": 3462,
+      "candidateSegmentChecks": 873
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 457,
+      "gridLength": 34.844496182596025,
+      "length": 35.65680674515779,
+      "referenceSegmentChecks": 8787,
+      "candidateSegmentChecks": 2054
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 80,
+      "gridLength": 22.788225099390864,
+      "length": 23.595993822437208,
+      "referenceSegmentChecks": 1501,
+      "candidateSegmentChecks": 419
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 103,
+      "gridLength": 20.856854249492383,
+      "length": 21.716378407554103,
+      "referenceSegmentChecks": 2012,
+      "candidateSegmentChecks": 653
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        19.5,
+        3,
+        3
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": false,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 53,
+      "gridLength": 15.862741699796954,
+      "length": 16.63560738990511,
+      "referenceSegmentChecks": 1377,
+      "candidateSegmentChecks": 497
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -18,
+        3,
+        10.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 208,
+      "gridLength": 26.92820323027552,
+      "length": 25.56972796818026,
+      "referenceSegmentChecks": 4186,
+      "candidateSegmentChecks": 847
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 240,
+      "gridLength": 23.219080471675042,
+      "length": 21.71332792162776,
+      "referenceSegmentChecks": 4978,
+      "candidateSegmentChecks": 1072
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1152,
+      "gridLength": 26.71112404564902,
+      "length": 25.419062944679656,
+      "referenceSegmentChecks": 23605,
+      "candidateSegmentChecks": 3585
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 1323,
+      "gridLength": 46.807305571065875,
+      "length": 42.70231319719427,
+      "referenceSegmentChecks": 27701,
+      "candidateSegmentChecks": 5047
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -19,
+        2,
+        -13
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 158,
+      "gridLength": 38.04838234585205,
+      "length": 37.23858091271825,
+      "referenceSegmentChecks": 3740,
+      "candidateSegmentChecks": 1044
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        -8,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 319,
+      "gridLength": 15.725483399593909,
+      "length": 13.908766709670447,
+      "referenceSegmentChecks": 6426,
+      "candidateSegmentChecks": 1248
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 748,
+      "gridLength": 29.244496182596034,
+      "length": 26.92038301981614,
+      "referenceSegmentChecks": 14487,
+      "candidateSegmentChecks": 2595
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 109,
+      "gridLength": 40.91370849898476,
+      "length": 39.39430090340376,
+      "referenceSegmentChecks": 2212,
+      "candidateSegmentChecks": 818
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -18,
+        3,
+        10.5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 806,
+      "gridLength": 47.135373423995524,
+      "length": 44.25470545451442,
+      "referenceSegmentChecks": 16403,
+      "candidateSegmentChecks": 3688
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        2,
+        3,
+        -5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 291,
+      "gridLength": 16.953618941196485,
+      "length": 15.957461083964075,
+      "referenceSegmentChecks": 5161,
+      "candidateSegmentChecks": 1010
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 163,
+      "gridLength": 30.379753195750546,
+      "length": 29.091622109905195,
+      "referenceSegmentChecks": 3506,
+      "candidateSegmentChecks": 917
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        -8,
+        3,
+        4
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 457,
+      "gridLength": 34.844496182596025,
+      "length": 32.55325550958354,
+      "referenceSegmentChecks": 8835,
+      "candidateSegmentChecks": 2102
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        19.5,
+        3,
+        3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 80,
+      "gridLength": 22.788225099390864,
+      "length": 21.72333812819835,
+      "referenceSegmentChecks": 1537,
+      "candidateSegmentChecks": 455
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        2,
+        3,
+        -5
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 103,
+      "gridLength": 20.856854249492383,
+      "length": 19.531508814391913,
+      "referenceSegmentChecks": 2034,
+      "candidateSegmentChecks": 675
+    },
+    {
+      "kind": "factory",
+      "device": "drone",
+      "start": [
+        19.5,
+        3,
+        3
+      ],
+      "goal": [
+        18,
+        3,
+        -12.5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": false
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 15.572411502397438,
+      "length": 15.572411502397438,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 523,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 4102,
+      "candidateSegmentChecks": 1160
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 715,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 5402,
+      "candidateSegmentChecks": 1272
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 2188,
+      "gridLength": 46.21076477383239,
+      "length": 43.72637698520939,
+      "referenceSegmentChecks": 16151,
+      "candidateSegmentChecks": 4004
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 899,
+      "gridLength": 36.45685424949232,
+      "length": 35.39708629055545,
+      "referenceSegmentChecks": 6718,
+      "candidateSegmentChecks": 1467
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 413,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 3237,
+      "candidateSegmentChecks": 918
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 586,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 4463,
+      "candidateSegmentChecks": 1232
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 1882,
+      "gridLength": 46.210764773832395,
+      "length": 43.90339776592819,
+      "referenceSegmentChecks": 13966,
+      "candidateSegmentChecks": 3636
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 422,
+      "gridLength": 36.456854249492324,
+      "length": 35.39629533151415,
+      "referenceSegmentChecks": 3349,
+      "candidateSegmentChecks": 1022
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 903,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 19024,
+      "candidateSegmentChecks": 2504
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 1016,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 20226,
+      "candidateSegmentChecks": 2292
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 3139,
+      "gridLength": 48.5052365953444,
+      "length": 46.54773289949289,
+      "referenceSegmentChecks": 59107,
+      "candidateSegmentChecks": 7282
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 150,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 3646,
+      "candidateSegmentChecks": 780
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 682,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 14714,
+      "candidateSegmentChecks": 2252
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 792,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 16146,
+      "candidateSegmentChecks": 2413
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 2687,
+      "gridLength": 48.5052365953444,
+      "length": 45.935782609687784,
+      "referenceSegmentChecks": 50634,
+      "candidateSegmentChecks": 6750
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 0
+      },
+      "ok": true,
+      "expanded": 61,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 1558,
+      "candidateSegmentChecks": 594
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 523,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 4102,
+      "candidateSegmentChecks": 1160
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 715,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 5402,
+      "candidateSegmentChecks": 1272
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 2196,
+      "gridLength": 46.21076477383239,
+      "length": 44.37078808951748,
+      "referenceSegmentChecks": 16181,
+      "candidateSegmentChecks": 3946
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 899,
+      "gridLength": 36.45685424949232,
+      "length": 35.39708629055545,
+      "referenceSegmentChecks": 6718,
+      "candidateSegmentChecks": 1467
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 413,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 3237,
+      "candidateSegmentChecks": 918
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 586,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 4463,
+      "candidateSegmentChecks": 1232
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 1898,
+      "gridLength": 46.210764773832395,
+      "length": 44.497447272347166,
+      "referenceSegmentChecks": 14059,
+      "candidateSegmentChecks": 3633
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 422,
+      "gridLength": 36.456854249492324,
+      "length": 35.39629533151415,
+      "referenceSegmentChecks": 3349,
+      "candidateSegmentChecks": 1022
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 903,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 19024,
+      "candidateSegmentChecks": 2504
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 1016,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 20226,
+      "candidateSegmentChecks": 2292
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 3156,
+      "gridLength": 48.54514703755612,
+      "length": 46.26443263143456,
+      "referenceSegmentChecks": 59372,
+      "candidateSegmentChecks": 7226
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 150,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 3646,
+      "candidateSegmentChecks": 780
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 682,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 14714,
+      "candidateSegmentChecks": 2252
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 792,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 16146,
+      "candidateSegmentChecks": 2413
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 2743,
+      "gridLength": 48.54514703755613,
+      "length": 46.355315938870696,
+      "referenceSegmentChecks": 51596,
+      "candidateSegmentChecks": 6952
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 5
+      },
+      "ok": true,
+      "expanded": 61,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 1558,
+      "candidateSegmentChecks": 594
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 523,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 4102,
+      "candidateSegmentChecks": 1160
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 715,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 5402,
+      "candidateSegmentChecks": 1272
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 2176,
+      "gridLength": 46.21076477383239,
+      "length": 43.73659425324451,
+      "referenceSegmentChecks": 16062,
+      "candidateSegmentChecks": 3979
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 899,
+      "gridLength": 36.45685424949232,
+      "length": 35.39708629055545,
+      "referenceSegmentChecks": 6718,
+      "candidateSegmentChecks": 1467
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -17,
+        0.35,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.055385138137417,
+      "length": 9.055385138137417,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        -9,
+        0.35,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 413,
+      "gridLength": 20.816652224137037,
+      "length": 19.384064017819483,
+      "referenceSegmentChecks": 3237,
+      "candidateSegmentChecks": 918
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        3,
+        0.35,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 586,
+      "gridLength": 24.92548339959388,
+      "length": 23.879793637676556,
+      "referenceSegmentChecks": 4463,
+      "candidateSegmentChecks": 1232
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 1863,
+      "gridLength": 46.210764773832395,
+      "length": 43.90339776592819,
+      "referenceSegmentChecks": 13833,
+      "candidateSegmentChecks": 3623
+    },
+    {
+      "kind": "warehouse",
+      "device": "robot",
+      "start": [
+        -18,
+        0.35,
+        -12
+      ],
+      "goal": [
+        17,
+        0.35,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 422,
+      "gridLength": 36.456854249492324,
+      "length": 35.39629533151415,
+      "referenceSegmentChecks": 3349,
+      "candidateSegmentChecks": 1022
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 903,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 19024,
+      "candidateSegmentChecks": 2504
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 1016,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 20226,
+      "candidateSegmentChecks": 2292
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 3136,
+      "gridLength": 48.5052365953444,
+      "length": 46.54773289949289,
+      "referenceSegmentChecks": 59056,
+      "candidateSegmentChecks": 7276
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "euclidean",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 150,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 3646,
+      "candidateSegmentChecks": 780
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -17,
+        3,
+        -3
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 0,
+      "gridLength": 9.1104335791443,
+      "length": 9.1104335791443,
+      "referenceSegmentChecks": 3,
+      "candidateSegmentChecks": 3
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        -9,
+        3,
+        4
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 682,
+      "gridLength": 22.242494895547487,
+      "length": 20.980923290510603,
+      "referenceSegmentChecks": 14714,
+      "candidateSegmentChecks": 2252
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        3,
+        3,
+        -6
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 792,
+      "gridLength": 26.048382345852065,
+      "length": 24.56225785584089,
+      "referenceSegmentChecks": 16146,
+      "candidateSegmentChecks": 2413
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        5
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 2686,
+      "gridLength": 48.5052365953444,
+      "length": 45.935782609687784,
+      "referenceSegmentChecks": 50603,
+      "candidateSegmentChecks": 6729
+    },
+    {
+      "kind": "warehouse",
+      "device": "drone",
+      "start": [
+        -18,
+        2,
+        -12
+      ],
+      "goal": [
+        17,
+        3,
+        -11
+      ],
+      "options": {
+        "heuristic": "grid",
+        "shortcut": true,
+        "dynamic": true,
+        "time": 20
+      },
+      "ok": true,
+      "expanded": 61,
+      "gridLength": 35.78564064605511,
+      "length": 35.03531622846023,
+      "referenceSegmentChecks": 1558,
+      "candidateSegmentChecks": 594
+    }
+  ]
+}

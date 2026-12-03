@@ -1,0 +1,261 @@
+{
+  "schema": "relverify3d.shift-capacity-check.v1",
+  "algorithmSHA256": "31e38b4d091d9cbca6bdf612389665025de89b9f0b6d78e55b84e51dff5212f0",
+  "method": "Three synthetic catalog jobs executed by the normal server worker. Independently accumulated complete batches at nominal and stressed times. Shift demand, return times and example stopwatch readings are hypothetical pilot inputs. No physical-site throughput is measured.",
+  "rows": [
+    {
+      "taskId": "wh-crossdock-merge",
+      "conditions": {
+        "geometryHash": "0402edc19a31f99cd45363ff798d894193c7abecab95d00d47e3cc017a1632a5",
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244"
+      },
+      "completedStations": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "shift": {
+        "schema": "relverify3d.shift-capacity.v1",
+        "status": "sensitive",
+        "reason": "名义估算达到目标，耗时上浮后出现缺口。",
+        "runId": "wh-crossdock-merge",
+        "inputs": {
+          "mode": "repeat",
+          "shiftMinutes": 480,
+          "reserveMinutes": 45,
+          "unitsPerOrder": 4,
+          "targetUnits": 680,
+          "delayPercent": 20,
+          "resetSeconds": 45
+        },
+        "availableSeconds": 26100,
+        "orderSeconds": 107.9,
+        "requiredOrders": 170,
+        "returnDistance_m": 38.828114785346756,
+        "minimumResetSeconds": 32.3567623211223,
+        "minimumOrderSeconds": 79.36050663136764,
+        "targetPace": {
+          "maxResetSeconds": 45.899408,
+          "maxOrderSeconds": 108.794117
+        },
+        "nominal": {
+          "orders": 170,
+          "units": 680,
+          "usedSeconds": 25948,
+          "spareSeconds": 152,
+          "targetSlackSeconds": 152
+        },
+        "conservative": {
+          "orders": 142,
+          "units": 568,
+          "usedSeconds": 26000.16,
+          "spareSeconds": 99.84,
+          "targetSlackSeconds": -5037.5999999999985
+        },
+        "bottleneck": {
+          "kind": "execution",
+          "label": "行驶及其余执行",
+          "secondsPerOrder": 86.94999999999986
+        }
+      },
+      "exampleOnly": {
+        "samples": [
+          {
+            "orderSeconds": 125,
+            "resetSeconds": 50
+          },
+          {
+            "orderSeconds": 119,
+            "resetSeconds": 55
+          }
+        ],
+        "interpretation": {
+          "count": 2,
+          "minOrderSeconds": 119,
+          "maxOrderSeconds": 125,
+          "maxResetSeconds": 55,
+          "minDeviationPercent": 10.287303058387387,
+          "maxDeviationPercent": 15.848007414272459,
+          "slowCase": {
+            "orders": 145,
+            "units": 580,
+            "usedSeconds": 26045,
+            "spareSeconds": 55,
+            "targetSlackSeconds": -4445
+          },
+          "status": "observed"
+        }
+      }
+    },
+    {
+      "taskId": "wh-quarantine-detour",
+      "conditions": {
+        "geometryHash": "f95e20f6dd8d04323a2ed6b10b9a7b9ddbd6e3a29a67f1494d06470ad40af108",
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244"
+      },
+      "completedStations": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "shift": {
+        "schema": "relverify3d.shift-capacity.v1",
+        "status": "sensitive",
+        "reason": "名义估算达到目标，耗时上浮后出现缺口。",
+        "runId": "wh-quarantine-detour",
+        "inputs": {
+          "mode": "repeat",
+          "shiftMinutes": 480,
+          "reserveMinutes": 45,
+          "unitsPerOrder": 4,
+          "targetUnits": 680,
+          "delayPercent": 20,
+          "resetSeconds": 45
+        },
+        "availableSeconds": 26100,
+        "orderSeconds": 87.65,
+        "requiredOrders": 170,
+        "returnDistance_m": 9.062732044283374,
+        "minimumResetSeconds": 7.552276703569478,
+        "minimumOrderSeconds": 69.60654386916832,
+        "targetPace": {
+          "maxResetSeconds": 66.26923,
+          "maxOrderSeconds": 108.794117
+        },
+        "nominal": {
+          "orders": 197,
+          "units": 788,
+          "usedSeconds": 26087.05,
+          "spareSeconds": 12.95,
+          "targetSlackSeconds": 3594.5
+        },
+        "conservative": {
+          "orders": 164,
+          "units": 656,
+          "usedSeconds": 26051.52,
+          "spareSeconds": 48.48,
+          "targetSlackSeconds": -906.6000000000022
+        },
+        "bottleneck": {
+          "kind": "execution",
+          "label": "行驶及其余执行",
+          "secondsPerOrder": 71.89999999999992
+        }
+      },
+      "exampleOnly": {
+        "samples": [
+          {
+            "orderSeconds": 101,
+            "resetSeconds": 50
+          },
+          {
+            "orderSeconds": 97,
+            "resetSeconds": 55
+          }
+        ],
+        "interpretation": {
+          "count": 2,
+          "minOrderSeconds": 97,
+          "maxOrderSeconds": 101,
+          "maxResetSeconds": 55,
+          "minDeviationPercent": 10.667427267541353,
+          "maxDeviationPercent": 15.231032515687382,
+          "slowCase": {
+            "orders": 167,
+            "units": 668,
+            "usedSeconds": 25997,
+            "spareSeconds": 103,
+            "targetSlackSeconds": -365
+          },
+          "status": "observed"
+        }
+      }
+    },
+    {
+      "taskId": "mf-kit-join",
+      "conditions": {
+        "geometryHash": "3f90087b0791896beddf3b792783d2deda845a315650315bb45c44f6e17977bf",
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244"
+      },
+      "completedStations": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "shift": {
+        "schema": "relverify3d.shift-capacity.v1",
+        "status": "sensitive",
+        "reason": "名义估算达到目标，耗时上浮后出现缺口。",
+        "runId": "mf-kit-join",
+        "inputs": {
+          "mode": "repeat",
+          "shiftMinutes": 480,
+          "reserveMinutes": 45,
+          "unitsPerOrder": 4,
+          "targetUnits": 680,
+          "delayPercent": 20,
+          "resetSeconds": 45
+        },
+        "availableSeconds": 26100,
+        "orderSeconds": 100.05000000000001,
+        "requiredOrders": 170,
+        "returnDistance_m": 36.93913465582657,
+        "minimumResetSeconds": 30.78261221318881,
+        "minimumOrderSeconds": 80.41503422281605,
+        "targetPace": {
+          "maxResetSeconds": 53.795857,
+          "maxOrderSeconds": 108.794117
+        },
+        "nominal": {
+          "orders": 180,
+          "units": 720,
+          "usedSeconds": 26064,
+          "spareSeconds": 36,
+          "targetSlackSeconds": 1486.5
+        },
+        "conservative": {
+          "orders": 150,
+          "units": 600,
+          "usedSeconds": 26055,
+          "spareSeconds": 45,
+          "targetSlackSeconds": -3436.2000000000007
+        },
+        "bottleneck": {
+          "kind": "execution",
+          "label": "行驶及其余执行",
+          "secondsPerOrder": 78.49999999999987
+        }
+      },
+      "exampleOnly": {
+        "samples": [
+          {
+            "orderSeconds": 116,
+            "resetSeconds": 50
+          },
+          {
+            "orderSeconds": 111,
+            "resetSeconds": 55
+          }
+        ],
+        "interpretation": {
+          "count": 2,
+          "minOrderSeconds": 111,
+          "maxOrderSeconds": 116,
+          "maxResetSeconds": 55,
+          "minDeviationPercent": 10.944527736131926,
+          "maxDeviationPercent": 15.942028985507228,
+          "slowCase": {
+            "orders": 152,
+            "units": 608,
+            "usedSeconds": 25937,
+            "spareSeconds": 163,
+            "targetSlackSeconds": -2915
+          },
+          "status": "observed"
+        }
+      }
+    }
+  ]
+}

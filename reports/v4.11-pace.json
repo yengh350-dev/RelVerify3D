@@ -1,0 +1,1387 @@
+{
+  "schema": "relverify3d.pace-catalog-check.v1",
+  "protocol": "Synthetic catalog. Each rehearsal candidate is independently rerun through the ordinary job worker. Wall-clock performance excluded. Ranking is limited to sampled speeds.",
+  "orders": 28,
+  "candidates": 84,
+  "allMatched": true,
+  "checkedRawReplayFrames": 34051,
+  "excluded": 2,
+  "results": [
+    {
+      "task": "wh-crossdock-merge",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "0402edc19a31f99cd45363ff798d894193c7abecab95d00d47e3cc017a1632a5",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 122.3,
+          "minimum_m": 0.14092033737020565,
+          "overlaps": 0,
+          "trajectoryFrames": 613,
+          "replaySHA256": "b4af54092b46daa9900ef51def2926dd6281591e2a159980fae321399e91cd85"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 107.9,
+          "minimum_m": 0.14198788702699877,
+          "overlaps": 0,
+          "trajectoryFrames": 541,
+          "replaySHA256": "9f5d7c41f18f816e8d6b8b8409f2a921d0712c6ba9b1fd3e44827f9d2831fdf1"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 100.1,
+          "minimum_m": 0.1420254484249422,
+          "overlaps": 0,
+          "trajectoryFrames": 502,
+          "replaySHA256": "77d31b7be8328c46d93df0d3b94659e984cfd412a70d13bb4e39562b48f7c801"
+        }
+      ]
+    },
+    {
+      "task": "wh-crossdock-divert",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "6cfddcb1401e1b3a82e358a8104a6e19b94b54f71925c74115d5af73d7dc3d31",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "incomplete",
+          "terminal": "timeout",
+          "completed": 3,
+          "time_s": 360,
+          "minimum_m": 0.12012790204137985,
+          "overlaps": 0,
+          "trajectoryFrames": 1801,
+          "replaySHA256": "227a2eaf3fcb29fe9260ff124ea395fbe3d52c4e6e58c9fc97c3e00125274571"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 78.25,
+          "minimum_m": 0.1461524593897126,
+          "overlaps": 0,
+          "trajectoryFrames": 393,
+          "replaySHA256": "6b6c2f4b8e248e7631a41dc3034c45de0caa9fd1a8c8abbea736b3902f6a8bc3"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 74.6,
+          "minimum_m": 0.14734324106980767,
+          "overlaps": 0,
+          "trajectoryFrames": 374,
+          "replaySHA256": "6706c631cf28e4f485cfa92cdddb9c02fbd5ba343e8f067a307058a3ee09f2c0"
+        }
+      ]
+    },
+    {
+      "task": "wh-crossdock-flight",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "4afcf020e36131cf59ac580428bf2a8033a8301556b60c7f781bff72b5d08079",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 26.7,
+          "minimum_m": 0.15317560259996954,
+          "overlaps": 0,
+          "trajectoryFrames": 135,
+          "replaySHA256": "818bef2942db491eabf01be0727076c508f05d1852383d2762f940f906f7ada5"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 24.1,
+          "minimum_m": 0.15286039094411208,
+          "overlaps": 0,
+          "trajectoryFrames": 122,
+          "replaySHA256": "ddc88c26fb2348faf0aab54de1ea60894ab6d4e6b12a6f6bfae5b5505f2acd21"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 23.1,
+          "minimum_m": 0.15286039094411208,
+          "overlaps": 0,
+          "trajectoryFrames": 117,
+          "replaySHA256": "63ead8da67714dad4ce858f5fd01892526b574fe38b48f02e8c95c03d266dec7"
+        }
+      ]
+    },
+    {
+      "task": "wh-returns-grade",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "211658e3e3bc6200e9dee45c8b27ec7e2e6ba7fb45f466a9a82408e9a2344c98",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 100.55,
+          "minimum_m": 0.13330669628805236,
+          "overlaps": 0,
+          "trajectoryFrames": 504,
+          "replaySHA256": "c6a9f2b682efd192c7267ae3ba4b24359fcc84a58221d9490257df5f2fd3c809"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 88.9,
+          "minimum_m": 0.13288580780142067,
+          "overlaps": 0,
+          "trajectoryFrames": 446,
+          "replaySHA256": "5273f0d0e0803251bd970b11b49bfac51cc24fc9ed514a15a211185a57651480"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 82.7,
+          "minimum_m": 0.1325675105901547,
+          "overlaps": 0,
+          "trajectoryFrames": 415,
+          "replaySHA256": "3c3dd9d8a69149e36d4b7f4a3a53fa03572cbeda5583ee7e127a8544f161815e"
+        }
+      ]
+    },
+    {
+      "task": "wh-quarantine-detour",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "f95e20f6dd8d04323a2ed6b10b9a7b9ddbd6e3a29a67f1494d06470ad40af108",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 104.1,
+          "minimum_m": 0.23352969307164878,
+          "overlaps": 0,
+          "trajectoryFrames": 522,
+          "replaySHA256": "551f3af36c27853042e490559eb04dfe2bd24339f2808e5ea5c94419c24da144"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 87.65,
+          "minimum_m": 0.2341241379620655,
+          "overlaps": 0,
+          "trajectoryFrames": 440,
+          "replaySHA256": "41fc974b6f430afbb33e4050d9d51ec23c1fc5df7fc1beb342de611ce6ad2604"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 78.8,
+          "minimum_m": 0.2346998264829377,
+          "overlaps": 0,
+          "trajectoryFrames": 395,
+          "replaySHA256": "254d3a48f12550643679118feab7041567248e61a2b84727159b952c36334257"
+        }
+      ]
+    },
+    {
+      "task": "wh-rack-cycle",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "610f04f8a7cc814bca6b8a2e29a74feff5eecb4e69d9d489e568469ad253cf62",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 100.15,
+          "minimum_m": 0.2466814484464614,
+          "overlaps": 0,
+          "trajectoryFrames": 502,
+          "replaySHA256": "d227513b82e2bca4a921ea9a1aeb49dbfca77a71d6777c455c4201a5839186d5"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 95,
+          "minimum_m": 0.24668144844646228,
+          "overlaps": 0,
+          "trajectoryFrames": 476,
+          "replaySHA256": "891efa54fa2719399966cad0d077a82178efada03d075fa1ae3208b768a0edba"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 92.8,
+          "minimum_m": 0.24668144844646273,
+          "overlaps": 0,
+          "trajectoryFrames": 465,
+          "replaySHA256": "e04e1225f213a44b58f0f855fd0a7deee3c368b14470647f94dd624941e3373d"
+        }
+      ]
+    },
+    {
+      "task": "wh-handoff-window",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "733f156fa60c18df5602b6662b153bc3e1ee86f00f13ac853ed9ce6be34b67d9",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 189.55,
+          "minimum_m": 0.12031520634129328,
+          "overlaps": 0,
+          "trajectoryFrames": 949,
+          "replaySHA256": "4adf712803fd4171989f0663575b00adcd8d659476d6d71f3b9340cfa2a0340b"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 166,
+          "minimum_m": 0.1382717961031319,
+          "overlaps": 0,
+          "trajectoryFrames": 831,
+          "replaySHA256": "40b71eab82e9c21816cd340a11afb8a1fa25a9dbb716cb91abc31e9a35987c48"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 160,
+          "minimum_m": 0.13841218390957033,
+          "overlaps": 0,
+          "trajectoryFrames": 801,
+          "replaySHA256": "fe0aae76b289c68f4c34f0579b0b0de059e2c4634069f2d2b3f78a2fc9db6b05"
+        }
+      ]
+    },
+    {
+      "task": "mf-kit-join",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "3f90087b0791896beddf3b792783d2deda845a315650315bb45c44f6e17977bf",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 116.9,
+          "minimum_m": 0.15513648860564633,
+          "overlaps": 0,
+          "trajectoryFrames": 586,
+          "replaySHA256": "0d190f1f57a508a991b71920070c29aefb1ab21860794232466f79bf0f7501b7"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 100.05,
+          "minimum_m": 0.15513648860568408,
+          "overlaps": 0,
+          "trajectoryFrames": 502,
+          "replaySHA256": "bc6e9d1e4519d145e8a14f87f8157d927fe25ab1943cd9ae24e2b11659dc0be4"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 91.5,
+          "minimum_m": 0.15513648860566487,
+          "overlaps": 0,
+          "trajectoryFrames": 459,
+          "replaySHA256": "faa4e668632f4b6fd880ad9a8456a91556e06308a85f31918d461b5306dc5090"
+        }
+      ]
+    },
+    {
+      "task": "mf-line-clear",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "b1c9acb2b095a02315f7f20c8b97f56f8f7141f29a68d3cb4f0969c8155dad6d",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 92,
+          "minimum_m": 0.13974533425851854,
+          "overlaps": 0,
+          "trajectoryFrames": 461,
+          "replaySHA256": "627094c4f41a571bdcdbe3825632ed354f292090de8658119c3e65d70adca4d6"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 81.7,
+          "minimum_m": 0.1382920612939028,
+          "overlaps": 0,
+          "trajectoryFrames": 410,
+          "replaySHA256": "b187a80f9c39475ff2e6254ad485e76f63e7520360bc008e1b8ecba0f33d57b9"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 76.7,
+          "minimum_m": 0.13900648178597946,
+          "overlaps": 0,
+          "trajectoryFrames": 385,
+          "replaySHA256": "798afbe1bc432bbe7b4d9365401b656dca9c48a0c7620005a90cd82259539fd6"
+        }
+      ]
+    },
+    {
+      "task": "mf-assembly-aerial",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "c956e4e7a481dd215678019237a0885b504ea50a790ba451ecca441f8cdd0a44",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 25.3,
+          "minimum_m": 0.16012300377353128,
+          "overlaps": 0,
+          "trajectoryFrames": 128,
+          "replaySHA256": "de46ef548a45b70f6f993f02d512f36058f30518307e569ba05026eaec86b973"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 23.15,
+          "minimum_m": 0.1634701367053144,
+          "overlaps": 0,
+          "trajectoryFrames": 117,
+          "replaySHA256": "d1d06b5551af7c2aa645f9724badb13d1375d968be0bf5d3d43e9b72a63c6061"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 22.35,
+          "minimum_m": 0.16662909640015378,
+          "overlaps": 0,
+          "trajectoryFrames": 113,
+          "replaySHA256": "9db31f33ae1c7f9c6fdf5d3962dc9002a7de23cd8b2f81542ce50768ed097a12"
+        }
+      ]
+    },
+    {
+      "task": "mf-metrology-transfer",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "55d6229e51fe594862331ff7d184ab07ec69410fe056f313874b6897fc47a1d6",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 105,
+          "minimum_m": 0.1442392617938223,
+          "overlaps": 0,
+          "trajectoryFrames": 526,
+          "replaySHA256": "f505240b8492b769af42073fcb9801acd9d20ab6e378ee1be6d80c637dcd8a3c"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 93.55,
+          "minimum_m": 0.14413595571835508,
+          "overlaps": 0,
+          "trajectoryFrames": 469,
+          "replaySHA256": "77ff39a1cc7d84061238c97204707ce5811f28ab2da65df206e38f2af3764aeb"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 88.35,
+          "minimum_m": 0.14411890351779244,
+          "overlaps": 0,
+          "trajectoryFrames": 443,
+          "replaySHA256": "b057affa20cf997fbeaa238ed76d9b7cba8c50175b785204188151e52348905d"
+        }
+      ]
+    },
+    {
+      "task": "mf-metrology-samples",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "55d6229e51fe594862331ff7d184ab07ec69410fe056f313874b6897fc47a1d6",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 115.9,
+          "minimum_m": 0.25134711488924827,
+          "overlaps": 0,
+          "trajectoryFrames": 581,
+          "replaySHA256": "25e079cde7aee43b72bc2f07132944f00ab89917c5df2b689d6f8f51ff3babfa"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 101.9,
+          "minimum_m": 0.25140482487852794,
+          "overlaps": 0,
+          "trajectoryFrames": 511,
+          "replaySHA256": "1fefa398810f36d49154337bdd4e9c9dd13f3085d541d8709b3702bc31a018e9"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 95.1,
+          "minimum_m": 0.2514379786097383,
+          "overlaps": 0,
+          "trajectoryFrames": 477,
+          "replaySHA256": "6cfdd893baf203895d0e14ac5d48909d516f3c95d48633febe376e9e8f93886e"
+        }
+      ]
+    },
+    {
+      "task": "mf-staggered-supply",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "9f16b1ce7532ed0adbc4e3bed12e1a1fef3a0d6702829d0936be2d965adb8e6c",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 5,
+          "time_s": 191.85,
+          "minimum_m": 0.13178897671275702,
+          "overlaps": 0,
+          "trajectoryFrames": 961,
+          "replaySHA256": "53e32fd463189b036dffceed59ef9d9570a5cd8983816be86bc4045b4e1b7823"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 5,
+          "time_s": 178.55,
+          "minimum_m": 0.13019434216676717,
+          "overlaps": 0,
+          "trajectoryFrames": 894,
+          "replaySHA256": "9837fd2f8f80fa5fe47c45e44d9a2a007507199ac8d3a1c1ec6b0f36f28eb89e"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 5,
+          "time_s": 174.3,
+          "minimum_m": 0.13022045206752847,
+          "overlaps": 0,
+          "trajectoryFrames": 873,
+          "replaySHA256": "35b95a5b84806c3387ba730057fba4b9f6c8b7ab0a33c6f5572605c6610946b1"
+        }
+      ]
+    },
+    {
+      "task": "mf-maintenance-scan",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "f52ba15c67304cd749e19bb3a595ad736ad877ebb8c2893bb0177522e01f7737",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 143.15,
+          "minimum_m": 0.3016806264053186,
+          "overlaps": 0,
+          "trajectoryFrames": 717,
+          "replaySHA256": "78690c3f29c8f7109c38fc063f803e2d44b4e5b36ac43c9bd16d31b2be536835"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 127.65,
+          "minimum_m": 0.3016807370995625,
+          "overlaps": 0,
+          "trajectoryFrames": 640,
+          "replaySHA256": "d28454ea518c590797606a2725618627aac24ab706ab537b2beb700e88ec1450"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 119.6,
+          "minimum_m": 0.30168070155749155,
+          "overlaps": 0,
+          "trajectoryFrames": 599,
+          "replaySHA256": "88ee2c95caedcd319cd972cafd6fee00bb3567a1072ba5812ca7e0b78bf7261c"
+        }
+      ]
+    },
+    {
+      "task": "cp-south-road",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "0600e001b102255ce0b4e559766a0829d3e75a1720f6a8af010dd66d6297dd70",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        0.75,
+        1,
+        1.25
+      ],
+      "bestSpeed": 1,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 2,
+          "time_s": 77.4,
+          "minimum_m": 4.4,
+          "overlaps": 0,
+          "trajectoryFrames": 388,
+          "replaySHA256": "138b4766ad471ddae4e56a44ccf9d17567aa8adee421bddf58073eaa6e0d9e47"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 2,
+          "time_s": 77.4,
+          "minimum_m": 4.4,
+          "overlaps": 0,
+          "trajectoryFrames": 388,
+          "replaySHA256": "138b4766ad471ddae4e56a44ccf9d17567aa8adee421bddf58073eaa6e0d9e47"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 2,
+          "time_s": 77.4,
+          "minimum_m": 4.4,
+          "overlaps": 0,
+          "trajectoryFrames": 388,
+          "replaySHA256": "138b4766ad471ddae4e56a44ccf9d17567aa8adee421bddf58073eaa6e0d9e47"
+        }
+      ]
+    },
+    {
+      "task": "cp-depot-dispatch",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "0793aa78030e68671c5dfb940d074e8bd674f5a4ab6e1e475f7b44043a8597a2",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        0.75,
+        1,
+        1.25
+      ],
+      "bestSpeed": 1,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 170.05,
+          "minimum_m": 0.17065046000618111,
+          "overlaps": 0,
+          "trajectoryFrames": 852,
+          "replaySHA256": "9e12568fc63d962c21d8f8ae205bcb00019f46e32d17b389796c7625fbf67086"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 170.05,
+          "minimum_m": 0.17065046000618111,
+          "overlaps": 0,
+          "trajectoryFrames": 852,
+          "replaySHA256": "9e12568fc63d962c21d8f8ae205bcb00019f46e32d17b389796c7625fbf67086"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 170.05,
+          "minimum_m": 0.17065046000618111,
+          "overlaps": 0,
+          "trajectoryFrames": 852,
+          "replaySHA256": "9e12568fc63d962c21d8f8ae205bcb00019f46e32d17b389796c7625fbf67086"
+        }
+      ]
+    },
+    {
+      "task": "cp-gate-perimeter",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "53d38c749d82f01a0684ef9362c8672985acf9056efaeb9de0cac1c746dd642a",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 55.4,
+          "minimum_m": 0.2419360971833836,
+          "overlaps": 0,
+          "trajectoryFrames": 278,
+          "replaySHA256": "0da1f635a63a6f2843a4ebed7842271b48407a14576f8235280e00e37ff69e36"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 49.05,
+          "minimum_m": 0.24095530305890522,
+          "overlaps": 0,
+          "trajectoryFrames": 247,
+          "replaySHA256": "13f335c46e4f98ea86fabb1c337bd0e85faef1f8359e6812618939d946e2e21d"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 46.55,
+          "minimum_m": 0.24090134676373343,
+          "overlaps": 0,
+          "trajectoryFrames": 234,
+          "replaySHA256": "67f2170b2b502af60096619c073e121c368079380383f965568a8ba7b02dafd7"
+        }
+      ]
+    },
+    {
+      "task": "cp-counterflow",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "795af7cda20da6dbb152df0879028306f449a4150cf05ad1317350916df1c0e7",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "incomplete",
+          "terminal": "blocked",
+          "completed": 3,
+          "time_s": 96.9,
+          "minimum_m": 0.23933439999999956,
+          "overlaps": 0,
+          "trajectoryFrames": 486,
+          "replaySHA256": "07806d473cca723df97664f590eb3ab7ebf2f1921235e4ca57441dcecdca53bf"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 98.05,
+          "minimum_m": 0.23933439999999956,
+          "overlaps": 0,
+          "trajectoryFrames": 492,
+          "replaySHA256": "235852721d8850bc791635755816561c058164f14639e193cf556778f1889c13"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 80.85,
+          "minimum_m": 0.15979540649080964,
+          "overlaps": 0,
+          "trajectoryFrames": 406,
+          "replaySHA256": "ae7053dc03f3fa279fc4233f90446c27cf8b2645867e396cd0ca027cfcfcd6b7"
+        }
+      ]
+    },
+    {
+      "task": "cp-depot-dock",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "55a93644792aac85ffd9a1d575434d53bd32a92e585d5dc915308c23cd06d9d9",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 87.75,
+          "minimum_m": 0.156454905793946,
+          "overlaps": 0,
+          "trajectoryFrames": 440,
+          "replaySHA256": "c690a290c5469046cac2e54326d7b60f245e9dd602f90cd4fbddf92701584d90"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 70.45,
+          "minimum_m": 0.16007424094316686,
+          "overlaps": 0,
+          "trajectoryFrames": 354,
+          "replaySHA256": "142d497b2e4972550cc89bc9c0f85ea8fa04b740e2b593d7e6881d5ef97f2d7e"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 61.15,
+          "minimum_m": 0.1606898046769581,
+          "overlaps": 0,
+          "trajectoryFrames": 307,
+          "replaySHA256": "26fa06c6e872e49c780fb423262b7fdfad949458a1ed82caa3e6862462277670"
+        }
+      ]
+    },
+    {
+      "task": "pv-row-sweep",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "998e55f9b0f3542803e5d2fa6d07f1db5a8e4a044533bf60680a37271f21be70",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 37.6,
+          "minimum_m": 1.0658860086802284,
+          "overlaps": 0,
+          "trajectoryFrames": 189,
+          "replaySHA256": "5e1d9bf2120b7c580687adc893554d949559e5ffa1ec64d9bfdcf44f1976ead3"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 32.3,
+          "minimum_m": 1.0658860086802293,
+          "overlaps": 0,
+          "trajectoryFrames": 163,
+          "replaySHA256": "ed5d791212a1848bb65b3965c18375a757a32b7497f7b5c0285e10641f24a71e"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 30,
+          "minimum_m": 1.0658860086802306,
+          "overlaps": 0,
+          "trajectoryFrames": 151,
+          "replaySHA256": "2fb523a2ca15fd8c33528a687ff07e6c7624d6e46706a8d7182c994bc242803c"
+        }
+      ]
+    },
+    {
+      "task": "pv-tower-height",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "998e55f9b0f3542803e5d2fa6d07f1db5a8e4a044533bf60680a37271f21be70",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 33.4,
+          "minimum_m": 0.4680989286858034,
+          "overlaps": 0,
+          "trajectoryFrames": 168,
+          "replaySHA256": "ef69882d0426bedb22b0d355336464fc1093983fbd099d8c2fbbe7f378d41a70"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 30.05,
+          "minimum_m": 0.4681041047800417,
+          "overlaps": 0,
+          "trajectoryFrames": 152,
+          "replaySHA256": "25795c819da8a251ed7a263e2775e4a3c6d6f6fb45cbb2e1b3b4caaf07b0b63a"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 28.45,
+          "minimum_m": 0.468118150437386,
+          "overlaps": 0,
+          "trajectoryFrames": 144,
+          "replaySHA256": "d8758f990379dc670ac95cdc260343169c9b1b840f1dd581f596038e13e37e60"
+        }
+      ]
+    },
+    {
+      "task": "pv-inverter-round",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "2d3ffb63e1dd43613f6ef1ce32ca53b0317eeceb0625acc6e895e7d5532dbc23",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 88,
+          "minimum_m": 0.17891150975966658,
+          "overlaps": 0,
+          "trajectoryFrames": 441,
+          "replaySHA256": "0514ffcc352b18474d343f65cb953e966effe2ea3778e3a97922c43703b3654c"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 72.45,
+          "minimum_m": 0.17744194411279562,
+          "overlaps": 0,
+          "trajectoryFrames": 364,
+          "replaySHA256": "91de413f25f0d0666fa65228225c1b6096fa0a06b9b8cda4653db4ed6fe1a295"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 64.25,
+          "minimum_m": 0.1761552164978641,
+          "overlaps": 0,
+          "trajectoryFrames": 323,
+          "replaySHA256": "0b28ddb52c34088bfa4d84a06d287e1132cad06929d3712143c735fa9d3f3f3d"
+        }
+      ]
+    },
+    {
+      "task": "pv-storage-overflight",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "8b792291653e08d075ac571bcc8a33e68f51f9c35feeef81652403f4f51d0c21",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 30.55,
+          "minimum_m": 0.46894331623684316,
+          "overlaps": 0,
+          "trajectoryFrames": 154,
+          "replaySHA256": "f36297f7a4070945f9f92b3ef11a9ffa16606a890ddc6c597580fe4d7846c483"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 27.15,
+          "minimum_m": 0.4679055998116247,
+          "overlaps": 0,
+          "trajectoryFrames": 137,
+          "replaySHA256": "93ae28b1820c51d4b3c9e5f0935c14db12d523ef2911ed89383e6f3116822509"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 25.7,
+          "minimum_m": 0.4677447530713611,
+          "overlaps": 0,
+          "trajectoryFrames": 130,
+          "replaySHA256": "0bb77d740bf8dc5a0a7290dde1c3ba8d187ae3c7d2fd950d4cfe0b2cbb8e9727"
+        }
+      ]
+    },
+    {
+      "task": "pv-crossing-return",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "acaeec9d5aded0ed563c7a3d239a3a6b405db4057b15468adcc16444e6072296",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 107.4,
+          "minimum_m": 0.20571469888393573,
+          "overlaps": 0,
+          "trajectoryFrames": 538,
+          "replaySHA256": "b0ba2a41aa4274c1bc315ae5908425c369a1afb10a2b3c94cd11b994f4dc35f5"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 82.6,
+          "minimum_m": 0.20571469888384003,
+          "overlaps": 0,
+          "trajectoryFrames": 414,
+          "replaySHA256": "79fb9fdef20efcd18215b4cdbe1fb5574283a8bb934017eb6fd8929e99c2772a"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 77.4,
+          "minimum_m": 0.20571469888383492,
+          "overlaps": 0,
+          "trajectoryFrames": 388,
+          "replaySHA256": "97384b15643c0f7c85f642cafcf27eb88b4e48c861a08e4e22f645b72f71a671"
+        }
+      ]
+    },
+    {
+      "task": "bn-portal",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "d0d4e190db2c327828f4ecd114acadb16f4befbc610e73f29c6a610013dff6a2",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 12.25,
+          "minimum_m": 0.08657758979454969,
+          "overlaps": 0,
+          "trajectoryFrames": 63,
+          "replaySHA256": "50045ef4d6f323b40fac7ac9ab93c3d77de0912660a73e249f5d61ea9635a1f6"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 11.4,
+          "minimum_m": 0.08700160983318342,
+          "overlaps": 0,
+          "trajectoryFrames": 58,
+          "replaySHA256": "3a0571d49046542063ccc0f31cbb96c2bdf35c47115bedbfdc6d0bdecd461054"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 11.1,
+          "minimum_m": 0.08738885886122227,
+          "overlaps": 0,
+          "trajectoryFrames": 57,
+          "replaySHA256": "bea877d00885f1bebc051bf42884739aa1c15f620b3ab7405ba7fb5695e21d92"
+        }
+      ]
+    },
+    {
+      "task": "bn-sequence",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "d0d5db508d56d7bf89db2224a849fd58da1df2d4bf58b67f764bfe78cabccd35",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 20.85,
+          "minimum_m": 0.07356220476641812,
+          "overlaps": 0,
+          "trajectoryFrames": 106,
+          "replaySHA256": "dcf752b104def5a0b90acf8e16dda3dd5603b3a5fe3d039686f8845071d69c8b"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 19.85,
+          "minimum_m": 0.07373424743998813,
+          "overlaps": 0,
+          "trajectoryFrames": 101,
+          "replaySHA256": "87c3d57daa66d31535e641f088997bcea8395cdcd1d8331a3a5026d0c3c25266"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 19.6,
+          "minimum_m": 0.07373389296100469,
+          "overlaps": 0,
+          "trajectoryFrames": 99,
+          "replaySHA256": "3fac86f508945b13276e816d9edacffe9618451273b45a1d775675869c8b21cf"
+        }
+      ]
+    },
+    {
+      "task": "bn-model-join",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "df1e22777744b2e0401518d8453bae403bf5fffc2e5b4549bfd29add28134778",
+        "costModelHash": "ce30b1290d756eb2fef66af5f57c9bd8feee5139b13fde2e9fc0bbc93e31ae86",
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 12.9,
+          "minimum_m": 0.046270241966290704,
+          "overlaps": 0,
+          "trajectoryFrames": 66,
+          "replaySHA256": "467feb284f834c0a6ae60044b62ee874f737da26b8f5083995fba08ba16ff189"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 12.15,
+          "minimum_m": 0.04650511098503754,
+          "overlaps": 0,
+          "trajectoryFrames": 62,
+          "replaySHA256": "7171200b3284ea1fb3a39e39cc213dc79b3e875ace956674bbadd055d91a6304"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 3,
+          "time_s": 11.9,
+          "minimum_m": 0.04671690091255551,
+          "overlaps": 0,
+          "trajectoryFrames": 61,
+          "replaySHA256": "d255f53306476fac5bf8d32dfa87cb10abf393d4baa4368a7c97ccc56fb0e3a1"
+        }
+      ]
+    },
+    {
+      "task": "bn-tight-loop",
+      "conditions": {
+        "engineVersion": "c06414fcee0065dbf2992496f69009065458324fb76fed577889b2f980233244",
+        "geometryHash": "7d213cabfa92e320f808e6db956d9349b90f1c9eabe84509ce111296a65e9ecf",
+        "costModelHash": null,
+        "step_s": 0.05,
+        "schemaVersion": 6
+      },
+      "fastestSpeeds": [
+        1.25
+      ],
+      "bestSpeed": 1.25,
+      "candidates": [
+        {
+          "speed": 0.75,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 25.35,
+          "minimum_m": 0.06130050424016287,
+          "overlaps": 0,
+          "trajectoryFrames": 128,
+          "replaySHA256": "b7c0362e01c729956692bac3fd8e87171394a1d8825553e972e5b3e3af88ebb5"
+        },
+        {
+          "speed": 1,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 23.45,
+          "minimum_m": 0.06082058710379937,
+          "overlaps": 0,
+          "trajectoryFrames": 119,
+          "replaySHA256": "b86d81ee6cc6a7cfc7b27780d5411bb467a496ef06b4a7feab7cb7a063f9e8f7"
+        },
+        {
+          "speed": 1.25,
+          "status": "success",
+          "terminal": "completed",
+          "completed": 4,
+          "time_s": 22.7,
+          "minimum_m": 0.06093280447761418,
+          "overlaps": 0,
+          "trajectoryFrames": 115,
+          "replaySHA256": "0864254e9ccfbc3001182c3f2b82912426bc947ddb46d8e55e2997eb8c850560"
+        }
+      ]
+    }
+  ]
+}

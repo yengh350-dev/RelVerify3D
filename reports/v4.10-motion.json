@@ -1,0 +1,3542 @@
+{
+  "schema": "relverify3d.motion-window.v1",
+  "previousHash": "96e19f7337e1a66033cfbd078e6b42f7d4e5d22e126d89ad130e126f70d41adf",
+  "currentHash": "651b7d902ab66b0822d9d3e60b754e64a1936dab545ce254aa952640a3ae5dda",
+  "protocol": "Fixed dt 50 ms, 360 s/job maximum; same hand-authored procedural families, 12 additional variants per family, single known sinusoidal actor, no tracking error. Secondary clearance cross-check independently reconstructed relative positions eight times per step. The continuous execution check remains authoritative. A frozen snapshot can be re-evaluated after a certified stationary delay; service clearance is verified over the actual full stationary interval. Real pedestrian prediction is outside this benchmark.",
+  "families": [
+    "precision",
+    "gate",
+    "handoff"
+  ],
+  "summary": {
+    "precision": {
+      "before": {
+        "finished": 0,
+        "finishedWithRequiredMargin": 0,
+        "worstGoalError_mm": 99.41124072122403,
+        "lowestMeasuredActorGap_m": 2.2100000000007283,
+        "lowestServiceActorGap_m": null
+      },
+      "after": {
+        "finished": 12,
+        "finishedWithRequiredMargin": 12,
+        "worstGoalError_mm": 2.157024822289842,
+        "lowestMeasuredActorGap_m": 2.2100006780157875,
+        "lowestServiceActorGap_m": null
+      }
+    },
+    "gate": {
+      "before": {
+        "finished": 0,
+        "finishedWithRequiredMargin": 0,
+        "worstGoalError_mm": 7260,
+        "lowestMeasuredActorGap_m": null,
+        "lowestServiceActorGap_m": null
+      },
+      "after": {
+        "finished": 12,
+        "finishedWithRequiredMargin": 12,
+        "worstGoalError_mm": 3.1444445340604865,
+        "lowestMeasuredActorGap_m": 1.8722721215643825,
+        "lowestServiceActorGap_m": null
+      }
+    },
+    "handoff": {
+      "before": {
+        "finished": 12,
+        "finishedWithRequiredMargin": 0,
+        "worstGoalError_mm": 4.561712745221425,
+        "lowestMeasuredActorGap_m": -1.2681463714034127,
+        "lowestServiceActorGap_m": -1.2681463714034127
+      },
+      "after": {
+        "finished": 12,
+        "finishedWithRequiredMargin": 12,
+        "worstGoalError_mm": 2.7983825563853015,
+        "lowestMeasuredActorGap_m": 0.8300000000410959,
+        "lowestServiceActorGap_m": 1.4733406903498947
+      }
+    }
+  },
+  "controls": [
+    {
+      "family": "parked",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -4,
+          1.32,
+          -2.3
+        ],
+        "goalError_m": 4.6141087980237305,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -4,
+          1.32,
+          -2.3
+        ],
+        "goalError_m": 4.6141087980237305,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      }
+    },
+    {
+      "family": "sealed",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -4,
+          1.32,
+          -2.3
+        ],
+        "goalError_m": 4.6141087980237305,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -4,
+          1.32,
+          -2.3
+        ],
+        "goalError_m": 4.6141087980237305,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      }
+    },
+    {
+      "family": "unsafe-start",
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          1.6,
+          1.32,
+          0
+        ],
+        "goalError_m": 1.6,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          1.6,
+          1.32,
+          0
+        ],
+        "goalError_m": 1.6,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      }
+    },
+    {
+      "family": "no-window",
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 20.05000000000015,
+        "modelMinimum_m": -1.2711904761904762,
+        "overlaps": 3,
+        "requestedClearance_m": 0.12,
+        "service_s": 20,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          0
+        ],
+        "goalError_m": 0,
+        "sampledActorMin_m": -1.269609850225348,
+        "sampledServiceActorMin_m": -1.269609850225348,
+        "events": [
+          {
+            "t": 0.05,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 20.0 s"
+          },
+          {
+            "t": 20.05,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0.05,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0.05,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          0
+        ],
+        "goalError_m": 0,
+        "sampledActorMin_m": 1.4800755772205172,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0.05,
+            "kind": "error",
+            "text": "T1 · 未来 20.00 s 驻站作业受人员路线影响，预计最低净距 -1.270 m，未开始作业。"
+          }
+        ]
+      }
+    }
+  ],
+  "catalog": [
+    {
+      "id": "wh-crossdock-merge",
+      "margin_m": 0.12,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 107.89999999999601,
+        "modelMinimum_m": 0.14198788702699877,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 19.000000000000135,
+        "wait_s": 1.950000000000001,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          16.91234802850847,
+          0.35,
+          4.992658794913874
+        ],
+        "goalError_m": 0.08795886196665034,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 7.8,
+            "kind": "service_start",
+            "text": "西线接货 · 到站作业 4.0 s"
+          },
+          {
+            "t": 11.8,
+            "kind": "service_complete",
+            "text": "西线接货 · 到站作业完成"
+          },
+          {
+            "t": 45.7,
+            "kind": "service_start",
+            "text": "东线接货 · 到站作业 6.0 s"
+          },
+          {
+            "t": 51.7,
+            "kind": "service_complete",
+            "text": "东线接货 · 到站作业完成"
+          },
+          {
+            "t": 77.6,
+            "kind": "service_start",
+            "text": "汇流复核 · 到站作业 5.0 s"
+          },
+          {
+            "t": 82.6,
+            "kind": "service_complete",
+            "text": "汇流复核 · 到站作业完成"
+          },
+          {
+            "t": 103.9,
+            "kind": "service_start",
+            "text": "发运交接 · 到站作业 4.0 s"
+          },
+          {
+            "t": 107.9,
+            "kind": "service_complete",
+            "text": "发运交接 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 107.89999999999601,
+        "modelMinimum_m": 0.14198788702699877,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 19.000000000000135,
+        "wait_s": 1.950000000000001,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          16.91234802850847,
+          0.35,
+          4.992658794913874
+        ],
+        "goalError_m": 0.08795886196665034,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 7.8,
+            "kind": "service_start",
+            "text": "西线接货 · 到站作业 4.0 s"
+          },
+          {
+            "t": 11.8,
+            "kind": "service_complete",
+            "text": "西线接货 · 到站作业完成"
+          },
+          {
+            "t": 45.7,
+            "kind": "service_start",
+            "text": "东线接货 · 到站作业 6.0 s"
+          },
+          {
+            "t": 51.7,
+            "kind": "service_complete",
+            "text": "东线接货 · 到站作业完成"
+          },
+          {
+            "t": 77.6,
+            "kind": "service_start",
+            "text": "汇流复核 · 到站作业 5.0 s"
+          },
+          {
+            "t": 82.6,
+            "kind": "service_complete",
+            "text": "汇流复核 · 到站作业完成"
+          },
+          {
+            "t": 103.9,
+            "kind": "service_start",
+            "text": "发运交接 · 到站作业 4.0 s"
+          },
+          {
+            "t": 107.9,
+            "kind": "service_complete",
+            "text": "发运交接 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp-counterflow",
+      "margin_m": 0.12,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 85.49999999999729,
+        "modelMinimum_m": -1.4354946930409558,
+        "overlaps": 3,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 3.049999999999997,
+        "dispatchWait_s": null,
+        "holds": 3,
+        "finalPosition_m": [
+          -3.930121096687599,
+          0.8,
+          24.990756013805353
+        ],
+        "goalError_m": 0.07048767558169808,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 50.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 57.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 67.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 85.49999999999729,
+        "modelMinimum_m": -1.4354946930409558,
+        "overlaps": 3,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 3.049999999999997,
+        "dispatchWait_s": 0,
+        "holds": 3,
+        "finalPosition_m": [
+          -3.930121096687599,
+          0.8,
+          24.990756013805353
+        ],
+        "goalError_m": 0.07048767558169808,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 50.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 57.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 67.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pv-crossing-return",
+      "margin_m": 0.2,
+      "before": {
+        "status": "blocked",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "simTime_s": 53.84999999999908,
+        "modelMinimum_m": 0.20571469888384003,
+        "overlaps": 0,
+        "requestedClearance_m": 0.2,
+        "service_s": 0,
+        "wait_s": 0.9000000000000002,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          11.939920899889984,
+          0.35,
+          14.964004789063887
+        ],
+        "goalError_m": 23.939947960432153,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 53.85,
+            "kind": "error",
+            "text": "当前允许执行的工序无法到达；请检查移动障碍、间距及未完成的前置任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "simTime_s": 82.89999999999743,
+        "modelMinimum_m": 0.20571469888384003,
+        "overlaps": 0,
+        "requestedClearance_m": 0.2,
+        "service_s": 0,
+        "wait_s": 3.999999999999994,
+        "dispatchWait_s": 1.7500000000000009,
+        "holds": 1,
+        "finalPosition_m": [
+          -12.023709448634545,
+          0.35,
+          14.93061255798941
+        ],
+        "goalError_m": 0.07332635994870604,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 53.85,
+            "kind": "wait",
+            "text": "T4 · 当前站位可停驻，等待人员让行至 55.60 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T4",
+              "holdFrom_m": [
+                11.939920899889984,
+                0.35,
+                14.964004789063887
+              ],
+              "release_s": 55.59999999999908,
+              "holdActorMinimum_m": 21.822570881755357,
+              "requiredMargin_m": 0.2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "family": "precision",
+      "seed": 401,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.5497539062499994,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.40000000004517,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122394,
+          0.35,
+          3.564443207685031e-16
+        ],
+        "goalError_m": 0.09941124072122394,
+        "sampledActorMin_m": 2.5500000000006535,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.999999999999983,
+        "modelMinimum_m": 2.5522773808196315,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.002064890851489405,
+          0.35,
+          1.8145284033890576e-18
+        ],
+        "goalError_m": 0.002064890851489405,
+        "sampledActorMin_m": 2.552522965267374,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 402,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.2096227678571427,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.1500000000451,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122384,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122384,
+        "sampledActorMin_m": 2.210000000496868,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.249999999999982,
+        "modelMinimum_m": 2.2096227678571427,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.0019306831783897295,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.0019306831783897295,
+        "sampledActorMin_m": 2.210001039321587,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 403,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.379463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 348.95000000004507,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122376,
+          0.35,
+          4.078794863326921e-16
+        ],
+        "goalError_m": 0.09941124072122376,
+        "sampledActorMin_m": 2.3800000000006887,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.4499999999999815,
+        "modelMinimum_m": 2.379463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.001955639590832104,
+          0.35,
+          1.402872416479426e-18
+        ],
+        "goalError_m": 0.001955639590832104,
+        "sampledActorMin_m": 2.3800000896524804,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 404,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.549857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 348.750000000045,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122356,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122356,
+        "sampledActorMin_m": 2.5500000000710257,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.649999999999981,
+        "modelMinimum_m": 2.549857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.00195563959083211,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.00195563959083211,
+        "sampledActorMin_m": 2.5500011749286884,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 405,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.2097539062499996,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.6000000000452,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122394,
+          0.35,
+          3.307267379864087e-16
+        ],
+        "goalError_m": 0.09941124072122394,
+        "sampledActorMin_m": 2.2100000000007283,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.799999999999984,
+        "modelMinimum_m": 2.2098017614937695,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.0019306831783897247,
+          0.35,
+          1.27460500165412e-18
+        ],
+        "goalError_m": 0.0019306831783897247,
+        "sampledActorMin_m": 2.210047855243769,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 406,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.3796227678571427,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.40000000004517,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122384,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122384,
+        "sampledActorMin_m": 2.3800000004702224,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.999999999999983,
+        "modelMinimum_m": 2.3796227678571427,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.0020648908514894083,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.0020648908514894083,
+        "sampledActorMin_m": 2.380000514216495,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 407,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.549463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.1500000000451,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122384,
+          0.35,
+          3.821619035505976e-16
+        ],
+        "goalError_m": 0.09941124072122384,
+        "sampledActorMin_m": 2.5500000000006535,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.249999999999982,
+        "modelMinimum_m": 2.549463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.0019306831783897295,
+          0.35,
+          1.7446970217662146e-18
+        ],
+        "goalError_m": 0.0019306831783897295,
+        "sampledActorMin_m": 2.55000033906355,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 408,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.209857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 348.95000000004507,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122376,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122376,
+        "sampledActorMin_m": 2.2100000000790754,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.4499999999999815,
+        "modelMinimum_m": 2.209857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.001955639590832104,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.001955639590832104,
+        "sampledActorMin_m": 2.2100006780157875,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 409,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.3797539062499995,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 348.750000000045,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122376,
+          0.35,
+          4.335970691147865e-16
+        ],
+        "goalError_m": 0.09941124072122376,
+        "sampledActorMin_m": 2.3800000000006887,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.649999999999981,
+        "modelMinimum_m": 2.415271948342081,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.001955639590832104,
+          0.35,
+          1.3575247364554142e-18
+        ],
+        "goalError_m": 0.001955639590832104,
+        "sampledActorMin_m": 2.415516683138311,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 410,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.5496227678571426,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.6000000000452,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122404,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122404,
+        "sampledActorMin_m": 2.5500000004462886,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.749999999999984,
+        "modelMinimum_m": 2.5496227678571426,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.0021570248222898417,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.0021570248222898417,
+        "sampledActorMin_m": 2.550000228727444,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 411,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.209463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.40000000004517,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0.09941124072122394,
+          0.35,
+          3.564443207685031e-16
+        ],
+        "goalError_m": 0.09941124072122394,
+        "sampledActorMin_m": 2.2100000000007283,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.999999999999983,
+        "modelMinimum_m": 2.209463727678571,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          0.002064890851489405,
+          0.35,
+          1.8145284033890576e-18
+        ],
+        "goalError_m": 0.002064890851489405,
+        "sampledActorMin_m": 2.21000488964521,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "precision",
+      "seed": 412,
+      "before": {
+        "status": "timeout",
+        "completed": [],
+        "simTime_s": 360.0000000000476,
+        "modelMinimum_m": 2.379857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 349.1500000000451,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.09941124072122384,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.09941124072122384,
+        "sampledActorMin_m": 2.3800000000748343,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 360,
+            "kind": "error",
+            "text": "超过 360 秒模拟时间；保存轨迹后调整任务。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 7.249999999999982,
+        "modelMinimum_m": 2.379857142857143,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": 0,
+        "holds": 0,
+        "finalPosition_m": [
+          -0.0019306831783897295,
+          0.35,
+          0
+        ],
+        "goalError_m": 0.0019306831783897295,
+        "sampledActorMin_m": 2.380001357482246,
+        "sampledServiceActorMin_m": null,
+        "events": []
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 401,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.52
+        ],
+        "goalError_m": 7.02,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.799999999999987,
+        "modelMinimum_m": 0.23000000000000032,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4968555554659395
+        ],
+        "goalError_m": 0.0031444445340604865,
+        "sampledActorMin_m": 1.9552309959378278,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.52
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.25,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 402,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.6399999999999997
+        ],
+        "goalError_m": 7.14,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.849999999999987,
+        "modelMinimum_m": 0.2549999999999998,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4973367853253854
+        ],
+        "goalError_m": 0.0026632146746146113,
+        "sampledActorMin_m": 2.1647738057159174,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.6399999999999997
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.3699999999999997,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 403,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.76
+        ],
+        "goalError_m": 7.26,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.649999999999988,
+        "modelMinimum_m": 0.2799999999999997,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.0000000000000002,
+        "dispatchWait_s": 1.0000000000000002,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4977123930398704
+        ],
+        "goalError_m": 0.00228760696012964,
+        "sampledActorMin_m": 2.2420974131606513,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.76
+              ],
+              "release_s": 1,
+              "holdActorMinimum_m": 2.4899999999999998,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 404,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4
+        ],
+        "goalError_m": 6.9,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.549999999999988,
+        "modelMinimum_m": 0.2050000000000004,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.0000000000000002,
+        "dispatchWait_s": 1.0000000000000002,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4980566811056977
+        ],
+        "goalError_m": 0.001943318894302326,
+        "sampledActorMin_m": 2.13,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.4
+              ],
+              "release_s": 1,
+              "holdActorMinimum_m": 2.13,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 405,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.52
+        ],
+        "goalError_m": 7.02,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.0499999999999865,
+        "modelMinimum_m": 0.23000000000000032,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.5000000000000007,
+        "dispatchWait_s": 1.5000000000000007,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4968555554659395
+        ],
+        "goalError_m": 0.0031444445340604865,
+        "sampledActorMin_m": 1.8722721215643825,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.52
+              ],
+              "release_s": 1.5,
+              "holdActorMinimum_m": 2.25,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 406,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.6399999999999997
+        ],
+        "goalError_m": 7.14,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.849999999999987,
+        "modelMinimum_m": 0.2549999999999998,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4973367853253854
+        ],
+        "goalError_m": 0.0026632146746146113,
+        "sampledActorMin_m": 1.975806427184868,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.6399999999999997
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.3699999999999997,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 407,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.76
+        ],
+        "goalError_m": 7.26,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.899999999999987,
+        "modelMinimum_m": 0.2799999999999997,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4977123930398704
+        ],
+        "goalError_m": 0.00228760696012964,
+        "sampledActorMin_m": 2.18254615589049,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.76
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.4899999999999998,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 408,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4
+        ],
+        "goalError_m": 6.9,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.549999999999988,
+        "modelMinimum_m": 0.2050000000000004,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.0000000000000002,
+        "dispatchWait_s": 1.0000000000000002,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4980566811056977
+        ],
+        "goalError_m": 0.001943318894302326,
+        "sampledActorMin_m": 2.13,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.4
+              ],
+              "release_s": 1,
+              "holdActorMinimum_m": 2.13,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 409,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.52
+        ],
+        "goalError_m": 7.02,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.549999999999988,
+        "modelMinimum_m": 0.23000000000000032,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.0000000000000002,
+        "dispatchWait_s": 1.0000000000000002,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4968555554659395
+        ],
+        "goalError_m": 0.0031444445340604865,
+        "sampledActorMin_m": 2.25,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.52
+              ],
+              "release_s": 1,
+              "holdActorMinimum_m": 2.25,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 410,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.6399999999999997
+        ],
+        "goalError_m": 7.14,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 6.099999999999986,
+        "modelMinimum_m": 0.2549999999999998,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.5000000000000007,
+        "dispatchWait_s": 1.5000000000000007,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4973367853253854
+        ],
+        "goalError_m": 0.0026632146746146113,
+        "sampledActorMin_m": 1.889939109148951,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.6399999999999997
+              ],
+              "release_s": 1.5,
+              "holdActorMinimum_m": 2.3699999999999997,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 411,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.76
+        ],
+        "goalError_m": 7.26,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.899999999999987,
+        "modelMinimum_m": 0.2799999999999997,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4977123930398704
+        ],
+        "goalError_m": 0.00228760696012964,
+        "sampledActorMin_m": 1.9951574798801712,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                3.76
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.4899999999999998,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "gate",
+      "seed": 412,
+      "before": {
+        "status": "blocked",
+        "completed": [],
+        "simTime_s": 0,
+        "modelMinimum_m": null,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          0,
+          1.32,
+          -3.4
+        ],
+        "goalError_m": 6.9,
+        "sampledActorMin_m": null,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "error",
+            "text": "所有剩余任务点当前不可达；可关闭动态障碍或调整间距再重置。"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 5.799999999999987,
+        "modelMinimum_m": 0.2050000000000004,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 0,
+        "wait_s": 1.2500000000000004,
+        "dispatchWait_s": 1.2500000000000004,
+        "holds": 1,
+        "finalPosition_m": [
+          0,
+          1.32,
+          3.4980566811056977
+        ],
+        "goalError_m": 0.001943318894302326,
+        "sampledActorMin_m": 2.12492597491687,
+        "sampledServiceActorMin_m": null,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 1.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                0,
+                1.32,
+                -3.4
+              ],
+              "release_s": 1.25,
+              "holdActorMinimum_m": 2.13,
+              "requiredMargin_m": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 401,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 15.550000000000086,
+        "modelMinimum_m": -1.2514677893297788,
+        "overlaps": 2,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 6.699999999999984,
+        "dispatchWait_s": null,
+        "holds": 7,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          -0.0020510985833304776
+        ],
+        "goalError_m": 0.0020510985833304776,
+        "sampledActorMin_m": -1.2514344219762974,
+        "sampledServiceActorMin_m": -1.2187635028496975,
+        "events": [
+          {
+            "t": 2.45,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 3.5,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 4.55,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 5.6,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 6.65,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 7.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 8.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 9.35,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 15.55,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 27.05000000000025,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 18.250000000000124,
+        "dispatchWait_s": 18.250000000000124,
+        "holds": 1,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          -0.002601569255301806
+        ],
+        "goalError_m": 0.002601569255301806,
+        "sampledActorMin_m": 0.9700000025266673,
+        "sampledServiceActorMin_m": 2.0192065329353657,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.04,
+                1.32,
+                -2.24
+              ],
+              "release_s": 18.25,
+              "holdActorMinimum_m": 0.9700000000000004,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 20.85,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 27.05,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 402,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 9.099999999999994,
+        "modelMinimum_m": -1.2679995350131177,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          0.0020221614154539123
+        ],
+        "goalError_m": 0.0020221614154539123,
+        "sampledActorMin_m": -1.267745171845129,
+        "sampledServiceActorMin_m": -1.267745171845129,
+        "events": [
+          {
+            "t": 2.7,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 9.1,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 30.350000000000296,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 21.250000000000167,
+        "dispatchWait_s": 21.250000000000167,
+        "holds": 1,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          0.0020221614154539123
+        ],
+        "goalError_m": 0.0020221614154539123,
+        "sampledActorMin_m": 1.1062369667610639,
+        "sampledServiceActorMin_m": 1.5984808544537585,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 21.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.1300000000000003,
+                1.32,
+                2.38
+              ],
+              "release_s": 21.25,
+              "holdActorMinimum_m": 1.11,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.95,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 30.35,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 403,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 9.349999999999998,
+        "modelMinimum_m": -1.267224957960856,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.22,
+          1.32,
+          -0.0027983825563853014
+        ],
+        "goalError_m": 0.0027983825563853014,
+        "sampledActorMin_m": -1.2670719341885648,
+        "sampledServiceActorMin_m": -1.2670719341885648,
+        "events": [
+          {
+            "t": 2.75,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 9.35,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 30.100000000000293,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 20.75000000000016,
+        "dispatchWait_s": 20.75000000000016,
+        "holds": 1,
+        "finalPosition_m": [
+          3.22,
+          1.32,
+          -0.0027983825563853014
+        ],
+        "goalError_m": 0.0027983825563853014,
+        "sampledActorMin_m": 1.1627224253271196,
+        "sampledServiceActorMin_m": 1.6792484093946698,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 20.75 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.22,
+                1.32,
+                -2.52
+              ],
+              "release_s": 20.75,
+              "holdActorMinimum_m": 1.2500000000000002,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.5,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 30.1,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 404,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 8.549999999999986,
+        "modelMinimum_m": -1.2681774433094548,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.31,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": -1.2680724288957483,
+        "sampledServiceActorMin_m": -1.2680724288957483,
+        "events": [
+          {
+            "t": 2.55,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 8.55,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 29.050000000000278,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 20.500000000000156,
+        "dispatchWait_s": 20.500000000000156,
+        "holds": 1,
+        "finalPosition_m": [
+          3.31,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": 0.8300000249948514,
+        "sampledServiceActorMin_m": 1.733072103880964,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 20.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.31,
+                1.32,
+                2.1
+              ],
+              "release_s": 20.5,
+              "holdActorMinimum_m": 0.8300000000000003,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.05,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 29.05,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 405,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 24.750000000000217,
+        "modelMinimum_m": -1.2646510959937698,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 15.950000000000092,
+        "dispatchWait_s": null,
+        "holds": 16,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          -0.002601569255301806
+        ],
+        "goalError_m": 0.002601569255301806,
+        "sampledActorMin_m": -1.2645342544426574,
+        "sampledServiceActorMin_m": 0.20401769163708022,
+        "events": [
+          {
+            "t": 2.55,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 3.6,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 4.65,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 5.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 6.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 7.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 8.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 9.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 10.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 11.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 12.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 13.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 14.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 15.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 16.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 17.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 18.55,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 24.75,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 27.300000000000253,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 18.500000000000128,
+        "dispatchWait_s": 18.500000000000128,
+        "holds": 1,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          -0.002601569255301806
+        ],
+        "goalError_m": 0.002601569255301806,
+        "sampledActorMin_m": 0.9700002113412161,
+        "sampledServiceActorMin_m": 1.7783029878387338,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                2.95,
+                1.32,
+                -2.24
+              ],
+              "release_s": 18.5,
+              "holdActorMinimum_m": 0.9700000000000004,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 21.1,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 27.3,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 406,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 24.650000000000215,
+        "modelMinimum_m": -1.261969580358227,
+        "overlaps": 2,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 15.600000000000087,
+        "dispatchWait_s": null,
+        "holds": 16,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          0.004561712745221425
+        ],
+        "goalError_m": 0.004561712745221425,
+        "sampledActorMin_m": -1.2619382783214954,
+        "sampledServiceActorMin_m": 0.18633077891597988,
+        "events": [
+          {
+            "t": 2.6,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 3.65,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 4.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 5.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 6.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 7.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 8.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 9.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 10.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 11.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 12.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 13.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 14.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 15.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 16.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 17.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 18.25,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 24.65,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 27.350000000000254,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 18.250000000000124,
+        "dispatchWait_s": 18.250000000000124,
+        "holds": 1,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          0.0020221614154539123
+        ],
+        "goalError_m": 0.0020221614154539123,
+        "sampledActorMin_m": 1.1100000000302594,
+        "sampledServiceActorMin_m": 1.9310357911608647,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.04,
+                1.32,
+                2.38
+              ],
+              "release_s": 18.25,
+              "holdActorMinimum_m": 1.11,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 20.95,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 27.35,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 407,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 24.750000000000217,
+        "modelMinimum_m": -1.250439398506351,
+        "overlaps": 2,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 15.350000000000083,
+        "dispatchWait_s": null,
+        "holds": 16,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          -0.002236191354685949
+        ],
+        "goalError_m": 0.002236191354685949,
+        "sampledActorMin_m": -1.2503739192166818,
+        "sampledServiceActorMin_m": 0.28069622019749657,
+        "events": [
+          {
+            "t": 2.6,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 3.65,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 4.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 5.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 6.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 7.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 8.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 9.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 10.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 11.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 12.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 13.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 14.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 15.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 16.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 17.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 18.15,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 24.75,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 27.350000000000254,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 18.00000000000012,
+        "dispatchWait_s": 18.00000000000012,
+        "holds": 1,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          -0.0027983825563853014
+        ],
+        "goalError_m": 0.0027983825563853014,
+        "sampledActorMin_m": 1.2500002522575702,
+        "sampledServiceActorMin_m": 2.04028597860137,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.1300000000000003,
+                1.32,
+                -2.52
+              ],
+              "release_s": 18,
+              "holdActorMinimum_m": 1.2500000000000002,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 20.75,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 27.35,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 408,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 8.549999999999986,
+        "modelMinimum_m": -1.2681741397380264,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.22,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": -1.268108068217378,
+        "sampledServiceActorMin_m": -1.268108068217378,
+        "events": [
+          {
+            "t": 2.55,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 8.55,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 29.550000000000285,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 21.000000000000163,
+        "dispatchWait_s": 21.000000000000163,
+        "holds": 1,
+        "finalPosition_m": [
+          3.22,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": 0.8300000395095581,
+        "sampledServiceActorMin_m": 1.4733406903498947,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 21.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.22,
+                1.32,
+                2.1
+              ],
+              "release_s": 21,
+              "holdActorMinimum_m": 0.8300000000000003,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.55,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 29.55,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 409,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 8.79999999999999,
+        "modelMinimum_m": -1.2674217712619396,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.31,
+          1.32,
+          -0.002601569255301806
+        ],
+        "goalError_m": 0.002601569255301806,
+        "sampledActorMin_m": -1.2673836336381266,
+        "sampledServiceActorMin_m": -1.2673836336381266,
+        "events": [
+          {
+            "t": 2.6,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 8.8,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 29.30000000000028,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.199999999999986,
+        "wait_s": 20.500000000000156,
+        "dispatchWait_s": 20.500000000000156,
+        "holds": 1,
+        "finalPosition_m": [
+          3.31,
+          1.32,
+          -0.002601569255301806
+        ],
+        "goalError_m": 0.002601569255301806,
+        "sampledActorMin_m": 0.9700000172344534,
+        "sampledServiceActorMin_m": 1.5421663569626054,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 20.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.31,
+                1.32,
+                -2.24
+              ],
+              "release_s": 20.5,
+              "holdActorMinimum_m": 0.9700000000000004,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.1,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.2 s"
+          },
+          {
+            "t": 29.3,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 410,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 9.099999999999994,
+        "modelMinimum_m": -1.268002838584546,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          0.0020221614154539123
+        ],
+        "goalError_m": 0.0020221614154539123,
+        "sampledActorMin_m": -1.2679587676498936,
+        "sampledServiceActorMin_m": -1.2679587676498936,
+        "events": [
+          {
+            "t": 2.7,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 9.1,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 30.100000000000293,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.399999999999985,
+        "wait_s": 21.000000000000163,
+        "dispatchWait_s": 21.000000000000163,
+        "holds": 1,
+        "finalPosition_m": [
+          2.95,
+          1.32,
+          0.0020221614154539123
+        ],
+        "goalError_m": 0.0020221614154539123,
+        "sampledActorMin_m": 1.1100000001517543,
+        "sampledServiceActorMin_m": 1.76282905534455,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 21.00 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                2.95,
+                1.32,
+                2.38
+              ],
+              "release_s": 21,
+              "holdActorMinimum_m": 1.11,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 23.7,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.4 s"
+          },
+          {
+            "t": 30.1,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 411,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 25.00000000000022,
+        "modelMinimum_m": -1.264216405272576,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 15.650000000000087,
+        "dispatchWait_s": null,
+        "holds": 16,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          -0.0027983825563853014
+        ],
+        "goalError_m": 0.0027983825563853014,
+        "sampledActorMin_m": -1.264153617664222,
+        "sampledServiceActorMin_m": 0.20592668730811653,
+        "events": [
+          {
+            "t": 2.7,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 3.75,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 4.8,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 5.85,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 6.9,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 7.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 8.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 9.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 10.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 11.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 12.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 13.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 14.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 15.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 16.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 17.95,
+            "kind": "wait",
+            "text": "局部路径被阻挡，停驻等待"
+          },
+          {
+            "t": 18.4,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 25,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 27.85000000000026,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 6.5999999999999845,
+        "wait_s": 18.500000000000128,
+        "dispatchWait_s": 18.500000000000128,
+        "holds": 1,
+        "finalPosition_m": [
+          3.04,
+          1.32,
+          -0.0027983825563853014
+        ],
+        "goalError_m": 0.0027983825563853014,
+        "sampledActorMin_m": 1.2500000769350754,
+        "sampledServiceActorMin_m": 1.9627443489375025,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.50 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.04,
+                1.32,
+                -2.52
+              ],
+              "release_s": 18.5,
+              "holdActorMinimum_m": 1.2500000000000002,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 21.25,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.6 s"
+          },
+          {
+            "t": 27.85,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    },
+    {
+      "family": "handoff",
+      "seed": 412,
+      "before": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 8.549999999999986,
+        "modelMinimum_m": -1.2681837364129032,
+        "overlaps": 1,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 0,
+        "dispatchWait_s": null,
+        "holds": 0,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": -1.2681463714034127,
+        "sampledServiceActorMin_m": -1.2681463714034127,
+        "events": [
+          {
+            "t": 2.55,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 8.55,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      },
+      "after": {
+        "status": "completed",
+        "completed": [
+          "T1"
+        ],
+        "simTime_s": 26.800000000000246,
+        "modelMinimum_m": 0.5000000000000001,
+        "overlaps": 0,
+        "requestedClearance_m": 0.12,
+        "service_s": 5.999999999999987,
+        "wait_s": 18.250000000000124,
+        "dispatchWait_s": 18.250000000000124,
+        "holds": 1,
+        "finalPosition_m": [
+          3.1300000000000003,
+          1.32,
+          0.0018475566905450044
+        ],
+        "goalError_m": 0.0018475566905450044,
+        "sampledActorMin_m": 0.8300000000410959,
+        "sampledServiceActorMin_m": 1.9220703851087964,
+        "events": [
+          {
+            "t": 0,
+            "kind": "wait",
+            "text": "T1 · 当前站位可停驻，等待人员让行至 18.25 s 后重检路线。",
+            "evidence": {
+              "model": "sinusoidal-dispatch-window-v1",
+              "goalId": "T1",
+              "holdFrom_m": [
+                3.1300000000000003,
+                1.32,
+                2.1
+              ],
+              "release_s": 18.25,
+              "holdActorMinimum_m": 0.8300000000000003,
+              "requiredMargin_m": 0.12
+            }
+          },
+          {
+            "t": 20.8,
+            "kind": "service_start",
+            "text": "交接位 · 到站作业 6.0 s"
+          },
+          {
+            "t": 26.8,
+            "kind": "service_complete",
+            "text": "交接位 · 到站作业完成"
+          }
+        ]
+      }
+    }
+  ]
+}

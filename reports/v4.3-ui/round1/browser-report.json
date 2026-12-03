@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "name": "default shift, maintenance selection and server preflight",
+      "pass": true
+    },
+    {
+      "name": "selected rule inspection and display toggle preserve rules",
+      "pass": true
+    },
+    {
+      "name": "actual preview shows timed service phase",
+      "pass": true
+    },
+    {
+      "name": "factory operations and onsite view",
+      "pass": true
+    },
+    {
+      "name": "390px mobile no page overflow",
+      "pass": true
+    },
+    {
+      "name": "legacy layout clears rules without deleting historical geometry",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}

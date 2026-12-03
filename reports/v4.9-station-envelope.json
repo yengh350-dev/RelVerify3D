@@ -1,0 +1,127 @@
+{
+  "source": "reports/v4.8-catalog-accuracy.json",
+  "sourceSha256": "93c097be9f3bdf2a82b6b054489134e8bfb4d59ca1e2c2a02439e95d5307b031",
+  "method": "Offline re-interpretation of frozen simulated arrival coordinates under a user-specified deterministic radial bound on relative position. The tested limits are assumptions.",
+  "criteria": [
+    {
+      "mode": "catalog",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 0,
+      "runs": 26,
+      "within": 0,
+      "outside": 100,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "catalog",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 1,
+      "runs": 26,
+      "within": 0,
+      "outside": 100,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "catalog",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 2,
+      "runs": 26,
+      "within": 0,
+      "outside": 100,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "catalog",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 5,
+      "runs": 26,
+      "within": 0,
+      "outside": 100,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "10mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 0,
+      "runs": 26,
+      "within": 100,
+      "outside": 0,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "10mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 1,
+      "runs": 26,
+      "within": 95,
+      "outside": 0,
+      "indeterminate": 5,
+      "missing": 1
+    },
+    {
+      "mode": "10mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 2,
+      "runs": 26,
+      "within": 0,
+      "outside": 0,
+      "indeterminate": 100,
+      "missing": 1
+    },
+    {
+      "mode": "10mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 5,
+      "runs": 26,
+      "within": 0,
+      "outside": 0,
+      "indeterminate": 100,
+      "missing": 1
+    },
+    {
+      "mode": "5mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 0,
+      "runs": 26,
+      "within": 100,
+      "outside": 0,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "5mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 1,
+      "runs": 26,
+      "within": 100,
+      "outside": 0,
+      "indeterminate": 0,
+      "missing": 1
+    },
+    {
+      "mode": "5mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 2,
+      "runs": 26,
+      "within": 99,
+      "outside": 0,
+      "indeterminate": 1,
+      "missing": 1
+    },
+    {
+      "mode": "5mm",
+      "tolerance_mm": 5,
+      "uncertainty_mm": 5,
+      "runs": 26,
+      "within": 0,
+      "outside": 0,
+      "indeterminate": 100,
+      "missing": 1
+    }
+  ]
+}

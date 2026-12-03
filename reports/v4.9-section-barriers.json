@@ -1,0 +1,20 @@
+{
+  "schema": "relverify3d.section-barrier.v1",
+  "algorithmSha256": "06e33e72c99271c06f36b575a69c7f0164610987699ac3019078674413fe1d90",
+  "contract": "Sufficient obstruction certificate on a separating axis-aligned section for up to 96 ground-fixture proxies. An absent proof is inconclusive. Sealed synthetic gate apertures are 16 mm smaller than the required diameter.",
+  "oracle": "Independent recursive distance-to-union bound from the 1-Lipschitz property; each accepted witness covers its continuous section. Non-certified randomly staggered layouts have no asserted connectivity label.",
+  "paired": {
+    "openLayouts": 48,
+    "openBlocked": 0,
+    "sealedLayouts": 48,
+    "sealedProven": 48
+  },
+  "mixed": {
+    "layouts": 256,
+    "proven": 95,
+    "unverified": 161,
+    "independentlyConfirmed": 95,
+    "maxPiecesInProof": 6,
+    "maxOracleIntervals": 265
+  }
+}

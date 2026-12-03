@@ -10,4 +10,5 @@ export const { enqueue, cancel, cancelMany, jobStatus } = createJobQueue({
   Worker,
   workerURL: new URL("./worker.mjs", import.meta.url),
   now,
+  maxRuntimeMs: Number(process.env.RV_JOB_TIMEOUT_MS || 300_000),
 });

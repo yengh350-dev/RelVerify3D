@@ -1,5 +1,17 @@
 import * as THREE from 'three';
 
+/** The synthetic worker faces the sampled trajectory and settles their limbs
+ * at a turn-around. Sampling simulation time also makes paused/replayed poses
+ * independent of browser frame rate. Local body forward is +Z.
+ */
+export function workerMotionFromSamples(before, after, time, sampleSpan = .04) {
+ const vx=(after[0]-before[0])/sampleSpan,vz=(after[2]-before[2])/sampleSpan;
+ const speed=Math.hypot(vx,vz),stride=Math.min(1,speed/1.2);
+ return {speed,heading:speed>1e-5?Math.atan2(vx,vz):null,
+  legAngles:[0,1].map(i=>Math.sin(time*5+i*Math.PI)*.25*stride),
+  armAngles:[0,1].map(i=>-Math.sin(time*5+i*Math.PI)*.20*stride)};
+}
+
 /** Dimensioned, synthetic AMR inside the existing 0.34 m planning radius. */
 export function buildIndustrialActor(v,type){
  if(type!=='robot'||v.world?.layout!=='industrial-v1')return false;
@@ -36,9 +48,17 @@ export function buildIndustrialWorker(v){
  v.box(body,0,1.15,0,.34,.5,.21,0xc9a135,.055);
  v.box(body,0,1.18,.112,.29,.31,.012,0xe6b840,.01);
  for(const y of [1.03,1.22])v.box(body,0,y,.125,.30,.032,.012,0xd6d9ce);
+ for(const side of [-1,1]){
+  v.box(body,side*.094,1.26,.125,.025,.21,.012,0xd6d9ce);
+  v.box(body,side*.087,1.10,.133,.075,.09,.015,0xbb922c,.006);
+ }
+ v.box(body,-.09,1.36,.129,.055,.08,.022,0x283d47,.008);
+ v.box(body,-.075,1.413,.129,.006,.035,.006,0x283d47);
  v.box(body,0,.89,0,.32,.08,.22,0x384751,.025);
  v.cylinder(body,0,1.48,0,.065,.14,0xba9273);
  const head=new THREE.Mesh(new THREE.SphereGeometry(.105,20,16),v.mat(0xbd977b));head.position.y=1.57;body.add(head);
+ v.box(body,0,1.585,.097,.165,.034,.025,0x526c78,.009,.3);
+ for(const side of [-1,1])v.box(body,side*.087,1.586,.048,.012,.018,.11,0x34434d,.004);
  const helmet=new THREE.Mesh(new THREE.SphereGeometry(.12,24,16,0,Math.PI*2,0,Math.PI/2),v.mat(0xdfb13c,.1,.45));helmet.position.y=1.60;helmet.castShadow=true;body.add(helmet);
  v.cylinder(body,0,1.60,0,.145,.025,0xdcae35);
  v.parts.legs=[];v.parts.workerArms=[];

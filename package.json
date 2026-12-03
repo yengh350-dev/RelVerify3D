@@ -1,6 +1,6 @@
 {
   "name": "relverify3d",
-  "version": "4.2.0",
+  "version": "4.15.0",
   "private": true,
   "type": "module",
   "description": "Full-stack embodied spatial research platform",
@@ -13,7 +13,8 @@
     "benchmark": "node tests/mission-benchmark.mjs",
     "benchmark:relations": "node tests/run-benchmark.mjs",
     "train": "python3 training/train_cost_model.py",
-    "generate": "node generate-samples.mjs"
+    "generate": "node generate-samples.mjs",
+    "benchmark:industrial": "node tests/industrial-planning-benchmark.mjs"
   },
   "engines": {
     "node": ">=22.13"

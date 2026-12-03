@@ -1,28 +1,14 @@
-# RelVerify3D 4.2 — 工业空间 AI Agent 仿真与评测平台
+# RelVerify3D 4.15 · 工业空间仿真与班次验收
 
-面向空间任务的本地全栈研究工作台：配置米制三维场景，运行任务规划与运动学仿真，复核空间关系，保存轨迹与证据，再进行同条件实验比较。
+一台搬运设备能否在规定班次内完成订单？RelVerify3D 让集成工程师在三维场景中验证路线和工位交接，让班组长用现场台账核对班前预测，让项目负责人从一次交付缺口追到具体班次、原始工单和修订依据。
 
-> 当前 Agent 由环境模型、规划算法、状态机和约束检查驱动。空间关系复核与移动任务是两个独立实验模块；统一证据—行动闭环、大模型决策和真实感知属于后续研究。
+[![RelVerify3D 平台总览](docs/media/v4.15-platform-overview.png)](docs/media/v4.15-platform-overview.png)
 
-[![系统总览](docs/media/system-overview.png)](docs/media/system-overview.png)
+[现场试点与计件口径](docs/INDUSTRIAL_PILOT.md) · [Agent 与仿真原理](docs/AI_AGENT_OVERVIEW.md) · [API 文档](docs/API.md) · [验收单 PDF 样张](reports/v4.14-ui/corrected-acceptance.pdf)
 
-[系统与 Agent 原理](docs/AI_AGENT_OVERVIEW.md) · [使用手册](docs/使用手册.md) · [API 文档](docs/API.md) · [开源来源](docs/SOURCES.md) · [完整运行包](https://github.com/yengh350-dev/RelVerify3D/releases/tag/v4.2.0)
+## 在本机运行
 
-介绍图由内置 imagegen 根据当前系统资料和界面参考排版合成，原始提示词与生成记录保存在 `docs/media/`；运行画面见下方截图。
-
-## 底层整体架构
-
-按当前 v4.2 源码绘制，展示浏览器、API 与权限、Worker 任务队列、运动与关系复核引擎、数据存储、离线训练和测试隔离之间的调用关系。图中区分当前实现与后续扩展。
-
-[![RelVerify3D 底层整体架构](docs/media/system-architecture.png)](docs/media/system-architecture.png)
-
-[查看高清 PNG（3600 × 3450）](docs/media/system-architecture.png) · [下载可编辑 SVG](docs/media/system-architecture.svg)
-
-## 安装与运行
-
-### 从源码启动
-
-先安装 Node.js ≥22.13（当前版本使用 Node 24.12 验证），然后：
+使用 Node.js 22.13 或更高版本。4.15.0 已在 Node.js 24.12.0 上验证。
 
 ```sh
 git clone https://github.com/yengh350-dev/RelVerify3D.git
@@ -31,15 +17,36 @@ npm ci --legacy-peer-deps
 npm start
 ```
 
-打开 `http://localhost:4390`，点击“直接进入测试”即可使用独立本机测试空间。首次正式使用可创建管理员，没有预置通用密码。仓库已包含构建后的网页；修改前端后运行 `npm run build`。
+打开 [本机工作台](http://localhost:4390)，点击 **直接进入测试**，即可免密码体验独立测试空间。首次正式使用时可在账号入口创建管理员。仓库包含已构建的前端，修改界面源码后运行 `npm run build`。
 
-### 完整 macOS 运行包
+## 从三维工单到班次复核
 
-前往 [Releases](https://github.com/yengh350-dev/RelVerify3D/releases/tag/v4.2.0) 下载 `RelVerify3D-v4.2.0-macOS.zip`。它包含本仓库内容、已安装 npm 依赖、macOS 通用 Node 运行时和介绍图片。解压后双击“启动软件.command”。Windows/Linux 使用源码安装方式，按目标系统重新安装依赖。
+| 角色 | 在平台中做什么 | 可以带走什么 |
+|---|---|---|
+| 工艺与集成工程师 | 从场景任务库选工单，核对坐标、设备尺寸和站点顺序，运行仿真并回放交接过程 | 带配置、轨迹和事件的实验记录 |
+| 班组长 | 班前冻结模型预测和原排班估算，班后登记实际交付、可供件数和台账来源 | 含目标、偏差和实绩版本的班次验收单 |
+| 项目负责人 | 从汇总进入误判、供单受限或缺报清单，打开原记录复核并跟踪更正 | 按归档和复核时点导出的 CSV |
 
-源码仓库不重复提交可安装的 `node_modules` 和大型 Node 可执行文件，这些文件完整保存在 Release 运行包中。账号数据库、密钥和个人上传内容不随仓库或安装包上传。
+[![三维工单、班前冻结、班后核对及版本更正的操作流程](docs/media/v4.15-workflow.png)](docs/media/v4.15-workflow.png)
 
-## 实际运行画面
+**越库搬运示例。** 目标为 680 件，模型预计完成 680 件。若本班可供 900 件、交付 600 件，且工况与计划一致，这班会出现在「平台误判达标（可比）」清单中，交付缺口为 80 件。若本班只下达 300 件且全部交付，则归入供单受限组；这些交接单能说明订单已交齐，设备在持续供单时的产能还需另行验证。数字来自演示台账。[操作与计算示例](docs/INDUSTRIAL_PILOT.md)
+
+### 实际界面
+
+桌面端可从「到期待回填」清单按到期时间逐班补录。点击图片可查看原图。
+
+[![桌面端的到期缺报清单，按最早到期排序](reports/v4.15-ui/overdue-review.png)](reports/v4.15-ui/overdue-review.png)
+
+<details>
+<summary>查看手机端的供单受限清单</summary>
+
+[![手机端显示班号、可供件数及实际交付](reports/v4.15-ui/mobile-demand-review.png)](reports/v4.15-ui/mobile-demand-review.png)
+
+</details>
+
+4.15.0 的桌面交付版通过 **394 项回归测试**，另以 12,000 条合成班次核对 36 个项目、归档与分组筛选组合。上述结果用于复核软件行为，工厂产能和预测误差需要独立现场班次验证。[回归记录](reports/v4.15-installed-regression.log) · [清单复算](reports/v4.15-scale.json) · [浏览器验收](reports/v4.15-installed.json)
+
+### 三维场景实拍
 
 | 工业仓储 | 加工车间 | 机械臂工位 |
 |---|---|---|
@@ -48,15 +55,50 @@ npm start
 
 这是在 v3 的三维与科研引擎基础上重建的本地全栈平台。项目、场景配置、资产、服务端仿真、空间关系复核、轨迹回放、实验比较、真实训练记录、成员权限和审计连接在同一个工作空间中。
 
-## 开始使用
 
-1. 安装 **Node.js 22.13+**（本次在 Node 24.12 测试）。
-2. macOS 双击 `启动软件.command`；Windows 双击 `启动软件.bat`。终端也可以运行 `npm start`。
-3. 打开 `http://localhost:4390`，点击“直接进入测试”即可免密码体验独立测试空间。正式使用可展开账号入口，首次访问创建管理员；没有预置通用密码。
-4. 进入总览后，可点击 **导入示例研究**：创建三个项目，并真正运行五次服务端实验。示例不是手写指标。
-5. 或创建自己的项目 → 场景与任务 → 三维仿真 → 保存配置 / 提交服务端实验 → 实验记录 → 三维回放 / 导出。
+## 系统架构
 
-首次缺少依赖时，启动器使用 `package-lock.json` 安装运行依赖。保持启动终端打开；Ctrl+C 停止服务。ZIP 不含个人数据库、认证密钥和测试账号。
+浏览器通过同源 API 读取项目与调度任务。正式仿真实验在独立 Worker 中执行，生成可回放的轨迹和空间约束证据。现场评估以可核查的仿真实验为依据，冻结预测并读取经人工核对的台账。空间关系复核可独立运行。
+
+```mermaid
+flowchart LR
+    A["React 与 Three.js 工作台"] --> B["Express API · 会话及项目权限"]
+    B --> C["运动仿真 Worker"]
+    B --> D["空间关系复核"]
+    C --> E["轨迹、事件及几何证据"]
+    E --> F["班次估算 · 冻结预测"]
+    G["现场签收单或 WMS 导出"] --> H["实绩登记及修订"]
+    F --> H
+    H --> I["复核清单 · PDF 打印与 CSV 交接"]
+    D --> J[("SQLite · 项目及证据")]
+    E --> J
+    H --> J
+    J --> I
+```
+
+[Agent 与仿真原理](docs/AI_AGENT_OVERVIEW.md) · [使用手册](docs/使用手册.md) · [开源资产来源](docs/SOURCES.md)
+
+<details>
+<summary>查看 4.2 历史架构图与介绍图</summary>
+
+[![RelVerify3D 4.2 底层整体架构](docs/media/system-architecture.png)](docs/media/system-architecture.png)
+
+[架构图 SVG](docs/media/system-architecture.svg) · [历史系统介绍图](docs/media/system-overview.png) · [4.2.0 历史运行包](https://github.com/yengh350-dev/RelVerify3D/releases/tag/v4.2.0)
+
+</details>
+
+## 4.3：可执行工业工况与连续运动检查
+
+新增日常作业/局部检修工况，将限速、禁入、到站作业、场景校核和三维显示连接起来。新任务默认启用日常作业，历史配置保留几何基线。
+
+- 实际执行区域限速、检修绕行和累计 21 秒默认到站作业；检查、保存、后台运行及回放使用同一规则快照。
+- 连续时间扫掠检查动态人员；已知路径上的提前制动、新局部预测检查与静态碰撞粗筛；最终拦截仍是理想停驻。
+- 60 组固定几何消融中，栅格路径成本全部一致，搜索扩展节点减少 **32.2%**。133 项自动化测试通过；12 组工业回合完成 5/5 目标并满足本模型检查。
+- 工况与校核页签、可定位规则标线、数值限速牌、检修隔离设施、作业倒计时、规则违规证据与可导出校核报告。
+
+[升级说明与仍存不足](docs/UPGRADE_V4_3.md) · [13 维度审计](reports/v4.3-critical-audit.md) · [可复现算法证据](reports/v4.3-industrial-algorithm-benchmark.json) · [后续研究设计](docs/INDUSTRIAL_RESEARCH_ROADMAP.md)
+
+本轮提高的是合成工业场景的规则、过程、规划和证据一致性。真实感知、接触动力学、多机调度、实厂标定与统一证据—行动 Agent 仍需继续研究。
 
 ## 4.2：工业空间与可执行任务布局
 
@@ -125,8 +167,3 @@ npm run dev
 
 详情见 `docs/使用手册.md`、`docs/API.md`、`docs/openapi.json`、`docs/SOURCES.md` 和 `THIRD_PARTY.md`。v3 文档保留为历史记录，以本 README 和 v4 文档为准。
 
-
-macOS 完整交付包包含 Node.js 24.12.0 通用运行时和锁定依赖，双击启动时优先使用包内运行时。Windows/Linux 需要自行安装 Node.js ≥22.13，并按锁文件安装对应平台依赖。包内 macOS 原生构建依赖只验证了当前 Mac。
-
-
-本次完整交付与适用边界见 reports/v4-VALIDATION.md。从包内 Node 和空数据目录启动的实际验证见 reports/v4-package-smoke.json。V2_GUIDE.md、V3_GUIDE.md、DESIGN.v2.md 和带 v2/v3 的报告保留为历史复现记录，当前入口与操作以本 README、docs/使用手册.md 和新版 DESIGN.md 为准。

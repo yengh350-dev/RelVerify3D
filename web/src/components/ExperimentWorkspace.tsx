@@ -1,7 +1,9 @@
+import { RerunHistory } from "./RerunEvidence";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
   ArrowRight,
+  ClipboardCheck,
   CheckCircle2,
   AlertCircle,
   Download,
@@ -17,7 +19,13 @@ import {
 import { get, post, http, errorText, download, downloadJSON } from "../api";
 import { DOMAINS, DEVICES } from "../../../dist/mission-engine.js";
 import { analyzeRun, compareRuns } from "../../../dist/experiment-analysis.js";
+import { comparisonLimit, orderingLabel } from "../../../dist/strategy-comparison.js";
+import { OPERATION_PROFILES } from "../../../dist/industrial-operations.js";
 import "../experiment-quality.css";
+import { PaceComparison } from "./PaceStudy";
+import HandoverRecord from "./HandoverRecord";
+import StationAccuracy from "./StationAccuracy";
+import RunDiagnostics from "./RunDiagnostics";
 type Any = any;
 const n = (v: Any, digits = 2) =>
   typeof v === "number" && Number.isFinite(v) ? v.toFixed(digits) : "未记录";
@@ -28,12 +36,6 @@ const time = (value: string) =>
     hour: "2-digit",
     minute: "2-digit",
   });
-const strategy: Any = {
-  euclidean: "直线距离排序",
-  exact: "逐点规划成本",
-  optimal: "整体任务顺序",
-  learned: "BARN 学习成本",
-};
 const active = (r: Any) => ["running", "queued"].includes(r?.status);
 export function RunStatus({ run }: { run: Any }) {
   const info = analyzeRun(run);
@@ -95,12 +97,13 @@ export default function ExperimentWorkspace({
   const [list, setList] = useState<Any>(null),
     [error, setError] = useState(""),
     [loading, setLoading] = useState(false);
-  const [run, setRun] = useState<Any>(null),
+  const [detail, setRun] = useState<Any>(null),
     [detailError, setDetailError] = useState(""),
     [busy, setBusy] = useState(false);
-  const [ids, setIds] = useState<string[]>(() =>
-    (params.get("compare") || "").split(",").filter(Boolean).slice(0, 4),
-  );
+  const run = detail?.id === rid ? detail : null;
+  const compareParam = params.get("compare") || "";
+  const ids = useMemo(() => [...new Set(compareParam.split(",").filter(Boolean))].slice(0, comparisonLimit), [compareParam]);
+  const [exporting, setExporting] = useState(false);
   const [selected, setSelected] = useState<Any[]>([]),
     [selectionError, setSelectionError] = useState(""),
     [baseline, setBaseline] = useState("");
@@ -114,12 +117,8 @@ export default function ExperimentWorkspace({
   useEffect(() => {
     setPage(1);
   }, [scope, projectId]);
-  useEffect(() => {
-    const value = params.get("compare");
-    if (value)
-      setIds([...new Set(value.split(",").filter(Boolean))].slice(0, 4));
-  }, [params.get("compare")]);
-  const queryPath =
+  const noProject = scope === "project" && !projectId;
+  const queryPath = noProject ? null :
     "/runs?" +
     new URLSearchParams({
       page: String(page),
@@ -130,17 +129,22 @@ export default function ExperimentWorkspace({
   useEffect(() => {
     const controller = new AbortController();
     let timer: ReturnType<typeof setTimeout>;
-    setLoading(true);
+    setList(null);
     setError("");
+    setLoading(Boolean(queryPath));
+    if (!queryPath) return;
     const load = async () => {
       try {
         const r = await http.get(queryPath, { signal: controller.signal });
         if (controller.signal.aborted) return;
-        setList({ items: r.data.data, ...r.data.meta });
+        setList({ path: queryPath, items: r.data.data, ...r.data.meta });
         setError("");
         if (r.data.data.some(active)) timer = setTimeout(load, 1800);
       } catch (e) {
-        if (!controller.signal.aborted) setError(errorText(e));
+        if (!controller.signal.aborted) {
+          setList(null);
+          setError(errorText(e));
+        }
       } finally {
         if (!controller.signal.aborted) setLoading(false);
       }
@@ -161,10 +165,14 @@ export default function ExperimentWorkspace({
       try {
         const r = await http.get("/runs/" + rid, { signal: controller.signal });
         if (controller.signal.aborted) return;
+        setDetailError("");
         setRun(r.data.data);
         if (active(r.data.data)) timer = setTimeout(load, 1500);
       } catch (e) {
-        if (!controller.signal.aborted) setDetailError(errorText(e));
+        if (!controller.signal.aborted) {
+          setRun(null);
+          setDetailError(errorText(e));
+        }
       }
     };
     load();
@@ -179,20 +187,29 @@ export default function ExperimentWorkspace({
     setSelected([]);
     setSelectionError("");
     if (!ids.length) return;
+    const finished = new Map<string, Any>();
     const load = async () => {
       try {
         const rows = await Promise.all(
-          ids.map((id) =>
-            http
-              .get("/runs/" + id, { signal: controller.signal })
-              .then((r) => r.data.data),
-          ),
+          ids.map(async (id) => {
+            if (finished.has(id)) return finished.get(id);
+            const response = await http.get("/runs/" + encodeURIComponent(id), {
+              params: { view: "comparison" }, signal: controller.signal,
+            });
+            const row = response.data.data;
+            if (!active(row)) finished.set(id, row);
+            return row;
+          }),
         );
         if (controller.signal.aborted) return;
+        setSelectionError("");
         setSelected(rows);
         if (rows.some(active)) timer = setTimeout(load, 1800);
       } catch (e) {
-        if (!controller.signal.aborted) setSelectionError(errorText(e));
+        if (!controller.signal.aborted) {
+          finished.clear(); setSelected([]);
+          setSelectionError(errorText(e));
+        }
       }
     };
     load();
@@ -200,7 +217,7 @@ export default function ExperimentWorkspace({
       controller.abort();
       clearTimeout(timer);
     };
-  }, [ids.join(","), revision]);
+  }, [ids, revision]);
   const ordered = useMemo(
     () =>
       baseline && selected.some((r) => r.id === baseline)
@@ -212,24 +229,40 @@ export default function ExperimentWorkspace({
     [selected, baseline],
   );
   const comparison: Any = useMemo(() => compareRuns(ordered), [ordered]);
-  const toggle = (id: string) =>
-    setIds((v) =>
-      v.includes(id)
-        ? v.filter((x) => x !== id)
-        : v.length < 4
-          ? [...v, id]
-          : v,
-    );
-  const closeSelection = () => {
-    setIds([]);
-    setBaseline("");
+  function updateSelection(next: string[]) {
     const p = new URLSearchParams(params);
-    p.delete("compare");
+    if (next.length) p.set("compare", next.join(","));
+    else p.delete("compare");
     setParams(p);
+  }
+  const toggle = (id: string) => updateSelection(ids.includes(id)
+    ? ids.filter((value) => value !== id)
+    : ids.length < comparisonLimit ? [...ids, id] : ids);
+  const closeSelection = () => {
+    setBaseline("");
+    updateSelection([]);
   };
+  const selectionReady = selected.length === ids.length && selected.every((r, i) => r.id === ids[i]);
+  async function exportComparison() {
+    setExporting(true);
+    try {
+      const runs = await Promise.all(ordered.map((r) => get("/runs/" + encodeURIComponent(r.id))));
+      downloadJSON({
+        schema: "relverify3d.comparison.v1",
+        exportedAt: new Date().toISOString(),
+        analysis: compareRuns(runs),
+        runs,
+      }, "RelVerify3D-策略对照与依据.json");
+    } catch (e) {
+      notify(errorText(e));
+    } finally {
+      setExporting(false);
+    }
+  }
+  const visibleList = list?.path === queryPath ? list : null;
   const info: Any = run ? analyzeRun(run) : null;
   const canEdit =
-    projects.find((p: Any) => p.id === run?.projectId)?.canEdit !== false;
+    projects.some((p: Any) => p.id === run?.projectId && p.canEdit);
   return (
     <div className="page experiment-workspace">
       <div className="page-heading">
@@ -262,7 +295,7 @@ export default function ExperimentWorkspace({
           <option value="project">当前项目</option>
           <option value="all">所有可访问项目</option>
         </select>
-        <span>{list?.total ?? 0} 条记录</span>
+        <span>{visibleList ? visibleList.total + " 条记录" : "—"}</span>
         <button className="quiet" onClick={refresh} disabled={loading}>
           <RotateCcw size={15} />
           刷新
@@ -276,7 +309,13 @@ export default function ExperimentWorkspace({
           </button>
         </Message>
       )}
-      {!list && loading ? (
+      {noProject ? (
+        <div className="empty">
+          <h3>尚未选择当前项目</h3>
+          <p>选择项目后可查看该项目的实验，也可以查看所有可访问项目的记录。</p>
+          <button className="secondary" onClick={() => setScope("all")}>查看所有可访问项目</button>
+        </div>
+      ) : !visibleList && loading ? (
         <p role="status" className="muted">
           正在读取实验…
         </p>
@@ -295,7 +334,7 @@ export default function ExperimentWorkspace({
               </tr>
             </thead>
             <tbody>
-              {list?.items?.map((r: Any) => {
+              {visibleList?.items?.map((r: Any) => {
                 const a = analyzeRun(r);
                 return (
                   <tr key={r.id} className={r.id === rid ? "selected-row" : ""}>
@@ -304,14 +343,14 @@ export default function ExperimentWorkspace({
                         type="checkbox"
                         aria-label={"对照 " + r.name}
                         checked={ids.includes(r.id)}
-                        disabled={ids.length >= 4 && !ids.includes(r.id)}
+                        disabled={ids.length >= comparisonLimit && !ids.includes(r.id)}
                         onChange={() => toggle(r.id)}
                       />
                     </td>
                     <td>
                       <strong>{r.name}</strong>
                       <small>
-                        {strategy[r.config.ordering]} ·{" "}
+                        {orderingLabel(r.config.ordering, r.config.device)} ·{" "}
                         {DOMAINS[r.config.domain]?.name} ·{" "}
                         {DEVICES[r.config.device]?.name}
                       </small>
@@ -347,7 +386,7 @@ export default function ExperimentWorkspace({
               })}
             </tbody>
           </table>
-          {!list?.items?.length && !error && (
+          {!visibleList?.items?.length && !error && (
             <div className="empty">
               <h3>{search ? "没有匹配的实验" : "尚未提交实验"}</h3>
               <p>
@@ -362,7 +401,7 @@ export default function ExperimentWorkspace({
           )}
         </div>
       )}
-      {list?.total > 25 && (
+      {visibleList?.total > 25 && (
         <nav className="experiment-pagination" aria-label="实验记录分页">
           <button
             className="secondary"
@@ -373,13 +412,13 @@ export default function ExperimentWorkspace({
             上一页
           </button>
           <span>
-            第 {page} / {Math.max(1, list.pages || Math.ceil(list.total / 25))}{" "}
+            第 {page} / {Math.max(1, visibleList.pages || Math.ceil(visibleList.total / 25))}{" "}
             页
           </span>
           <button
             className="secondary"
             disabled={
-              page >= (list.pages || Math.ceil(list.total / 25)) || loading
+              page >= (visibleList.pages || Math.ceil(visibleList.total / 25)) || loading
             }
             onClick={() => setPage((p) => p + 1)}
           >
@@ -393,26 +432,16 @@ export default function ExperimentWorkspace({
           <div className="section-heading">
             <div>
               <h2>策略对照</h2>
-              <p>已选择 {ids.length} / 4 条，可跨页选择。</p>
+              <p>已选择 {ids.length} / {comparisonLimit} 条，可跨页选择。</p>
             </div>
             <div className="heading-actions">
               <button
                 className="secondary"
-                disabled={selected.length !== ids.length || selected.length < 2}
-                onClick={() =>
-                  downloadJSON(
-                    {
-                      schema: "relverify3d.comparison.v1",
-                      exportedAt: new Date().toISOString(),
-                      analysis: comparison,
-                      runs: ordered,
-                    },
-                    "RelVerify3D-策略对照与依据.json",
-                  )
-                }
+                disabled={!selectionReady || selected.length < 2 || exporting || !!selectionError}
+                onClick={exportComparison}
               >
                 <Download size={16} />
-                导出对照与依据
+                {exporting ? "正在导出完整记录…" : "导出对照与依据"}
               </button>
               <button className="quiet" onClick={closeSelection}>
                 <X size={16} />
@@ -421,9 +450,9 @@ export default function ExperimentWorkspace({
             </div>
           </div>
           {selectionError ? (
-            <Message error>{selectionError}</Message>
-          ) : selected.length < ids.length ? (
-            <p role="status">正在读取完整实验依据…</p>
+            <Message error>{selectionError} <button className="quiet" onClick={refresh}>重试</button></Message>
+          ) : !selectionReady ? (
+            <p role="status">正在读取对照指标与场景条件…</p>
           ) : selected.length < 2 ? (
             <p className="muted">
               再选择一条实验，系统会检查任务条件与结果有效性。
@@ -498,7 +527,7 @@ export default function ExperimentWorkspace({
                       <th>评价项</th>
                       {ordered.map((r) => (
                         <th key={r.id}>
-                          {strategy[r.config.ordering]}
+                          {orderingLabel(r.config.ordering, r.config.device)}
                           <small>{r.name}</small>
                         </th>
                       ))}
@@ -531,6 +560,10 @@ export default function ExperimentWorkspace({
                       ["expanded", "扩展节点"],
                       ["collisions", "包络碰撞次数"],
                       ["minClearance", "最小包络间距 / m"],
+                      ["serviceTime_s", "到站作业 / s"],
+                      ["waitTime_s", "停驻等待 / s"],
+                      ["zoneViolationCount", "区域超速次数"],
+                      ["emergencyStops", "理想停驻次数"],
                     ].map(([key, label]) => (
                       <tr key={key}>
                         <th>{label}</th>
@@ -538,7 +571,7 @@ export default function ExperimentWorkspace({
                           <td key={r.id}>
                             {n(
                               analyzeRun(r).metrics[key],
-                              ["expanded", "collisions"].includes(key) ? 0 : 2,
+                              ["expanded", "collisions", "zoneViolationCount", "emergencyStops"].includes(key) ? 0 : 2,
                             )}
                           </td>
                         ))}
@@ -577,7 +610,7 @@ export default function ExperimentWorkspace({
           <div className="section-heading">
             <div>
               <h2>{run?.name || "实验详情"}</h2>
-              <p>{run?.id || rid}</p>
+              <p>{run && projects.find((p: Any) => p.id === run.projectId)?.name} {run && "· "}{run?.id || rid}</p>
             </div>
             <button
               className="icon"
@@ -592,7 +625,7 @@ export default function ExperimentWorkspace({
             </button>
           </div>
           {detailError ? (
-            <Message error>{detailError}</Message>
+            <Message error>{detailError} <button className="quiet" onClick={refresh}>重试</button></Message>
           ) : !run ? (
             <p role="status">正在读取实验…</p>
           ) : (
@@ -608,12 +641,17 @@ export default function ExperimentWorkspace({
                     三维回放
                   </Link>
                 )}
+                {canEdit && run.status === "completed" && ["robot", "car", "drone"].includes(run.config?.device) && (
+                  <Link className="button secondary" to={"/field-pilot?" + new URLSearchParams({project: run.projectId, run: run.id})}>
+                    <ClipboardCheck size={16}/>评估本次工单的班次产能
+                  </Link>
+                )}
                 <Link
                   className="button secondary"
                   to={"/simulate?copyRun=" + run.id}
                 >
                   <RotateCcw size={16} />
-                  复制配置再运行
+                  {canEdit ? "复制配置再运行" : "查看复跑配置"}
                 </Link>
                 <button
                   className="secondary"
@@ -650,6 +688,7 @@ export default function ExperimentWorkspace({
                 )}
               </div>
               {run.error && <Message error>{run.error}</Message>}
+              {run.sourceRunId && <RerunHistory key={run.id} run={run}/>}
               {run.result && (
                 <div className="result-explanation">
                   <h3>本次结果说明</h3>
@@ -679,10 +718,11 @@ export default function ExperimentWorkspace({
                     {[
                       ["场景", DOMAINS[run.config.domain]?.name],
                       ["设备", DEVICES[run.config.device]?.name],
-                      ["策略", strategy[run.config.ordering]],
+                      ["策略", orderingLabel(run.config.ordering, run.config.device)],
                       ["间距", n(run.config.margin) + " m"],
                       ["速度倍率", n(run.config.speed)],
                       ["移动障碍", run.config.dynamic ? "启用" : "关闭"],
+                      ["工业工况", OPERATION_PROFILES[run.config.operationProfile || "baseline"]?.name || "未知"],
                       [
                         "场景来源",
                         run.scenarioId ? "已保存配置快照" : "独立配置快照",
@@ -705,7 +745,16 @@ export default function ExperimentWorkspace({
                         ["规划耗时", n(info.metrics.planningMS) + " ms"],
                         ["最小包络间距", n(info.metrics.minClearance) + " m"],
                         ["包络碰撞", n(info.metrics.collisions, 0)],
+                        ...(run.result.world?.operations ? [
+                          ["到站作业", n(info.metrics.serviceTime_s) + " s"],
+                          ["停驻等待", n(info.metrics.waitTime_s) + " s"],
+                          ["区域超速", n(info.metrics.zoneViolationCount, 0) + " 次"],
+                          ["监控紧急拦截", n(info.metrics.emergencyStops, 0) + " 次（非物理制动）"],
+                        ] : []),
                         ["计量版本", info.metricVersion],
+                        ...(run.config.domain === "barn" && run.config.ordering === "learned" ? [
+                          ["成本模型指纹", run.result.costModelHash?.slice(0, 12) || "未记录"],
+                        ] : []),
                       ].map(([label, value]) => (
                         <div key={label}>
                           <dt>{label}</dt>
@@ -723,18 +772,10 @@ export default function ExperimentWorkspace({
               {run.result && (
                 <>
                   <TelemetryPlot rows={run.result.telemetry} />
-                  <details className="event-table" open>
-                    <summary>
-                      关键事件（{run.result.events?.length || 0}）
-                    </summary>
-                    {run.result.events?.map((e: Any, i: number) => (
-                      <div key={i}>
-                        <time>{n(e.t, 1)} s</time>
-                        <span>{e.kind}</span>
-                        <p>{e.text}</p>
-                      </div>
-                    ))}
-                  </details>
+                  <HandoverRecord key={"handover-"+run.id} run={run}/>
+                  <PaceComparison key={"pace-"+run.id} run={run}/>
+                  <StationAccuracy key={"accuracy-"+run.id} run={run}/>
+                  <RunDiagnostics key={run.id} run={run} />
                   <div className="boundary-note">
                     <AlertCircle size={20} />
                     <p>

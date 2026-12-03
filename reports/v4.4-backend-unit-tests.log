@@ -1,0 +1,30 @@
+(node:22414) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ cancel commits before worker termination and ignores delayed progress/results (1.150708ms)
+✔ project cancellation does not start the project's queued jobs (0.58075ms)
+✔ a finished result cannot be rewritten by cancellation or a late worker error (0.189042ms)
+✔ GLB admits a complete BIN-backed asset and embedded data URI (0.93525ms)
+✔ GLB rejects the previously accepted header-only file and wrong version (0.255417ms)
+✔ GLB rejects malformed chunks and truncated BIN even when total length is rewritten (0.107333ms)
+✔ GLB rejects external buffers/textures and out-of-bounds views (0.163125ms)
+✔ PLY admits complete ASCII and both binary byte orders (0.496125ms)
+✔ PLY rejects fake headers, truncated elements, nonfinite coordinates and extra data (0.133375ms)
+✔ PLY accepts valid mesh indices and rejects nonexistent vertex references (0.121166ms)
+✔ SPLAT rejects nonfinite positions and negative scales; JSON is parsed (0.319125ms)
+✔ upload validation worker preserves errors, cancellation and bounded admission (49.617875ms)
+✔ preflight retains terminating workers in its two-slot limit and removes response listeners (1.281ms)
+✔ preflight timeout and constructor failure restore capacity (22.501042ms)
+(node:22417) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ wall-clock timeout frees the slot and preserves failure after late messages (48.552292ms)
+✔ settled worker retains its concurrency slot until termination completes (3.084542ms)
+✔ cancelling a running job does not let a new enqueue overtake its terminating worker (2.1475ms)
+✔ invalid progress never contaminates recorded results (0.514ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88.734042

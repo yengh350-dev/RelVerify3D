@@ -1,0 +1,44 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const fs=require('node:fs/promises'),assert=require('node:assert/strict');
+const {resolve,join}=require('node:path'),{tmpdir}=require('node:os'),{fork}=require('node:child_process'),{once}=require('node:events');
+(async()=>{
+ const root=process.env.RV_APP_ROOT || resolve(__dirname,'..'),store=await fs.mkdtemp(join(tmpdir(),'rv410-revision-')),port=process.env.RV_QA_PORT||'4898',base='http://127.0.0.1:'+port;
+ const service=fork(join(root,'server/index.mjs'),[],{cwd:root,env:{...process.env,PORT:port,RV_STORAGE:store,RV_ORIGIN:base,RV_TEST_MODE:'1'},stdio:['ignore','ignore','inherit','ipc']});
+ const exit=once(service,'exit');let browser;
+ try{
+  await Promise.race([once(service,'message',{signal:AbortSignal.timeout(90000)}),exit.then(()=>{throw Error('service failed')})]);
+  browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+  const page=await browser.newPage({viewport:{width:1380,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const headers={'X-RV-Client':'web'};const project=await page.request.post(base+'/api/v1/projects',{headers,data:{name:'轮班场地复核',domain:'warehouse'}});
+  assert.equal(project.status(),201);const pid=(await project.json()).data.id;
+  const task=base+'/verification?task=rel-receiving-intake';
+  await page.goto(base);await page.evaluate(id=>localStorage.setItem('rv.project',id),pid);await page.goto(task);
+  await page.getByLabel('环境变化').selectOption('handover');const phase=page.getByRole('region',{name:'交班版本与观察'});
+  await phase.getByText(/版本 1.*交班前/).waitFor();
+  const advanced=page.locator('details').filter({has:page.locator('summary').filter({hasText:'回合参数'})});await advanced.locator('summary').click();
+  await page.getByLabel('观察预算').fill('1');
+  const supplement=page.locator('details').filter({has:page.locator('summary').filter({hasText:'补证建议'})});
+  await supplement.locator('summary').click();
+  await page.getByLabel('补证视点').selectOption('V01');await page.getByRole('button',{name:'在此视点观察'}).click();
+  await phase.getByText(/版本 2.*交班后/).waitFor();
+  assert.ok((await page.locator('.relation-outcome').innerText()).includes('0 / 3'));
+  await page.getByRole('button',{name:'增加一次预算并保留已观测证据'}).click();
+  await page.getByLabel('补证视点').selectOption('V01');await page.getByRole('button',{name:'在此视点观察'}).click();
+  const waitSave=()=>page.waitForResponse(r=>r.request().method()==='POST' && r.url().endsWith('/relation-checks'));
+  let response=waitSave();await page.getByRole('button',{name:'保存当前观察记录',exact:true}).click();
+  const first=(await (await response).json()).data;
+  assert.deepEqual(first.config.observationViews,['V01','V01']);assert.deepEqual(first.result.run.steps.map(s=>s.sceneVersion),[1,2]);
+  assert.equal(first.result.outcome,'inconclusive');
+  await page.goto(base+'/verification?check='+first.id);await page.getByText('判定的场地版本',{exact:true}).waitFor();
+  const link=page.getByRole('link',{name:'用此配置新建回合'});await link.click();await page.getByRole('button',{name:'按原视点序列重放'}).click();
+  response=waitSave();await page.getByRole('button',{name:'保存当前观察记录',exact:true}).click();
+  const replay=(await (await response).json()).data;assert.equal(replay.config.sourceCheckId,first.id);
+  assert.deepEqual(replay.result.run.steps,first.result.run.steps);assert.deepEqual(replay.result.run.revisionNotices,first.result.run.revisionNotices);
+  await page.goto(task);await page.getByLabel('环境变化').selectOption('handover');await page.getByRole('button',{name:'观察至停止'}).click();
+  await phase.getByText(/版本 2.*交班后/).waitFor();
+  response=waitSave();await page.getByRole('button',{name:'运行并保存完整回合',exact:true}).click();
+  const auto=(await (await response).json()).data;assert.equal(auto.result.outcome,'no-match');
+  await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  assert.deepEqual(errors,[]);console.log(JSON.stringify({oneViewFresh:0,dependencies:3,manualViews:first.config.observationViews,replayedSameEvidence:true,automaticViews:auto.result.run.used,automaticOutcome:auto.result.outcome,mobileWidth:390,pageErrors:errors}));
+ }finally{try{await browser?.close()}finally{service.kill('SIGTERM');await exit;await fs.rm(store,{recursive:true,force:true});}}
+})().catch(e=>{console.error(e);process.exitCode=1});

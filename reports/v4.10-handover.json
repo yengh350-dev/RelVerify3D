@@ -1,0 +1,332 @@
+{
+  "schema": "relverify3d.handover-benchmark.v1",
+  "hashes": {
+    "mission-engine.js": "651b7d902ab66b0822d9d3e60b754e64a1936dab545ce254aa952640a3ae5dda",
+    "handover-review.js": "4c949d1d4372c4cc0a58d577c14ed1d2a9d4e201396aada199089bbe6565efd3",
+    "experiment-analysis.js": "d412961905c347034b75ddf46b00656c2e8ff2602fac90e730ed8dcf74403a1d"
+  },
+  "scope": "Actual server workers, synthetic catalog layouts. Ledger residuals compare leg sums against independently accumulated worker totals. A worker terminal status can still carry an incomplete mission.",
+  "historical": {
+    "archivedVersion": "4.9.0",
+    "originalAnalysis": "success",
+    "oldLedger": "unavailable",
+    "currentAnalysis": "success",
+    "currentLedger": "verified"
+  },
+  "rows": [
+    {
+      "id": "wh-crossdock-merge",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-crossdock-divert",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-crossdock-flight",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-returns-grade",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-quarantine-detour",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 3,
+      "completedLegs": 3,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-rack-cycle",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 3,
+      "completedLegs": 3,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "wh-handoff-window",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-kit-join",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-line-clear",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-assembly-aerial",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-metrology-transfer",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-metrology-samples",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-staggered-supply",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "unsafe",
+      "legs": 5,
+      "completedLegs": 5,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "mf-maintenance-scan",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "cp-south-road",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 2,
+      "completedLegs": 2,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "cp-depot-dispatch",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "cp-gate-perimeter",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "cp-counterflow",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "unsafe",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "cp-depot-dock",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "pv-row-sweep",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "pv-tower-height",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "pv-inverter-round",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "pv-storage-overflight",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "pv-crossing-return",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "bn-portal",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 3,
+      "completedLegs": 3,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "bn-sequence",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "bn-model-join",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 3,
+      "completedLegs": 3,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    },
+    {
+      "id": "bn-tight-loop",
+      "taskStatus": "completed",
+      "reviewStatus": "verified",
+      "analysis": "success",
+      "legs": 4,
+      "completedLegs": 4,
+      "distanceResidual_m": 0,
+      "dwellResidual_s": 0
+    }
+  ],
+  "summary": {
+    "orders": 28,
+    "verified": 28,
+    "partial": 0,
+    "completedLegs": 107,
+    "largestDistanceResidual_m": 0,
+    "largestDwellResidual_s": 0
+  },
+  "partialTimeout": {
+    "missionState": "timeout",
+    "review": "partial",
+    "legs": [
+      {
+        "id": "T1",
+        "complete": true,
+        "served_s": 119.99999999999532
+      },
+      {
+        "id": "T2",
+        "complete": true,
+        "served_s": 120.000000000025
+      },
+      {
+        "id": "T3",
+        "complete": false,
+        "served_s": 52.350000000011875
+      }
+    ]
+  },
+  "explicitZero": {
+    "id": "T1",
+    "served_s": 0,
+    "review": "verified"
+  }
+}

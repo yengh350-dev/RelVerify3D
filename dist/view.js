@@ -9,17 +9,143 @@ function box(parent,size,pos,color,radius=0){const geometry=new THREE.BoxGeometr
 function cylinder(parent,radius,height,pos,color){const mesh=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,height,24),material(color));mesh.position.set(...pos);mesh.castShadow=true;mesh.receiveShadow=true;parent.add(mesh);return mesh;}
 function dispose(group){group.traverse(o=>{o.geometry?.dispose();if(o.material){for(const m of Array.isArray(o.material)?o.material:[o.material]){if(![...materials.values()].includes(m)){m.map?.dispose();m.dispose?.();}}}});}
 
+const surfaces={
+ receiving:['#bac3c8','#6e8394','#c79d56'],coldstore:['#ced8d8','#a6bfc7','#4f879d'],
+ assembly:['#aeb9bb','#819898','#cc9f57'],pumpbay:['#a0acaf','#72898e','#599395'],
+ concourse:['#cec9bd','#a1adb8','#688ea7'],baggage:['#b5bfc3','#7c909d','#cc9c55'],
+ metrology:['#c3ced0','#a0b4bf','#648b9e'],
+};
+function buildCellShell(group,kind){
+ const [floor,panel,accent]=surfaces[kind];
+ box(group,[8.12,.18,8.12],[0,-.096,0],floor);
+ const pitch=kind==='concourse'?.8:1;
+ for(let u=-4+pitch;u<3.99;u+=pitch){
+   box(group,[.012,.004,8],[u,-.004,0],'#8c989c');
+   box(group,[8,.004,.012],[0,-.004,u],'#8c989c');
+ }
+ for(let i=0;i<8;i++){
+   box(group,[.976,2.5,.08],[i-3.5,1.22,-4.04],panel);
+   box(group,[.08,2.5,.976],[-4.04,1.22,i-3.5],panel);
+ }
+ for(const y of [.14,1.48]){
+   box(group,[8,.075,.08],[0,y,-3.98],accent);box(group,[.08,.075,8],[-3.98,y,0],accent);
+ }
+ if(kind==='receiving'||kind==='baggage'){
+   for(let i=0;i<15;i++)box(group,[2.15,.12,.07],[-.85,.08+i*.14,-3.95],i%2?'#97a2a7':'#aeb8ba');
+ }else if(kind==='pumpbay'||kind==='assembly'){
+   for(const y of [1.8,2.04]){const pipe=cylinder(group,.06,7.76,[0,y,-3.89],accent);pipe.rotation.z=Math.PI/2;}
+ }else{
+   for(const x of [-2.65,-.35,1.95]){
+     box(group,[1.38,.69,.035],[x,1.73,-3.96],'#485f71');
+     box(group,[1.29,.6,.035],[x,1.73,-3.93],kind==='coldstore'?'#d6e3e6':'#a9c0ca');
+   }
+ }
+}
+function buildEquipment(g,o,cell){
+ const [w,h,d]=o.size,c=o.color,steel='#596874',trim='#c8d0d1',dark='#394956';
+ const slab=(a,b,e,x,y,z,coat)=>box(g,[a,b,e],[x,y,z],coat);
+ function legs(top,foot=0){for(const x of [-w*.4,w*.4])for(const z of [-d*.38,d*.38])slab(w*.055,top-foot,d*.055,x,(top+foot)/2,z,steel);}
+ switch(o.category){
+   case 'zone':
+     slab(w,h*.18,d,0,h*.09,0,'#b7cbd1');
+     for(const x of [-1,1])slab(.055,h*.3,d,x*(w-.055)/2,h*.83,0,c);
+     for(const z of [-1,1])slab(w,h*.3,.055,0,h*.83,z*(d-.055)/2,c);
+     for(let i=0;i<4;i++)slab(w*.08,.003,.045,-w*.31+i*w*.2,h*.4,-d*.36,'#f2e8bc');
+     break;
+   case 'pallet':
+     for(const z of [-d*.38,0,d*.38])slab(w,h*.20,d*.18,0,h*.1,z,'#866849');
+     for(const x of [-w*.38,0,w*.38])slab(w*.13,h*.6,d,x,h*.5,0,c);
+     for(let i=0;i<6;i++)slab(w*.14,h*.2,d,w*(i/6-5/12),h*.9,0,c);
+     break;
+   case 'cart':
+     for(const x of [-w*.37,w*.37])for(const z of [-d*.34,d*.34]){
+       const r=Math.min(w,d)*.095;const wheel=cylinder(g,r,w*.08,[x,r,z],dark);wheel.rotation.z=Math.PI/2;
+     }
+     legs(h*.9,h*.14);
+     for(const y of [.19,.59,.88])slab(w,h*.045,d,0,h*y,0,c);
+     slab(w*.94,h*.07,d*.055,0,h*.965,-d*.41,steel);break;
+   case 'bin':
+     slab(w,.06,d,0,.03,0,c);
+     for(const x of [-1,1])slab(w*.07,h,d,x*w*.465,h/2,0,c);
+     for(const z of [-1,1]){
+       slab(w,h*.8,d*.065,0,h*.4,z*d*.465,c);
+       slab(w*.26,h*.17,.012,0,h*.46,z*d*.499,trim);
+     }
+     break;
+   case 'bollard':{
+     const r=Math.min(w,d)*.36;cylinder(g,Math.min(w,d)/2,.05,[0,.025,0],steel);
+     cylinder(g,r,h-.05,[0,(h+.05)/2,0],c);
+     cylinder(g,r*1.01,.09,[0,h*.76,0],dark);break;
+   }
+   case 'conveyor':
+     legs(h*.83);for(const x of [-1,1])slab(w*.065,h*.13,d,x*w*.466,h*.89,0,steel);
+     for(let i=0;i<14;i++){
+       const radius=Math.min(d*.025,h*.05);
+       const roller=cylinder(g,radius,w*.88,[0,h-radius,d*(i+.5)/14-d/2],i%2?trim:'#a7b5ba');roller.rotation.z=Math.PI/2;
+     } break;
+   case 'instrument':
+     slab(w,h*.13,d,0,h*.065,0,c);slab(w*.18,h*.68,d*.24,0,h*.45,-d*.23,steel);
+     slab(w*.88,h*.24,d*.56,0,h*.84,-d*.12,c);slab(w*.59,h*.14,.018,0,h*.85,d*.17,dark);
+     slab(w*.53,h*.035,d*.51,0,h*.65,d*.14,trim);break;
+   case 'kiosk':
+     slab(w*.98,h*.045,d,0,h*.023,0,steel);slab(w*.70,h*.90,d*.63,0,h*.49,-d*.06,c);
+     slab(w,h*.43,d*.36,0,h*.785,d*.12,steel);slab(w*.82,h*.26,.018,0,h*.80,d*.31,'#496e86');
+     slab(w*.52,.022,d*.24,0,h*.58,d*.32,trim);break;
+   case 'pump':{
+     slab(w,.085,d,0,.043,0,steel);
+     const motor=cylinder(g,d*.30,w*.56,[-w*.17,h*.43,0],c);motor.rotation.z=Math.PI/2;
+     const casing=cylinder(g,d*.39,w*.26,[w*.25,h*.44,0],c);casing.rotation.z=Math.PI/2;
+     for(const x of [-.37,-.28,-.19,-.1]){const fin=cylinder(g,d*.33,.025,[x*w,h*.43,0],steel);fin.rotation.z=Math.PI/2;}
+     cylinder(g,d*.10,h*.37,[w*.25,h*.79,0],c);cylinder(g,d*.19,.048,[w*.25,h-.024,0],trim);
+     break;
+   }
+   case 'shelf':
+     if(!cell)return false;
+     legs(h);for(const y of [.08,.42,.75,.98])slab(w,h*.035,d,0,h*y,0,c);break;
+   case 'desk':
+     if(!cell)return false;
+     legs(h*.93);slab(w,h*.07,d,0,h*.965,0,c);slab(w*.6,h*.16,d*.64,0,h*.84,-d*.08,trim);break;
+   default:return false;
+ }
+ return true;
+}
+
+// Positions are CSS pixels relative to the canvas. Reserve space for the
+// selected instance and its query dependencies before placing context labels.
+export function placeSpatialLabels(items,width,height){
+ const boxes=[],placements=new Map(),padding=4;
+ for(const item of [...items].sort((a,b)=>b.priority-a.priority)){
+   const {x,y,w,h}=item;
+   if(w+2*padding>width||h+2*padding>height)continue;
+   const step=h+padding;
+   const offsets=[[0,0],[0,-step],[0,step],[-w*.42,-step*.5],[w*.42,-step*.5],
+     [-w*.42,step*.5],[w*.42,step*.5]];
+   for(const [dx,dy] of offsets){
+     const left=Math.max(padding,Math.min(width-w-padding,x-w/2+dx));
+     const top=Math.max(padding,Math.min(height-h-padding,y-h/2+dy));
+     if(Math.abs(left+w/2-x)>w*.60+padding||Math.abs(top+h/2-y)>step+padding)continue;
+     if(boxes.some(b=>left<b.left+b.w+padding&&left+w+padding>b.left&&top<b.top+b.h+padding&&top+h+padding>b.top))continue;
+     const box={left,top,w,h};
+     boxes.push(box);placements.set(item.id,box);break;
+   }
+ }
+ return placements;
+}
 export class SpatialView {
  constructor(container,{onSelect,onStats,onError}={}){
   this.container=container;this.onSelect=onSelect;this.onStats=onStats;this.objects=new Map();this.labels=new Map();this.mode='world';this.selected=null;this.showLabels=true;this.showViews=true;this.asset=null;this.lastStats=0;this.frames=0;
   this.scene=new THREE.Scene();this.scene.background=new THREE.Color('#e9eef0');
   try{this.renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});}catch(e){onError?.('浏览器无法启动 WebGL 2。空间查询和实验仍可使用；请换用支持 WebGL 2 的浏览器。');throw e;}
   this.renderer.setPixelRatio(Math.min(devicePixelRatio,1.8));this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;this.renderer.outputColorSpace=THREE.SRGBColorSpace;this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.35;
-  this.renderer.domElement.setAttribute('aria-label','可旋转的三维房间：拖动旋转，滚轮缩放，点击家具选择。');this.renderer.domElement.tabIndex=0;container.append(this.renderer.domElement);
+  this.renderer.domElement.setAttribute('aria-label','可旋转的三维房间：拖动旋转，滚轮缩放，点击对象选择。');this.renderer.domElement.tabIndex=0;container.append(this.renderer.domElement);
   this.camera=new THREE.PerspectiveCamera(38,1,.05,200);this.camera.position.set(8.6,8.3,10.4);
   this.controls=new OrbitControls(this.camera,this.renderer.domElement);this.controls.target.set(0,.35,0);this.controls.enableDamping=true;this.controls.dampingFactor=.08;this.controls.minDistance=2;this.controls.maxDistance=24;this.controls.maxPolarAngle=Math.PI*.49;
   this.scene.add(new THREE.HemisphereLight('#eaf5ff','#b9ab96',2.1));const sun=new THREE.DirectionalLight('#fff4db',3.4);sun.position.set(-3,10,5);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:.1,far:24});sun.shadow.bias=-.0002;sun.shadow.normalBias=.035;this.scene.add(sun);this.sun=sun;
   this.base=new THREE.Group();this.furniture=new THREE.Group();this.overlays=new THREE.Group();this.viewMarkers=new THREE.Group();this.scene.add(this.base,this.furniture,this.overlays,this.viewMarkers);this.buildRoom();
+  this.labelsDirty=true;this.labelSizesDirty=true;
+  this.controls.addEventListener('change',()=>{this.labelsDirty=true;});
+  this.onFontsLoaded=()=>{this.labelsDirty=true;this.labelSizesDirty=true;};
+  document.fonts?.addEventListener('loadingdone',this.onFontsLoaded);
   this.labelLayer=document.createElement('div');this.labelLayer.className='scene-labels';container.append(this.labelLayer);
   this.resizeObserver=new ResizeObserver(()=>this.resize());this.resizeObserver.observe(container);this.resize();
   this.raycaster=new THREE.Raycaster();let pointerStart;
@@ -47,7 +173,9 @@ export class SpatialView {
  }
  buildObject(o){
   const g=new THREE.Group();const [w,h,d]=o.size,c=o.color;
-  if(o.category==='chair'&&this.chairTemplate){
+  if(buildEquipment(g,o,Boolean(surfaces[this.roomKind]))){
+   // Equipment meshes use the same local dimensions and axes as the evidence engine.
+  }else if(o.category==='chair'&&this.chairTemplate){
    const model=this.chairTemplate.clone(true);const bb=new THREE.Box3().setFromObject(model),size=bb.getSize(new THREE.Vector3()),center=bb.getCenter(new THREE.Vector3());const scale=Math.min(w/size.x,h/size.y,d/size.z);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bb.min.y*scale,-center.z*scale);g.add(model);
   }else if(o.category==='sofa'){
    box(g,[w,.22,d],[0,.32,0],c);box(g,[w,.54,.18],[0,.60,-d/2+.08],c);box(g,[.18,.47,d],[-w/2+.09,.46,0],c);box(g,[.18,.47,d],[w/2-.09,.46,0],c);
@@ -74,16 +202,28 @@ export class SpatialView {
  }
  setObjects(data,options={}){
   this.lastData=data;this.lastOptions=options;if(this.asset)return;
+  const roomKind=surfaces[options.sceneKind]?options.sceneKind:'legacy';
+  if(roomKind!==(this.roomKind||'legacy')){
+   dispose(this.base);this.base.clear();
+   if(roomKind==='legacy')this.buildRoom();else buildCellShell(this.base,roomKind);
+  }
+  this.roomKind=roomKind;
+  const focusId=this.labelLayer.contains(document.activeElement)?document.activeElement.dataset.objectId:null;
   for(const g of [...this.furniture.children]){this.furniture.remove(g);dispose(g);}this.objects.clear();this.labelLayer.replaceChildren();this.labels.clear();
   for(const o of data.filter(o=>o.present!==false)){
    const g=this.buildObject(o);this.furniture.add(g);this.objects.set(o.id,g);
-   const label=document.createElement('button');label.className='object-label';label.type='button';label.textContent=o.label;label.setAttribute('aria-label','选择'+o.label);label.addEventListener('click',()=>this.onSelect?.(o.id));this.labelLayer.append(label);this.labels.set(o.id,label);
+   const label=document.createElement('button');label.className='object-label';label.type='button';label.textContent=o.label;label.dataset.objectId=o.id;label.style.left='0';label.style.top='0';label.style.whiteSpace='nowrap';label.setAttribute('aria-label','选择'+o.label);label.addEventListener('click',()=>this.onSelect?.(o.id));this.labelLayer.append(label);this.labels.set(o.id,label);
    if(options.memory){g.traverse(mesh=>{if(mesh.isMesh){mesh.material=mesh.material.clone();mesh.material.transparent=true;mesh.material.opacity=.58;}});label.classList.add('memory-label');}
    if(options.fresh?.includes(o.id))label.classList.add('fresh-label');
   }
   this.drawHighlights(options);
+  this.labelsDirty=true;this.labelSizesDirty=true;this.pendingLabelFocus=focusId;
+
  }
- drawHighlights({targetId,anchorIds=[],selectedId,changedIds=[]}={}){
+ drawHighlights(options={}){
+  this.lastOptions={...this.lastOptions,...options};
+  this.labelsDirty=true;
+  const {targetId,anchorIds=[],selectedId,changedIds=[],connectAnchors=true}=this.lastOptions;
   for(const o of [...this.overlays.children]){this.overlays.remove(o);dispose(o);}
   for(const [id,g] of this.objects){const isTarget=id===targetId,isAnchor=anchorIds.includes(id),isSelected=id===selectedId,isChanged=changedIds.includes(id);
    this.labels.get(id)?.classList.toggle('target-label',isTarget);this.labels.get(id)?.classList.toggle('selected-label',isSelected);
@@ -91,7 +231,7 @@ export class SpatialView {
     const ring=new THREE.Mesh(new THREE.RingGeometry(.46,.49,48),new THREE.MeshBasicMaterial({color,transparent:true,opacity:.75,side:THREE.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.position.set(g.position.x,.055,g.position.z);this.overlays.add(ring);
    }
   }
-  if(targetId&&anchorIds.length===2){const t=this.objects.get(targetId),a=this.objects.get(anchorIds[0]),b=this.objects.get(anchorIds[1]);if(t&&a&&b){const points=[a.position.clone().setY(.09),t.position.clone().setY(.09),b.position.clone().setY(.09)],line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineDashedMaterial({color:'#087e66',dashSize:.12,gapSize:.09,depthTest:false}));line.computeLineDistances();this.overlays.add(line);}}
+  if(connectAnchors&&targetId&&anchorIds.length===2){const t=this.objects.get(targetId),a=this.objects.get(anchorIds[0]),b=this.objects.get(anchorIds[1]);if(t&&a&&b){const points=[a.position.clone().setY(.09),t.position.clone().setY(.09),b.position.clone().setY(.09)],line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineDashedMaterial({color:'#087e66',dashSize:.12,gapSize:.09,depthTest:false}));line.computeLineDistances();this.overlays.add(line);}}
  }
  setViews(views,used=[],nextId=null,activeId=null){
   this.lastViews={views,used,nextId,activeId};for(const o of [...this.viewMarkers.children]){this.viewMarkers.remove(o);dispose(o);}if(this.asset)return;
@@ -102,10 +242,43 @@ export class SpatialView {
   this.viewMarkers.visible=this.showViews;
  }
  updateLabels(){
-  if(this.asset)return;const w=this.container.clientWidth,h=this.container.clientHeight;
-  for(const [id,label] of this.labels){const obj=this.objects.get(id),data=obj.userData.data;const p=new THREE.Vector3(data.pos[0],data.size[1]+.17,data.pos[1]).project(this.camera);label.hidden=!this.showLabels||p.z>1||p.z<0||Math.abs(p.x)>1||Math.abs(p.y)>1;label.style.transform=`translate(${(p.x*.5+.5)*w}px,${(-p.y*.5+.5)*h}px) translate(-50%,-50%)`;}
+  if(this.asset||!this.labelsDirty||!this.labelViewport)return;
+  this.labelsDirty=false;
+  this.labelLayer.hidden=!this.showLabels;
+  if(!this.showLabels)return;
+  const {width,height}=this.labelViewport,options=this.lastOptions||{};
+  if(this.labelSizesDirty){
+    // Batch all writes, then all reads. Fit tests never measure DOM geometry
+    // while orbiting, and static frames perform no projection or layout.
+    for(const label of this.labels.values()){label.hidden=false;label.style.display='';}
+    this.labelSizes=new Map([...this.labels].map(([id,label])=>[id,{w:label.offsetWidth,h:label.offsetHeight}]));
+    this.labelSizesDirty=false;
+  }
+  const items=[],point=new THREE.Vector3(),focused=this.pendingLabelFocus||document.activeElement?.dataset?.objectId;
+  for(const [id,obj] of this.objects){
+    const data=obj.userData.data;
+    point.set(data.pos[0],data.size[1]+.17,data.pos[1]).project(this.camera);
+    if(point.z>1||point.z< -1||Math.abs(point.x)>1||Math.abs(point.y)>1)continue;
+    const priority=id===focused?5:id===options.selectedId?4:id===options.targetId?3:
+      options.anchorIds?.includes(id)||options.candidateIds?.includes(id)?2:0;
+    items.push({id,priority,x:(point.x*.5+.5)*width,y:(-point.y*.5+.5)*height,...this.labelSizes.get(id)});
+  }
+  const placed=placeSpatialLabels(items,width,height);
+  for(const [id,label] of this.labels){
+    const pos=placed.get(id);
+    label.hidden=!pos;label.style.display=pos?'':'none';
+    if(pos)label.style.transform=`translate(${pos.left}px,${pos.top}px)`;
+  }
+  if(this.pendingLabelFocus&&placed.has(this.pendingLabelFocus)){
+    this.labels.get(this.pendingLabelFocus).focus({preventScroll:true});
+  }
+  this.pendingLabelFocus=null;
  }
- resize(){const w=this.container.clientWidth,h=this.container.clientHeight;if(!w||!h)return;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();}
+ resize(){
+   const width=this.container.clientWidth,height=this.container.clientHeight;if(!width||!height)return;
+   this.renderer.setSize(width,height,false);this.camera.aspect=width/height;this.camera.updateProjectionMatrix();
+   this.labelViewport={width,height};this.labelsDirty=true;this.labelSizesDirty=true;
+ }
  resetCamera(){this.controls.target.set(0,.35,0);this.camera.position.set(8.6,8.3,10.4);this.camera.up.set(0,1,0);this.controls.update();}
  topCamera(){this.controls.target.set(0,0,0);this.camera.position.set(.001,12,.001);this.camera.up.set(0,0,-1);this.controls.update();}
  focus(id){const o=this.objects.get(id);if(!o)return;this.controls.target.set(o.position.x,.5,o.position.z);this.camera.position.set(o.position.x+3.2,3.1,o.position.z+4);this.camera.up.set(0,1,0);this.controls.update();}
@@ -114,7 +287,7 @@ export class SpatialView {
  }
  sensorCamera(view){this.camera.position.set(view.pos[0],1.6,view.pos[1]);this.camera.up.set(0,1,0);this.controls.target.set(view.look[0],.65,view.look[1]);this.controls.update();}
  screenshot(){this.renderer.render(this.scene,this.camera);return this.renderer.domElement.toDataURL('image/png');}
- setLabels(value){this.showLabels=value;this.updateLabels();}
+ setLabels(value){this.showLabels=value;this.labelLayer.hidden=!value||Boolean(this.asset);this.labelsDirty=true;}
  setViewMarkers(value){this.showViews=value;this.viewMarkers.visible=value;}
  async loadAsset(file,{sample=false}={}){
   if(file.size>120*1024*1024)throw new Error('请使用 120 MB 以下的文件。更大的模型可先压缩或采样。');
@@ -136,5 +309,5 @@ export class SpatialView {
  clearAsset(restore=true){if(this.asset){this.scene.remove(this.asset);this.asset.dispose?.();dispose(this.asset);this.asset=null;}if(restore){this.base.visible=true;this.furniture.visible=true;this.overlays.visible=true;this.viewMarkers.visible=this.showViews;this.labelLayer.hidden=false;this.scene.background=new THREE.Color('#e9eef0');this.resetCamera();if(this.lastData)this.setObjects(this.lastData,this.lastOptions);if(this.lastViews)this.setViews(this.lastViews.views,this.lastViews.used,this.lastViews.nextId,this.lastViews.activeId);}}
  rotateAsset(delta){if(this.asset)this.asset.rotation.y+=delta;}
  flipAsset(){if(this.asset)this.asset.rotation.x+=Math.PI;}
- destroy(){this.renderer.setAnimationLoop(null);this.resizeObserver.disconnect();this.controls.dispose();this.clearAsset();this.renderer.dispose();}
+ destroy(){document.fonts?.removeEventListener('loadingdone',this.onFontsLoaded);this.renderer.setAnimationLoop(null);this.resizeObserver.disconnect();this.controls.dispose();this.clearAsset();this.renderer.dispose();}
 }

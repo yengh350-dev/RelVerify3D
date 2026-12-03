@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "RelVerify3D Platform API",
-    "version": "4.2.0",
+    "version": "4.15.0",
     "description": "Same-origin local research API. Better Auth /api/auth uses the upstream contract. Experiment summaries support authorized server-side filtering and pagination; batch submissions keep matched conditions."
   },
   "servers": [
@@ -775,6 +775,27 @@
             "schema": {
               "type": "string"
             }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "full",
+                "summary"
+              ]
+            },
+            "description": "Request 12 compact records per page. Omit to use the legacy full list."
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
           }
         ]
       },
@@ -816,7 +837,92 @@
           "content": {
             "application/json": {
               "schema": {
-                "type": "object"
+                "type": "object",
+                "required": [
+                  "scene",
+                  "change",
+                  "query",
+                  "strategy",
+                  "budget",
+                  "seed"
+                ],
+                "properties": {
+                  "scene": {
+                    "type": "string",
+                    "enum": [
+                      "living",
+                      "office",
+                      "warehouse",
+                      "receiving",
+                      "coldstore",
+                      "assembly",
+                      "pumpbay",
+                      "concourse",
+                      "baggage",
+                      "metrology"
+                    ]
+                  },
+                  "change": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "target-moved",
+                      "anchor-moved",
+                      "both-moved",
+                      "occluded",
+                      "removed",
+                      "random",
+                      "handover",
+                      "target-turned"
+                    ]
+                  },
+                  "query": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "strategy": {
+                    "type": "string",
+                    "enum": [
+                      "joint",
+                      "target",
+                      "coverage",
+                      "random",
+                      "stale"
+                    ]
+                  },
+                  "sourceCheckId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "description": "Optional identifier of the source relation check within this project."
+                  },
+                  "observationViews": {
+                    "type": "array",
+                    "description": "Optional ordered sequence of observed viewpoints. The server replays each view against the configured simulated world. Sequences must fit the budget, exclude stale mode and end at or before a complete evidence verdict. View IDs are unique within each scene revision. The same view may be revisited after a handover revision notice.",
+                    "minItems": 1,
+                    "maxItems": 12,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^V(0[1-9]|1[0-2])$"
+                    }
+                  },
+                  "budget": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  },
+                  "seed": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2147483647
+                  },
+                  "templateId": {
+                    "type": "string",
+                    "description": "Optional relation task in the selected scene.",
+                    "maxLength": 100
+                  }
+                }
               }
             }
           }
@@ -1089,7 +1195,16 @@
             "description": "Resource created where applicable"
           },
           "202": {
-            "description": "Run queued where applicable"
+            "description": "Run queued where applicable",
+            "headers": {
+              "Idempotency-Replayed": {
+                "schema": {
+                  "type": "string",
+                  "const": "true"
+                },
+                "description": "Present on replay of a previously accepted submission."
+              }
+            }
           },
           "401": {
             "description": "No valid session"
@@ -1105,6 +1220,9 @@
           },
           "429": {
             "description": "Rate or queue limit"
+          },
+          "409": {
+            "description": "IDEMPOTENCY_CONFLICT when the same key is reused with a different payload."
           }
         },
         "security": [
@@ -1127,6 +1245,15 @@
                   },
                   "scenarioId": {
                     "type": "string"
+                  },
+                  "sourceRunId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 80,
+                    "description": "Optional source experiment in this project. All children in a batch retain the same source."
                   }
                 }
               }
@@ -1150,6 +1277,16 @@
               "type": "string",
               "const": "web"
             }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+            },
+            "description": "Reuse for a retry of the same JSON request by the same user on this project and endpoint."
           }
         ],
         "description": "config与scenarioId至少提供一个；同时提供时使用显式config快照，并校验scenarioId属于当前有权项目。"
@@ -1272,8 +1409,22 @@
             "schema": {
               "type": "string"
             }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "full",
+                "comparison"
+              ],
+              "default": "full"
+            },
+            "description": "comparison returns the saved world, metrics and execution provenance. The full view includes replay samples, telemetry and events."
           }
-        ]
+        ],
+        "description": "The full result in 4.8 includes stationObservations at station arrival or tool hold with goalId, phase, time_s and position_m [X,Y,Z]. Historical records may omit this field. Compact views omit raw station measurements. Schema 6 mobile runs include metrics.handovers with actual inter-station motion and service. Full results allow cross-checking against stationObservations."
       }
     },
     "/api/v1/runs/{id}/cancel": {
@@ -2045,11 +2196,11 @@
           "201": {
             "description": "已创建项目和排队任务"
           },
-          "409": {
-            "description": "已经导入"
-          },
           "403": {
             "description": "只读账号不可写入"
+          },
+          "409": {
+            "description": "已经导入"
           }
         }
       }
@@ -2102,7 +2253,7 @@
     },
     "/api/v1/projects/{id}/runs/batch": {
       "post": {
-        "summary": "以同一规范化配置原子提交2–4种策略",
+        "summary": "以同一配置提交 2 至 5 种受支持的方案",
         "operationId": "post__api_v1_projects_id_runs_batch",
         "responses": {
           "200": {
@@ -2112,7 +2263,16 @@
             "description": "Resource created where applicable"
           },
           "202": {
-            "description": "data={runIds,runs}; all runs were created atomically and queued"
+            "description": "data={runIds,runs}; all runs were created atomically and queued",
+            "headers": {
+              "Idempotency-Replayed": {
+                "schema": {
+                  "type": "string",
+                  "const": "true"
+                },
+                "description": "Present on replay of a previously accepted submission."
+              }
+            }
           },
           "401": {
             "description": "No valid session"
@@ -2128,6 +2288,9 @@
           },
           "429": {
             "description": "Rate or queue limit"
+          },
+          "409": {
+            "description": "IDEMPOTENCY_CONFLICT when the same key is reused with a different payload."
           }
         },
         "security": [
@@ -2171,7 +2334,7 @@
                   "orderings": {
                     "type": "array",
                     "minItems": 2,
-                    "maxItems": 4,
+                    "maxItems": 5,
                     "uniqueItems": true,
                     "items": {
                       "type": "string",
@@ -2179,9 +2342,19 @@
                         "euclidean",
                         "exact",
                         "optimal",
-                        "learned"
+                        "learned",
+                        "listed"
                       ]
                     }
+                  },
+                  "sourceRunId": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 80,
+                    "description": "Optional source experiment in this project. All children in a batch retain the same source."
                   }
                 }
               }
@@ -2206,9 +2379,1930 @@
               "type": "string",
               "const": "web"
             }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+            },
+            "description": "Reuse for a retry of the same JSON request by the same user on this project and endpoint."
           }
         ],
-        "description": "仅支持移动机器人/无人机的有效排序对照。全部验证后事务创建；仅ordering不同。config与scenarioId同时提供时使用config快照，scenarioId保留为同项目授权来源。"
+        "description": "服务端逐项验证后事务创建。机器人与无人机支持有效的排序策略，无人车仅比较指定工单与距离优先两种执行方案。机械臂按固定工序执行。config 与 scenarioId 同时提交时使用 config 快照并核对场景项目。"
+      }
+    },
+    "/api/v1/simulation/preflight": {
+      "post": {
+        "summary": "Inspect geometry, continuous work orders or rehearse candidate speeds using the execution worker",
+        "operationId": "post_simulation_preflight",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "web"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "config"
+                ],
+                "properties": {
+                  "config": {
+                    "$ref": "#/components/schemas/Configuration"
+                  },
+                  "extraRadius_mm": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1000,
+                    "default": 0,
+                    "description": "Additional outward radial allowance in millimetres for static mobile-device inspection. A positive value for an arm is rejected."
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "stations",
+                      "itinerary",
+                      "pace"
+                    ],
+                    "default": "stations",
+                    "description": "pace rehearses distinct multipliers clipped to the supported range using the execution worker with the applied config and margin. extraRadius_mm must be zero and the device must be mobile."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success envelope for the selected mode with config, checkedAt and source."
+          },
+          "401": {
+            "description": "No valid session"
+          },
+          "403": {
+            "description": "Readonly role or origin rejected"
+          },
+          "422": {
+            "description": "Invalid configuration or target"
+          },
+          "429": {
+            "description": "Two preflight workers already active"
+          },
+          "504": {
+            "description": "Preflight exceeded 15 seconds"
+          }
+        },
+        "description": "Checks each station from the initial pose. Invalid endpoint or separating geometry can prove blockage; bounded search alone can be inconclusive. A positive extraRadius_mm requests a separate envelopeCheck and per-station envelope. Its status is original, alternative, blocked, or unverified. valid and unverifiedGoalCount continue to describe the nominal configuration. No scenario or experiment is modified. Set mode to itinerary to check consecutive legs in the given order. Each verified leg carries its measured terminal pose to the next. The itinerary includes leg witnesses, effective clearance and required service durations. All following legs are skipped after the first unresolved or blocked leg. Arm returns unsupported. Mode pace produces a study with the normalized configuration, simulation conditions, per-candidate metrics and fastest eligible tested multiplier. The rehearsal creates no experiment records."
+      }
+    },
+    "/api/v1/relation-checks/{id}": {
+      "get": {
+        "summary": "Read one authorized relation episode including saved observations",
+        "operationId": "getRelationCheck",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full original record"
+          },
+          "403": {
+            "description": "Project access denied"
+          },
+          "404": {
+            "description": "Record not found"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/overview": {
+      "get": {
+        "operationId": "get_project_overview",
+        "summary": "Compact dashboard, exact project counts, latest five experiments and configurations, and earliest active experiment",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "403": {
+            "description": "Project access denied"
+          },
+          "404": {
+            "description": "Project missing"
+          },
+          "422": {
+            "description": "Invalid window or cursor"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/handoff": {
+      "get": {
+        "operationId": "get_project_handoff",
+        "summary": "Project handoff by creation time; newest first, 25 entries per page; statuses reflect time of retrieval",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "hours",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "8",
+                "24",
+                "72"
+              ],
+              "default": "8"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "schema": {
+              "type": "string",
+              "maxLength": 800
+            },
+            "description": "Use nextCursor from the prior response for this project and hours."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success envelope {data,meta,requestId}"
+          },
+          "403": {
+            "description": "Project access denied"
+          },
+          "404": {
+            "description": "Project missing"
+          },
+          "422": {
+            "description": "Invalid window or cursor"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/pilot-runs": {
+      "get": {
+        "operationId": "get_pilot_sources",
+        "summary": "Paged completed mobile runs in one project",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          },
+          {
+            "name": "runId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "device": {
+                            "type": "string"
+                          },
+                          "finishedAt": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "name",
+                          "status",
+                          "device",
+                          "finishedAt"
+                        ]
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "pages": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "page",
+                        "pages",
+                        "limit",
+                        "total"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or request origin rejected"
+          },
+          "404": {
+            "description": "Project or source record not found"
+          },
+          "422": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/field-pilots": {
+      "get": {
+        "operationId": "list_field_pilots",
+        "summary": "List archived project assessments",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "runId": {
+                            "type": "string"
+                          },
+                          "createdAt": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "name",
+                          "runId",
+                          "createdAt"
+                        ]
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "pages": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "page",
+                        "pages",
+                        "limit",
+                        "total"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or request origin rejected"
+          },
+          "404": {
+            "description": "Project or source record not found"
+          },
+          "422": {
+            "description": "Invalid input"
+          }
+        }
+      },
+      "post": {
+        "operationId": "archive_field_pilot",
+        "summary": "Evaluate a stored experiment and archive an immutable snapshot",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "const": "web"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/FieldPilot"
+                    },
+                    "meta": {
+                      "type": "object"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or request origin rejected"
+          },
+          "404": {
+            "description": "Project or source record not found"
+          },
+          "422": {
+            "description": "Invalid input"
+          },
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/FieldPilot"
+                    },
+                    "meta": {
+                      "type": "object"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflicting retry or unfinished run"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/PilotRequest"
+                  },
+                  {
+                    "required": [
+                      "requestKey"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/field-pilots/preview": {
+      "post": {
+        "operationId": "preview_field_pilot",
+        "summary": "Evaluate without writing a snapshot",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "const": "web"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/FieldPilot"
+                    },
+                    "meta": {
+                      "type": "object"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or request origin rejected"
+          },
+          "404": {
+            "description": "Project or source record not found"
+          },
+          "422": {
+            "description": "Invalid input"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PilotRequest"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/field-pilots/{pilotId}": {
+      "get": {
+        "operationId": "get_field_pilot",
+        "summary": "Read an immutable project assessment",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/FieldPilot"
+                    },
+                    "meta": {
+                      "type": "object"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or request origin rejected"
+          },
+          "404": {
+            "description": "Project or source record not found"
+          },
+          "422": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trials": {
+      "get": {
+        "summary": "Page through prospective shift trials",
+        "operationId": "listShiftTrials",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "shiftRef",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "description": "Exact unique reference within this project. Trimmed and NFKC-normalized to 1–100 characters; ASCII case-insensitive. Can be combined with pilotId."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ShiftTrial",
+                        "required": [
+                          "actualVersion"
+                        ]
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "page": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "limit": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "total": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "pages": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "serverNow",
+                        "page",
+                        "limit",
+                        "total",
+                        "pages"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      },
+      "post": {
+        "summary": "Freeze an upcoming shift and its independently provided baseline",
+        "operationId": "freezeShiftTrial",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "const": "web"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Original immutable submission receipt",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          },
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial",
+                      "required": [
+                        "actualVersion"
+                      ]
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Duplicate shift, conflicting retry, still running or already reported"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ShiftFreeze"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trials/{trialId}": {
+      "get": {
+        "summary": "Read frozen inputs and any subsequent observation",
+        "operationId": "readShiftTrial",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trialId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial",
+                      "required": [
+                        "actualVersion"
+                      ]
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trials/{trialId}/actual": {
+      "post": {
+        "summary": "Record whole-shift delivery and supply once the shift ends",
+        "operationId": "recordActualShift",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trialId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "const": "web"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Original immutable submission receipt",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          },
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial",
+                      "required": [
+                        "actualVersion"
+                      ]
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Duplicate shift, conflicting retry, still running or already reported"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ShiftActualSubmission"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trial-summary": {
+      "get": {
+        "summary": "Report full cohort counts and matched predictive errors",
+        "operationId": "scoreShiftTrials",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrialSummary"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "corrections": {
+                          "type": "object",
+                          "properties": {
+                            "revisedTrials": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "entries": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "upgraded": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "downgraded": {
+                              "type": "integer",
+                              "minimum": 0
+                            }
+                          },
+                          "required": [
+                            "revisedTrials",
+                            "entries",
+                            "upgraded",
+                            "downgraded"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "corrections"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trial-ledger.csv": {
+      "get": {
+        "summary": "Stream a UTF-8 BOM, quoted CSV from a single read snapshot",
+        "operationId": "exportShiftTrialLedger",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trials/{trialId}/corrections": {
+      "get": {
+        "summary": "List the correction trail, newest version first",
+        "operationId": "listShiftCorrections",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trialId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          },
+          {
+            "name": "throughVersion",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "description": "Inclusive upper actual version. Defaults to current, capped at the current version. Use the same anchor for successive history pages."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ShiftCorrection"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "page": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "limit": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "total": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "pages": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "throughVersion": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      },
+                      "required": [
+                        "serverNow",
+                        "page",
+                        "limit",
+                        "total",
+                        "pages",
+                        "throughVersion"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      },
+      "post": {
+        "summary": "Append a version-checked factual correction while retaining frozen plans and former results",
+        "operationId": "correctShiftActual",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trialId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-RV-Client",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "const": "web"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial",
+                      "required": [
+                        "actualVersion"
+                      ]
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          },
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ShiftTrial",
+                      "required": [
+                        "actualVersion"
+                      ]
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "serverNow": {
+                          "type": "string",
+                          "format": "date-time"
+                        }
+                      },
+                      "required": [
+                        "serverNow"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Stale expected version, unchanged values, open trial, or conflicting retry key"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ShiftCorrectionSubmission"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trial-corrections.csv": {
+      "get": {
+        "summary": "Export the before-and-after audit of every correction in one project or pilot",
+        "operationId": "exportShiftCorrections",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trial-review": {
+      "get": {
+        "summary": "Page through shift acceptance records supporting a summary metric",
+        "operationId": "pageShiftReview",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 1
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "cohort",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "overdue",
+                "comparable",
+                "modelFalsePass",
+                "baselineFalsePass",
+                "modelDeliveryMiss",
+                "baselineDeliveryMiss",
+                "changed",
+                "demandLimited"
+              ],
+              "default": "all"
+            }
+          },
+          {
+            "name": "snapshot",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1200
+            },
+            "description": "Reuse meta.snapshot for a stable review clock and unchanged evidence within one project, optional pilot, and cohort."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ShiftTrial",
+                        "required": [
+                          "actualVersion"
+                        ]
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "page": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "limit": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "total": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "pages": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "asOf": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "snapshot": {
+                          "type": "string"
+                        },
+                        "cohort": {
+                          "type": "string",
+                          "enum": [
+                            "all",
+                            "overdue",
+                            "comparable",
+                            "modelFalsePass",
+                            "baselineFalsePass",
+                            "modelDeliveryMiss",
+                            "baselineDeliveryMiss",
+                            "changed",
+                            "demandLimited"
+                          ],
+                          "default": "all"
+                        }
+                      },
+                      "required": [
+                        "page",
+                        "limit",
+                        "total",
+                        "pages",
+                        "asOf",
+                        "snapshot",
+                        "cohort"
+                      ]
+                    },
+                    "requestId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta",
+                    "requestId"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          },
+          "409": {
+            "description": "REVIEW_SNAPSHOT_STALE. Open the current cohort without a snapshot to review the new evidence."
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{id}/shift-trial-review.csv": {
+      "get": {
+        "summary": "Download all matching review shifts in priority order",
+        "operationId": "exportShiftReview",
+        "security": [
+          {
+            "sessionCookie": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pilotId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "cohort",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "overdue",
+                "comparable",
+                "modelFalsePass",
+                "baselineFalsePass",
+                "modelDeliveryMiss",
+                "baselineDeliveryMiss",
+                "changed",
+                "demandLimited"
+              ],
+              "default": "all"
+            }
+          },
+          {
+            "name": "snapshot",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1200
+            },
+            "description": "Reuse meta.snapshot for a stable review clock and unchanged evidence within one project, optional pilot, and cohort."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Session required"
+          },
+          "403": {
+            "description": "Project permission or origin rejected"
+          },
+          "404": {
+            "description": "Project or record not found"
+          },
+          "422": {
+            "description": "Invalid fields or timing"
+          },
+          "409": {
+            "description": "REVIEW_SNAPSHOT_STALE. Open the current cohort without a snapshot to review the new evidence."
+          }
+        }
       }
     }
   },
@@ -2267,9 +4361,11 @@
               "exact",
               "euclidean",
               "optimal",
-              "learned"
+              "learned",
+              "listed"
             ],
-            "default": "optimal"
+            "default": "optimal",
+            "description": "listed executes the provided mobile station sequence. Dependencies must precede the station that needs them. Car supports exact, euclidean and listed. Arm supports exact only."
           },
           "dynamic": {
             "type": "boolean",
@@ -2307,6 +4403,29 @@
                   },
                   "minItems": 3,
                   "maxItems": 3
+                },
+                "after": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "All referenced goals must have completed before this goal. Cycles are rejected."
+                },
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "pick",
+                    "place",
+                    "inspect"
+                  ],
+                  "description": "Kinematic workcell instruction."
+                },
+                "service_s": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 120,
+                  "description": "Mobile device dwell in seconds at this station. Overrides the operation profile. An explicit zero skips the dwell."
                 }
               }
             }
@@ -2319,6 +4438,40 @@
             ],
             "default": "legacy",
             "description": "Explicit geometry version. industrial-v1 is supported only for warehouse and factory. Missing field retains legacy geometry for saved configurations and replay; new UI configurations select industrial-v1 for supported domains."
+          },
+          "operationProfile": {
+            "type": "string",
+            "enum": [
+              "baseline",
+              "shift",
+              "maintenance"
+            ],
+            "default": "baseline",
+            "description": "Versioned industrial operating rules. Non-baseline profiles require industrial-v1 warehouse/factory. Missing field preserves historical baseline."
+          },
+          "facility": {
+            "type": "string",
+            "enum": [
+              "crossdock",
+              "returns",
+              "assembly",
+              "metrology",
+              "inverter-yard",
+              "parcel-depot"
+            ],
+            "description": "Optional facility geometry. Must match domain and layout."
+          },
+          "templateId": {
+            "type": "string",
+            "description": "Optional identifier of the task used as the starting point. Actual values are captured in the configuration.",
+            "pattern": "^[a-z0-9-]{1,64}$",
+            "maxLength": 64
+          },
+          "arrivalTolerance_m": {
+            "type": "number",
+            "minimum": 0.005,
+            "maximum": 0.1,
+            "description": "Optional robot/drone final station capture radius in metres. Absent = 0.1. Intermediate path grid unchanged."
           }
         }
       },
@@ -2341,6 +4494,1193 @@
             "type": "string"
           }
         }
+      },
+      "ShiftInputs": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "single",
+              "repeat"
+            ]
+          },
+          "shiftMinutes": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 1440
+          },
+          "reserveMinutes": {
+            "type": "number",
+            "minimum": 0,
+            "description": "At most shiftMinutes"
+          },
+          "unitsPerOrder": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000000
+          },
+          "targetUnits": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000000
+          },
+          "resetSeconds": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "delayPercent": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "required": [
+          "mode",
+          "shiftMinutes",
+          "reserveMinutes",
+          "unitsPerOrder",
+          "targetUnits",
+          "delayPercent"
+        ],
+        "additionalProperties": false
+      },
+      "FieldTiming": {
+        "type": "object",
+        "properties": {
+          "orderSeconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "resetSeconds": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "orderSeconds"
+        ],
+        "additionalProperties": false
+      },
+      "PilotRequest": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "runId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "inputs": {
+            "$ref": "#/components/schemas/ShiftInputs"
+          },
+          "samples": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldTiming"
+            },
+            "maxItems": 50
+          },
+          "sourceNote": {
+            "type": "string",
+            "maxLength": 240,
+            "description": "Required when samples contains timing observations."
+          },
+          "requestKey": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Required for an archive write. Reuse on retries of the same submission."
+          }
+        },
+        "required": [
+          "name",
+          "runId",
+          "inputs"
+        ],
+        "additionalProperties": false
+      },
+      "ShiftEstimate": {
+        "type": "object",
+        "properties": {
+          "orders": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "units": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "usedSeconds": {
+            "type": "number"
+          },
+          "spareSeconds": {
+            "type": "number"
+          },
+          "targetSlackSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "orders",
+          "units",
+          "usedSeconds",
+          "spareSeconds",
+          "targetSlackSeconds"
+        ]
+      },
+      "ShiftCapacity": {
+        "type": "object",
+        "properties": {
+          "schema": {
+            "const": "relverify3d.shift-capacity.v1"
+          },
+          "runId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "inputs": {
+            "$ref": "#/components/schemas/ShiftInputs"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "meets",
+              "sensitive",
+              "shortfall",
+              "ineligible",
+              "needs-reset"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "availableSeconds": {
+            "type": "number"
+          },
+          "requiredOrders": {
+            "type": "integer"
+          },
+          "orderSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minimumOrderSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minimumResetSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "returnDistance_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "targetPace": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "maxResetSeconds": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "maxOrderSeconds": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "maxResetSeconds",
+                  "maxOrderSeconds"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "nominal": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ShiftEstimate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "conservative": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ShiftEstimate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "bottleneck": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "secondsPerOrder": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "label",
+                  "secondsPerOrder"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "schema",
+          "runId",
+          "inputs",
+          "status",
+          "reason",
+          "availableSeconds",
+          "requiredOrders",
+          "orderSeconds",
+          "minimumOrderSeconds",
+          "minimumResetSeconds",
+          "returnDistance_m",
+          "targetPace",
+          "nominal",
+          "conservative",
+          "bottleneck"
+        ]
+      },
+      "ObservedShift": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "observed",
+              "missing-reset",
+              "unavailable",
+              "empty"
+            ]
+          },
+          "minOrderSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maxOrderSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maxResetSeconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minDeviationPercent": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maxDeviationPercent": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "slowCase": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ShiftEstimate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "count",
+          "status",
+          "minOrderSeconds",
+          "maxOrderSeconds",
+          "maxResetSeconds",
+          "minDeviationPercent",
+          "maxDeviationPercent",
+          "slowCase"
+        ]
+      },
+      "FieldPilot": {
+        "type": "object",
+        "properties": {
+          "schema": {
+            "const": "relverify3d.field-pilot.v1"
+          },
+          "id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "name": {
+            "type": "string"
+          },
+          "project": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          },
+          "run": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "config": {
+                "type": "object"
+              },
+              "finishedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "engineVersion": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "geometryHash": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "config",
+              "finishedAt",
+              "engineVersion",
+              "geometryHash"
+            ]
+          },
+          "capacity": {
+            "$ref": "#/components/schemas/ShiftCapacity"
+          },
+          "field": {
+            "$ref": "#/components/schemas/ObservedShift"
+          },
+          "samples": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldTiming"
+            }
+          },
+          "sourceNote": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema",
+          "id",
+          "createdAt",
+          "name",
+          "project",
+          "run",
+          "capacity",
+          "field",
+          "samples",
+          "sourceNote"
+        ]
+      },
+      "ShiftFreeze": {
+        "type": "object",
+        "properties": {
+          "pilotId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "shiftRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "plannedStart": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "nominal",
+              "conservative"
+            ]
+          },
+          "baselineUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "baselineSource": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "requestKey": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "required": [
+          "pilotId",
+          "shiftRef",
+          "plannedStart",
+          "basis",
+          "baselineUnits",
+          "baselineSource",
+          "requestKey"
+        ],
+        "additionalProperties": false
+      },
+      "ShiftActualSubmission": {
+        "type": "object",
+        "properties": {
+          "availableUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "actualUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "sourceNote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "conditions": {
+            "type": "string",
+            "enum": [
+              "matched",
+              "changed"
+            ]
+          },
+          "deviationNote": {
+            "type": "string",
+            "maxLength": 240
+          },
+          "requestKey": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "required": [
+          "availableUnits",
+          "actualUnits",
+          "sourceNote",
+          "conditions",
+          "requestKey"
+        ],
+        "additionalProperties": false
+      },
+      "ShiftComparison": {
+        "type": "object",
+        "properties": {
+          "modelErrorUnits": {
+            "type": "integer"
+          },
+          "baselineErrorUnits": {
+            "type": "integer"
+          },
+          "modelAbsErrorUnits": {
+            "type": "integer"
+          },
+          "baselineAbsErrorUnits": {
+            "type": "integer"
+          },
+          "modelFalsePass": {
+            "type": "boolean"
+          },
+          "baselineFalsePass": {
+            "type": "boolean"
+          },
+          "actualMetTarget": {
+            "type": "boolean"
+          },
+          "demandLimited": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "modelErrorUnits",
+          "baselineErrorUnits",
+          "modelAbsErrorUnits",
+          "baselineAbsErrorUnits",
+          "modelFalsePass",
+          "baselineFalsePass",
+          "actualMetTarget",
+          "demandLimited"
+        ]
+      },
+      "ShiftTrial": {
+        "type": "object",
+        "properties": {
+          "pilotId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "shiftRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "plannedStart": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "nominal",
+              "conservative"
+            ]
+          },
+          "baselineUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "baselineSource": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "id": {
+            "type": "string"
+          },
+          "projectId": {
+            "type": "string"
+          },
+          "pilotName": {
+            "type": "string"
+          },
+          "runId": {
+            "type": "string"
+          },
+          "frozenBy": {
+            "type": "string"
+          },
+          "schema": {
+            "const": "relverify3d.shift-trial.v1"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "frozen",
+              "closed"
+            ]
+          },
+          "engineVersion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "geometryHash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pilotCreatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "plannedEnd": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "predictedUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "targetUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "shiftMinutes": {
+            "type": "number"
+          },
+          "actual": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "availableUnits": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "actualUnits": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "sourceNote": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 240
+                  },
+                  "conditions": {
+                    "type": "string",
+                    "enum": [
+                      "matched",
+                      "changed"
+                    ]
+                  },
+                  "deviationNote": {
+                    "type": "string",
+                    "maxLength": 240
+                  },
+                  "recordedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "recordedBy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "availableUnits",
+                  "actualUnits",
+                  "sourceNote",
+                  "conditions",
+                  "deviationNote",
+                  "recordedAt",
+                  "recordedBy"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "comparison": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ShiftComparison"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "actualVersion": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "0 while awaiting first actuals, 1 at initial submission and incremented per correction. Absent only when the server replays an original pre-4.14 submission receipt."
+          }
+        },
+        "required": [
+          "pilotId",
+          "shiftRef",
+          "plannedStart",
+          "basis",
+          "baselineUnits",
+          "baselineSource",
+          "id",
+          "projectId",
+          "pilotName",
+          "runId",
+          "frozenBy",
+          "schema",
+          "status",
+          "engineVersion",
+          "geometryHash",
+          "pilotCreatedAt",
+          "createdAt",
+          "plannedEnd",
+          "predictedUnits",
+          "targetUnits",
+          "shiftMinutes",
+          "actual",
+          "comparison"
+        ]
+      },
+      "ShiftMethodScore": {
+        "type": "object",
+        "properties": {
+          "mae": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "bias": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "falsePass": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "falsePassDenominator": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "mae",
+          "bias",
+          "falsePass",
+          "falsePassDenominator"
+        ]
+      },
+      "ShiftTrialSummary": {
+        "type": "object",
+        "properties": {
+          "asOf": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "open": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "overdue": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "comparable": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "changed": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "demandLimited": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "modelBetter": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "ties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "baselineBetter": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "model": {
+            "$ref": "#/components/schemas/ShiftMethodScore"
+          },
+          "baseline": {
+            "$ref": "#/components/schemas/ShiftMethodScore"
+          },
+          "allRecorded": {
+            "type": "object",
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "modelFalsePass": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "baselineFalsePass": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "count",
+              "modelFalsePass",
+              "baselineFalsePass"
+            ]
+          }
+        },
+        "required": [
+          "asOf",
+          "total",
+          "open",
+          "overdue",
+          "comparable",
+          "changed",
+          "demandLimited",
+          "modelBetter",
+          "ties",
+          "baselineBetter",
+          "model",
+          "baseline",
+          "allRecorded"
+        ]
+      },
+      "ShiftCorrectionSubmission": {
+        "type": "object",
+        "properties": {
+          "availableUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "actualUnits": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "sourceNote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "conditions": {
+            "type": "string",
+            "enum": [
+              "matched",
+              "changed"
+            ]
+          },
+          "deviationNote": {
+            "type": "string",
+            "maxLength": 240
+          },
+          "requestKey": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "expectedVersion": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          }
+        },
+        "required": [
+          "availableUnits",
+          "actualUnits",
+          "sourceNote",
+          "conditions",
+          "requestKey",
+          "expectedVersion",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "ShiftCorrectionEvidence": {
+        "type": "object",
+        "properties": {
+          "actual": {
+            "type": "object",
+            "properties": {
+              "availableUnits": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "actualUnits": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "sourceNote": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "conditions": {
+                "type": "string",
+                "enum": [
+                  "matched",
+                  "changed"
+                ]
+              },
+              "deviationNote": {
+                "type": "string",
+                "maxLength": 240
+              },
+              "recordedAt": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "recordedBy": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "availableUnits",
+              "actualUnits",
+              "sourceNote",
+              "conditions",
+              "deviationNote",
+              "recordedAt",
+              "recordedBy"
+            ]
+          },
+          "comparison": {
+            "$ref": "#/components/schemas/ShiftComparison"
+          }
+        },
+        "required": [
+          "actual",
+          "comparison"
+        ]
+      },
+      "ShiftCorrection": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "projectId": {
+            "type": "string"
+          },
+          "trialId": {
+            "type": "string"
+          },
+          "recordedBy": {
+            "type": "string"
+          },
+          "previousVersion": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 2
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "recordedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "before": {
+            "$ref": "#/components/schemas/ShiftCorrectionEvidence"
+          },
+          "after": {
+            "$ref": "#/components/schemas/ShiftCorrectionEvidence"
+          }
+        },
+        "required": [
+          "id",
+          "projectId",
+          "trialId",
+          "recordedBy",
+          "previousVersion",
+          "version",
+          "reason",
+          "recordedAt",
+          "before",
+          "after"
+        ]
       }
     }
   }

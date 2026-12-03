@@ -1,0 +1,1119 @@
+{
+  "fixture": "32 doorway offsets, 7 full-width overhead barriers, and 18 held-out asymmetric/turned/sealed/two-gate layouts. Labels use envelope diameter and physical free space; graphs need not capture every continuous path.",
+  "requestedMargin_m": 0.12,
+  "gridResolution_m": 1,
+  "currentHash": "7bd00b137e003d4e3ad106611e182f62149a1edc4b0646d35097b540611f62e4",
+  "previousHash": "af6f0bc57dc15dddea35ecd7b18d4a7253951bd80d6033bb42e921cc1aecbcc9",
+  "rows": 57,
+  "feasible": 41,
+  "closed": 16,
+  "summary": {
+    "previous": {
+      "feasibleFound": 11,
+      "feasibleMissed": 30,
+      "closedIncorrectlyAccepted": 0
+    },
+    "current": {
+      "feasibleFound": 40,
+      "feasibleMissed": 1,
+      "closedIncorrectlyAccepted": 0
+    }
+  },
+  "heldOut": {
+    "previous": {
+      "feasibleFound": 0,
+      "feasibleMissed": 12,
+      "closedIncorrectlyAccepted": 0
+    },
+    "current": {
+      "feasibleFound": 11,
+      "feasibleMissed": 1,
+      "closedIncorrectlyAccepted": 0
+    }
+  },
+  "results": [
+    {
+      "id": "door width=0.88 centreZ=-0.5",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=-0.375",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=-0.25",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=-0.125",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=0",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=0.125",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=0.25",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=0.88 centreZ=0.375",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=-0.5",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=-0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 166,
+        "length_m": 7.1683672947713415,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=-0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.13721269761280092,
+        "expanded": 65,
+        "length_m": 7.1197509036326885,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=-0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 166,
+        "length_m": 7.103688158383335,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=0",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 166,
+        "length_m": 7.08374344205459,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 166,
+        "length_m": 7.071840544603694,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 62,
+        "length_m": 7.1097722286464435,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1 centreZ=0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15999999999999998,
+        "expanded": 166,
+        "length_m": 7.071840544603694,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=-0.5",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.1772261940194217,
+        "expanded": 16,
+        "length_m": 7.314240083825631,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1772261940194217,
+        "expanded": 16,
+        "length_m": 7.314240083825631,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=-0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=-0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.22859385247482628,
+        "expanded": 65,
+        "length_m": 7.1197509036326885,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=-0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 65,
+        "length_m": 7.1731008902583,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=0",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.2599999999999996,
+        "expanded": 166,
+        "length_m": 7.08374344205459,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 62,
+        "length_m": 7.009049570921214,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.18696518641396748,
+        "expanded": 62,
+        "length_m": 7.009049570921214,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.2 centreZ=0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.13499999999999962,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=-0.5",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.1321388799402351,
+        "expanded": 16,
+        "length_m": 7.28361872241708,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1321388799402351,
+        "expanded": 16,
+        "length_m": 7.28361872241708,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=-0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.19159358829773915,
+        "expanded": 16,
+        "length_m": 7.314240083825631,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.19159358829773915,
+        "expanded": 16,
+        "length_m": 7.314240083825631,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=-0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.1500000000000002,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1500000000000002,
+        "expanded": 16,
+        "length_m": 7.381214439722834,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=-0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.2238338885222793,
+        "expanded": 65,
+        "length_m": 6.964286626222082,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=0",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1500000000000002,
+        "expanded": 65,
+        "length_m": 6.88434138014231,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=0.125",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.2038962117646846,
+        "expanded": 62,
+        "length_m": 6.937377135858639,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=0.25",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.1500000000000002,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1500000000000002,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "door width=1.48 centreZ=0.375",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.2539431423763044,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.2539431423763044,
+        "expanded": 10,
+        "length_m": 7.00420132291009,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "beam top=3.2",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.3666021222230552,
+        "expanded": 102,
+        "length_m": 9.26059035465804,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.3666021222230552,
+        "expanded": 102,
+        "length_m": 9.26059035465804,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "beam top=3.5",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": true,
+        "minimum_m": 0.15866950734751994,
+        "expanded": 102,
+        "length_m": 9.26059035465804,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.15866950734751994,
+        "expanded": 102,
+        "length_m": 9.26059035465804,
+        "method": "grid"
+      }
+    },
+    {
+      "id": "beam top=3.8",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 96,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.12000000000000044,
+        "expanded": 821,
+        "length_m": 9.701002290757241,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "beam top=4",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 96,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.12000000000000044,
+        "expanded": 821,
+        "length_m": 9.914577916335215,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "beam top=4.08",
+      "set": "development",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 96,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.12000000000000044,
+        "expanded": 821,
+        "length_m": 9.914577916335215,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "beam top=4.2",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 96,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 976,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "beam top=4.4",
+      "set": "development",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 96,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 960,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 0",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 163,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 1",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.19350000000000006,
+        "expanded": 166,
+        "length_m": 8.814171994029838,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 2",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 3",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.16450000000000015,
+        "expanded": 166,
+        "length_m": 8.395363529884929,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 4",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1464999999999999,
+        "expanded": 166,
+        "length_m": 8.59961237122365,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 5",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.19350000000000006,
+        "expanded": 163,
+        "length_m": 8.192467549004272,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 6",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 168,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 7",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 20,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 92,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 8",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1464999999999999,
+        "expanded": 166,
+        "length_m": 7.869075563278411,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 9",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.19350000000000006,
+        "expanded": 170,
+        "length_m": 8.061659410058365,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 10",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 166,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 11",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.16450000000000015,
+        "expanded": 168,
+        "length_m": 7.7301845911709055,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 12",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.1464999999999999,
+        "expanded": 166,
+        "length_m": 7.516746030149948,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 13",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.19350000000000006,
+        "expanded": 166,
+        "length_m": 7.427480728627371,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out doorway 14",
+      "set": "held-out",
+      "physicalPassage": false,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 170,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out doorway 15",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 40,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.16450000000000004,
+        "expanded": 163,
+        "length_m": 7.598484387282863,
+        "method": "opening-centre"
+      }
+    },
+    {
+      "id": "held-out double offset 0",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 30,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 120,
+        "length_m": null,
+        "method": "refined-grid"
+      }
+    },
+    {
+      "id": "held-out double offset 0.25",
+      "set": "held-out",
+      "physicalPassage": true,
+      "previous": {
+        "found": false,
+        "minimum_m": null,
+        "expanded": 30,
+        "length_m": null,
+        "method": null
+      },
+      "current": {
+        "found": true,
+        "minimum_m": 0.14499999999999963,
+        "expanded": 165,
+        "length_m": 12.254263783722063,
+        "method": "refined-grid"
+      }
+    }
+  ]
+}

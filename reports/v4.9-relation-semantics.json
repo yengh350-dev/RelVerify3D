@@ -1,0 +1,52 @@
+{
+  "protocol": "relverify3d.query-semantics.v1",
+  "scope": "Controlled query language in synthetic scenes; parser/geometry diagnostic, not natural-language accuracy in the field.",
+  "seed": 49115,
+  "layoutCount": 72,
+  "groundTruth": "Independent projected half-extents containment against both rotated known zones; compare exact complement set.",
+  "unsupportedQueries": [
+    "找不靠近茶几的椅子",
+    "找不是部分重叠的托盘",
+    "找红色的托盘",
+    "找最大的托盘",
+    "找靠近茶几的蓝色椅子",
+    "找最靠近书柜的椅子",
+    "找靠近茶几或沙发的椅子",
+    "找第二个托盘",
+    "找与输送机净距不足 0.3 米但有破损的料车",
+    "找未完全位于标线区外的托盘",
+    "find chair not near table",
+    "find a red pallet",
+    "find wheelchair near table",
+    "find the nearest chair",
+    "find chair 1 m left of table",
+    "find two chairs near table"
+  ],
+  "unitCases": 6,
+  "templates": 33,
+  "catalogOutcomesAnswersAndViewsUnchanged": true,
+  "currentHash": "e17e22873c8f2083ce3c084c0c95c1f4c66c2b0a3fad5c53b7ced4b0be144419",
+  "previousHash": "361c5c6411b679811f3e699f4b1d8411843b700bfc1b49c999fba2c028775413",
+  "previous": {
+    "engineVersion": "1.3.0",
+    "receivingViolation": {
+      "outcome": "verified",
+      "answer": "p1",
+      "expected": "p2"
+    },
+    "exactNegativeLayouts": 0,
+    "unsupportedRejected": 3,
+    "equivalentUnits": 2
+  },
+  "current": {
+    "engineVersion": "1.4.0",
+    "receivingViolation": {
+      "outcome": "verified",
+      "answer": "p2",
+      "expected": "p2"
+    },
+    "exactNegativeLayouts": 72,
+    "unsupportedRejected": 16,
+    "equivalentUnits": 6
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "closed": {
+    "class": "sidebar ",
+    "right": 0,
+    "visibility": "hidden",
+    "pointerEvents": "none",
+    "media": true
+  },
+  "open": {
+    "class": "sidebar open",
+    "right": 224,
+    "visibility": "visible",
+    "pointerEvents": "auto",
+    "media": true
+  },
+  "closedAgain": {
+    "class": "sidebar ",
+    "right": 0,
+    "visibility": "hidden",
+    "pointerEvents": "none",
+    "media": true
+  },
+  "keyboardFiveRightArrows": 0.25,
+  "errors": []
+}

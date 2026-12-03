@@ -1,0 +1,21 @@
+(node:38080) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ manager roll-up counts revisions, distinct shifts and net reversals separately, within the selected scope (1.719209ms)
+(node:38081) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+▶ shift corrections preserve evidence and original receipts across concurrent edits
+  ✔ an exact ledger reference locates just its shift, using the registration rules and project boundary (8.681417ms)
+  ✔ validation and membership apply before exposing or accepting evidence (22.072042ms)
+  ✔ same-key repeat is idempotent, snapshots retain authors and judgments, role revocation applies to repeats (9.965ms)
+  ✔ different submissions on the same version cannot overwrite one another (3.751625ms)
+  ✔ a failed audit rolls back projection, journal and receipt; the same request can then commit (4.034833ms)
+  ✔ newest-first pagination preserves each transition and project removal cascades (15.949667ms)
+✔ shift corrections preserve evidence and original receipts across concurrent edits (546.716791ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 582.43675

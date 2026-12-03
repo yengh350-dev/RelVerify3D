@@ -1,0 +1,22 @@
+▶ full-stack security, persistence, assets and actual worker experiment
+  ✔ origin and CSRF protections (1.692709ms)
+  ✔ registration is closed outside administrator control (0.863708ms)
+  ✔ configuration validation (4.938167ms)
+  ✔ uploads reject false formats and preserve hashes (33.917375ms)
+  ✔ real worker computes reproducible experiment and export (109.499417ms)
+  ✔ role isolation and revocation (145.240458ms)
+  ✔ relation verification persists actual server evidence (6.047458ms)
+  ✔ catalog evidence and audit persist (1.581042ms)
+  ✔ project deletion cascades stored records (2.019291ms)
+  ✔ example research creates real queued jobs once per account (2.818083ms)
+  ✔ local password recovery revokes sessions and accepts the replacement (11142.893959ms)
+✔ full-stack security, persistence, assets and actual worker experiment (12416.282542ms)
+✔ asset API rejects broken models without orphan files and accepts bundled assets with exact hashes (794.285084ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12450.586875

@@ -265,6 +265,10 @@ The relationship canvas explicitly displays at 100% width and height of its cont
 
 Navigation has two functional groups: Research Workspace (overview, projects, scenes/tasks, simulation, relation verification) and Data & Evidence (experiments, assets, data/models), with settings and method/help in the bottom group. Deep links select a domain or saved scenario, enter a persisted run's replay, and open an experiment detail. Search is a modal project/page chooser opened by the trigger or Cmd/Ctrl+K, closed with Escape, with a focus trap and restored prior focus.
 
+### Industrial operations layout (4.3)
+
+**The Persistent Configuration Rule.** The scene/task heading and three tabs—任务配置, 任务点 and 工况与校核—stay sticky inside the configuration pane. Keep the existing compact desktop width: longer tab labels may wrap to two lines while remaining fully readable. Revealing a preflight report scrolls it into view below the retained tabs without animation. Mobile retains the world/playback/telemetry-first stack, followed by full-height configuration and inspection; rule rows gain touch space at 650px rather than widening the document.
+
 ## Elevation & Depth
 
 Three.js geometry, imported CAD, Gaussian assets, lighting, PBR maps and the actual synthetic world provide scene depth. Reading panels are flat at rest; tonal fields and fine borders separate content. Primary buttons have a small ambient lift, a hovered project card has a soft separation shadow, projected labels have minimal separation, and search/toast overlays use stronger ambient elevation. No hard offset shadow is established as the house style.
@@ -327,6 +331,18 @@ The industrial AMR uses its declared 0.34m planning radius and readable wheel/se
 
 **The Industrial Evidence Rule.** Greater visible detail must not silently change a saved experiment or imply physical validation. New warehouse/factory configurations explicitly choose `industrial-v1`; a saved configuration without a layout field stays `legacy`. Geometry, task positions, planning obstacles and displayed source/boundary descriptions must remain consistent. Parameterized scenes are not calibrated site scans, real sensor observations or high-fidelity factory physics.
 
+### Industrial Operations / Preflight / Service (4.3)
+
+The 工况与校核 tab extends the existing light control pane, using ruled rows, tabular metric values and the incumbent blue/amber/red/green meanings. Its three profiles are **几何基线** (`baseline`, geometry without zone speed limits or service dwell), **日常作业** (`shift`, slow zones and timed task service), and **局部检修** (`maintenance`, those rules plus a full-height closed area). Non-baseline profiles apply to authored `industrial-v1` warehouse/factory scenes. Profile controls follow the execution/replay lock; unsupported layouts retain a disabled profile selector and explanatory copy. The summary distinguishes physical obstacles from keepout zones, reports selected-task service time, and names the authored personnel route's speed when enabled.
+
+**The Operational Evidence Rule.** Preflight is a separate worker calculation for the current configuration. Show the text-bearing static verdict, individual checks, JSON export and model boundaries together. Changing configuration cancels the pending request and clears its report; busy, locked, missing-world and read-only states disable new audits. A passing static report does not prove dynamic execution, optimal ordering or real-world safety.
+
+The report checks the configured start/target clearance margin and each target's static path from the start, with dynamic obstacles excluded from planning. The authored personnel route is sampled at 201 points over one cycle against static envelopes and the navigation boundary; this is a sample check, not a continuous collision guarantee. Car reports explicitly defer turning feasibility to execution; arm reports use inverse kinematics without link-collision validation. Rule counts, service seconds and omitted physics remain visible. Worker concurrency and timeout failures surface as errors; they do not produce a passing report.
+
+**The Operational Layer Rule.** A rule row focuses its authored scene region; the inspector names its ground-center reference, X/Y/Z range, full-height policy and source. Speed rules use the device reference point's ground projection. Keep floor paint, optional planning-volume outline and physical cones/barricade distinct: hiding operation paint leaves the keepout cones/barricade visible and does not change planning constraints. Two-point measurement remains a surface-distance tool. The orientation row explicitly reads 设备航向 even when a rule is selected.
+
+**The Service State Rule.** Show remaining service seconds in both the live execution strip and active task annotation; completed tasks receive an explicit 已完成 label and a completed marker color. Compact task labels retain the status suffix. During service, separate overlapping device/task labels in screen space while preserving their world anchors; keep device/clearance labels distinct too. The live strip also reports current speed limit, accumulated service/wait time and any recorded violations. Color supports these text states and never establishes physical safety.
+
 ### Relation Verification
 The adjacent configuration/world surface separates current belief, hidden world and stale memory modes. Projected object labels carry fresh/target/selected/memory styling while sharing the canvas's CSS projection dimensions. Observation budget, strategy, reproducible seed and deterministic Chinese/English keyword query parsing configure the round. The outcome displays observation coverage and the next evidence-gathering view, followed by evidence rows and saved rounds. The server reruns and saves the complete round; browser observations are not silently written as a persisted experiment. There is no connected VLM, real perception system or probabilistic hardware guarantee.
 
@@ -386,3 +402,15 @@ Not canonized: surviving tiny auxiliary/table/catalogue captions, the generic so
 用户要求替换过于简单的工业空间；本轮扩展三维内容与场景操作，沿用已确认的专业科研控制台。以上工业组件记录取自 `dist/industrial-*.js`、`dist/mission-view.js`、`dist/scene-materials.js`、`web/src/industrial-scene.css`、`web/src/App.tsx` 和 `reports/v4.2-ui/round2/` 的实际画面。它不覆盖旧版本记录，也不将 UI、规划包络、建筑背景和机械臂接触模型混为同一层。
 
 一次 detector 输出为六项 advisory，记录保留于 `reports/v4.2-design-detector.json`。11px/10px 的限定用途及工业操作行 hover 色在本文件据实记录；另外三项是渲染材质/设备标牌颜色，不应强行套用界面语义色。没有为清空报告重跑 detector，也没有声称六项都是功能缺陷。独立视觉评审、浏览器及几何执行证据分别见 `reports/v4.2-visual-review.md`、`reports/v4.2-ui/` 和 `reports/v4.2-scene-audit.md`；具体测试结果以各报告为准。
+
+
+## 4.3 工业工况与校核归档（2026-11-06）
+
+本次仅记录已经实现并复核的工业操作扩展，保留 v4 专业科研控制台、既有 token、CPU-first 和人工米制场景边界；不更换视觉方向或迁移 PRODUCT 结构。依据为 `web/src/App.tsx`、`web/src/components/IndustrialOperationsPanel.tsx`、`web/src/industrial-operations.css`、`dist/industrial-operations-view.js`、`dist/mission-view.js`，工况与校核语义另核对 `dist/industrial-operations.js`、`dist/scene-preflight.js` 和 worker 实现。
+
+`reports/v4.3-design-detector.json` 记录为空数组；它不是全平台质量或可访问性认证。独立终审 `reports/v4.3-visual-review.md` 为 SHIP / PASS，F-01 已在源代码及更新的 `reports/v4.3-ui/round2/service-state.png` 中确认以“设备航向”明确数值归属。同目录最终七态截图覆盖仓储、检修定位、校核报告、到站作业、加工车间、现场视角和手机工作区。文档保留紧凑桌面标签换行及手机长页的既定布局；本轮未因归档而重跑 detector、改写运行代码或扩展实际验证范围。
+
+
+## 4.4 实验复查与回放定位（2026-11-13）
+
+沿用现有 Operate 控制台。实验页用平面分隔行组织复查建议、折叠任务清单、可筛选事件和 JSON 导出；事件时间是可访问的三维回放链接。回放控制区新增原生 range 和事件 select，操作游标与证据采样帧分开，跳转暂停，避免连续键盘操作被采样间隔吞掉。移动端事件换为两列加整行正文，原导航逻辑保留。检测器的既有 token advisory 留在 reports/v4.4-design-detector.json，不因此改写全站样式。验证见 reports/v4.4-ui/round2。

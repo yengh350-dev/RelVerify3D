@@ -1,0 +1,26 @@
+vite v8.3.3 building client environment for production...
+transforming...
+
+/assets/lab-sans.woff2 referenced in /assets/lab-sans.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2080 modules transformed.
+rendering chunks...
+computing gzip size...
+platform-dist/index.html                                1.47 kB │ gzip:   0.87 kB
+platform-dist/assets/relation-comparison-D-OrCRwB.js   33.93 kB
+platform-dist/assets/CircularGallery-DJvpLW0a.css       0.18 kB │ gzip:   0.14 kB
+platform-dist/assets/RelationWorkspace-CET5IP5S.css     1.63 kB │ gzip:   0.63 kB
+platform-dist/assets/TaskLibrary-2dealXCW.css           7.51 kB │ gzip:   2.12 kB
+platform-dist/assets/index-B6KRXuNP.css                74.48 kB │ gzip:  15.97 kB
+platform-dist/assets/jsx-runtime-D3jfb0Ew.js            8.90 kB │ gzip:   3.38 kB
+platform-dist/assets/TaskLibrary-Dc0bIbjR.js           14.45 kB │ gzip:   5.94 kB
+platform-dist/assets/RelationWorkspace-B5-7PELi.js     26.44 kB │ gzip:   8.54 kB
+platform-dist/assets/engine-1rtBr_YI.js                32.14 kB │ gzip:  13.73 kB
+platform-dist/assets/CircularGallery-C4Ys0MbD.js       67.52 kB │ gzip:  19.82 kB
+platform-dist/assets/index-BXTUW9Rf.js                664.79 kB │ gzip: 229.88 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 154ms

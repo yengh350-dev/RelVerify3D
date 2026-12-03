@@ -1,0 +1,6 @@
+{
+  "date": "2026-11-06",
+  "origin": "Actual browser screenshot of RelVerify3D v4.3 local test workspace, authored metric geometry and operating rules; not AI-generated photography.",
+  "capture": "warehouse-operations.png",
+  "source": "web/src/App.tsx + dist/mission-view.js + dist/industrial-operations-view.js"
+}

@@ -1,0 +1,39 @@
+{
+  "version": "4.4.0",
+  "date": "2026-11-13",
+  "source": "installed-runtime",
+  "isolatedStorage": true,
+  "resources": [
+    "/assets/favicon.svg",
+    "/assets/index-CAQbxp38.js",
+    "/assets/index-B93_yQ5x.css"
+  ],
+  "preflight": true,
+  "metrics": {
+    "metricVersion": "continuous-operations-v3",
+    "controllerVersion": "predictive-industrial-v1",
+    "status": "completed",
+    "simTime": 156.3000000000013,
+    "distance": 77.41864967224701,
+    "completed": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5"
+    ],
+    "replans": 0,
+    "safetyStops": 0,
+    "collisions": 0,
+    "collisionChecksModelled": true,
+    "minClearance": 0.14243977468482022,
+    "planningMS": 37.85341800000003,
+    "expanded": 13931,
+    "serviceTime_s": 21.00000000000016,
+    "waitTime_s": 1.900000000000001,
+    "zoneViolationTime_s": 0,
+    "zoneViolationCount": 0,
+    "emergencyStops": 0,
+    "minSweptClearance": 0.14243977468482022
+  }
+}

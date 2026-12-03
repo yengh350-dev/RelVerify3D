@@ -1,0 +1,14 @@
+.pace-study {color:#32495c;font-size:13px;line-height:1.55;}
+.pace-study p,.pace-compare p {margin:9px 0;}
+.pace-results h4 {margin:16px 0 5px;font-size:14px;color:#223f55;}
+.pace-results ul {padding:0;margin:0 0 12px;list-style:none;}
+.pace-results li {padding:10px 0;border-top:1px solid #cfdbe4;}
+.pace-results li>div {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;}
+.pace-results li strong {font-size:16px;color:#193e54;font-variant-numeric:tabular-nums;}
+.pace-results li p {margin:4px 0;font-variant-numeric:tabular-nums;}
+.pace-results li small {display:block;color:#455d70;}
+.pace-study button {display:inline-flex;align-items:center;gap:5px;min-height:34px;}
+.pace-compare input {display:block;width:100%;max-width:320px;margin:6px 0;}
+
+.pace-compare {margin:14px 0;padding:12px 0;border-block:1px solid #d4dfe8;font-size:13px;line-height:1.55;color:#344e60;}
+.pace-compare summary {cursor:pointer;font-size:14px;font-weight:650;color:#263d50;}

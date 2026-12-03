@@ -1,0 +1,8 @@
+.clearance-review { margin: 20px 0; border-block: 1px solid var(--line); }
+.clearance-review summary { padding: 12px 0; cursor: pointer; font-weight: 600; }
+.clearance-review p { line-height: 1.7; margin: 4px 0 12px; }
+.clearance-review ol, .clearance-review ul { padding: 0; list-style: none; }
+.clearance-review li { padding: 12px 0; line-height: 1.8; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.clearance-review li + li { border-top: 1px solid var(--line); }
+.clearance-review header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+.clearance-review .table-link { display: inline-flex; align-items: center; gap: 6px; padding-block: 5px; }

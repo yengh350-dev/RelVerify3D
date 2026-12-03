@@ -1,0 +1,296 @@
+{
+  "verifiedFiles": 58,
+  "originalBackup": "~/Documents/Codex/2026-10-07/new-chat/work/relverify3d-before-v4.14/offline-originals",
+  "files": [
+    {
+      "path": "docs/datasets.json",
+      "source": "archived release",
+      "sha256": "04e17360302cad3d8f954cdaf555aba673e02357b3681a1be73edf7aa44b8994"
+    },
+    {
+      "path": "reports/v4-ordering-benchmark.json",
+      "source": "archived release",
+      "sha256": "700afbc819f0bcce20d96fe558d9ce04bae6048d985c1cc2a4165ad5571ee8a9"
+    },
+    {
+      "path": "tests/local-three-loader.mjs",
+      "source": "archived release",
+      "sha256": "e4ae566b146185327e8d46479e9e8b2d2427636a02df5c624072ca165d82b4e8"
+    },
+    {
+      "path": "tests/api.test.mjs",
+      "source": "archived release",
+      "sha256": "b7eb274acd9597c1bea9c97817d71434e8e23702cadec4ae041cba38d1c9810f"
+    },
+    {
+      "path": "tests/engine.test.mjs",
+      "source": "archived release",
+      "sha256": "db05bfb153f2b6a1d1ff115833ca753cde34a0b3070df5d62345fbdec0b45894"
+    },
+    {
+      "path": "tests/experiment-analysis.test.mjs",
+      "source": "release receipt",
+      "sha256": "0a939d63f4dbae705a4e912a0ad53082185e3c52c5ef69596e62c3011e94a289"
+    },
+    {
+      "path": "tests/fixtures/v4.3-mission-engine.js",
+      "source": "release receipt",
+      "sha256": "f58dd848e977a84581fb1fa7b47390e771260b3b9630d41af614974b129b6743"
+    },
+    {
+      "path": "tests/industrial-equipment.test.mjs",
+      "source": "archived release",
+      "sha256": "a6d3ec0db88f7ac45d74a0ce65169895994ae57be57958db8ade37d3751fbb50"
+    },
+    {
+      "path": "tests/industrial-operations-api.test.mjs",
+      "source": "dated source and tested distribution",
+      "sha256": "d6a236faf93e061a6451c76d137efe637b1107a96e0851194085a6604406ee89"
+    },
+    {
+      "path": "tests/industrial-operations-view.test.mjs",
+      "source": "dated source and tested distribution",
+      "sha256": "ece84553cc0fd073bb731ff1c3e9fed841931727996f22b36d9b01d3332a9bf7"
+    },
+    {
+      "path": "tests/industrial-planning.test.mjs",
+      "source": "dated source and tested distribution",
+      "sha256": "7a5fb3cd962cf0acafc216c9a4c24e743fd43c4a37cb591fb5b232d575fa5b34"
+    },
+    {
+      "path": "tests/industrial-scene.test.mjs",
+      "source": "archived release",
+      "sha256": "b8628491dc2eeb1e446290817116fb4d76a7167fe1104fc8c2fd60d59c7f6437"
+    },
+    {
+      "path": "tests/industrial-workcell.test.mjs",
+      "source": "archived release",
+      "sha256": "00dbecdfd8c085c01e18ca78ae7e328e44c49a7cfdfab59e4205c3ed3d6f6427"
+    },
+    {
+      "path": "tests/optimal.test.mjs",
+      "source": "archived release",
+      "sha256": "d5dfe0a892ddd7459e6d9c57ea5110860905498ed142a01ddf7e1ff4eba77ddf"
+    },
+    {
+      "path": "tests/queue.test.mjs",
+      "source": "archived release",
+      "sha256": "c5f1ba9540ee56fdefb57022f45c76c56a10e12642dc1b163e573f743f63f928"
+    },
+    {
+      "path": "tests/replay.test.mjs",
+      "source": "archived release",
+      "sha256": "e1cf4826cc4d324487c332937bcc1a18927d0dd0f1b4b10b1ea809278200f737"
+    },
+    {
+      "path": "tests/research-api.test.mjs",
+      "source": "archived release",
+      "sha256": "466c931a7e1a8916154b1a2032cde45faadc707f12778aa5a3644401281c9bab"
+    },
+    {
+      "path": "tests/scene-bounds.test.mjs",
+      "source": "archived release",
+      "sha256": "f9c6d61dc8b990674c217d0debceb03bf0aa273e16516b10fef9943d66aabc3e"
+    },
+    {
+      "path": "tests/spatial.test.mjs",
+      "source": "archived release",
+      "sha256": "44163f9839b75a2df3ff10aa352e8035004d9a4b57806fd8be621cc975a708d5"
+    },
+    {
+      "path": "tests/test-entry.test.mjs",
+      "source": "archived release",
+      "sha256": "99e6f7ec806b6559dce578a8087aaef9f43961b2b2a03db26a4830a450173164"
+    },
+    {
+      "path": "tests/v411-pace.test.mjs",
+      "source": "release receipt",
+      "sha256": "d99e859fc412d97b100b38e5254eb0eb54f55584afa0eaf3dbd335a372b6bcc2"
+    },
+    {
+      "path": "tests/v44-backend-preflight.test.mjs",
+      "source": "release receipt",
+      "sha256": "c49933ec6726844da54785583bb02804701942dab745493f63da593875af4257"
+    },
+    {
+      "path": "tests/v44-backend-queue.test.mjs",
+      "source": "release receipt",
+      "sha256": "8de798ab8473a04a61afce6bd0fc9828d2075cea1ddfc22da72efec5fa690505"
+    },
+    {
+      "path": "tests/v44-diagnostics.test.mjs",
+      "source": "release receipt",
+      "sha256": "0c49e787d4667ead2276363f96fa4d66531e329de1f1b3162eb55a7d214c08cf"
+    },
+    {
+      "path": "tests/v44-planning.test.mjs",
+      "source": "release receipt",
+      "sha256": "253fcd5732ee70489c021ae97b4a30176d8a1f3a3278e5f9d1ce5ed55cdae4ca"
+    },
+    {
+      "path": "tests/v45-resources.test.mjs",
+      "source": "release receipt",
+      "sha256": "362ce4a31603f7792659b39f5b4ec919f1fb75f4fbf555f15b7962870edb8d73"
+    },
+    {
+      "path": "tests/v46-labels.test.mjs",
+      "source": "release receipt",
+      "sha256": "0bcca13e4b052c5c1846f545590311259a9699950522d5e2c39a92a911ccd111"
+    },
+    {
+      "path": "tests/v46-missions.test.mjs",
+      "source": "release receipt",
+      "sha256": "8d9f8cbd1faad64a6c34f4962422f20acdab38c7f47a9dadf6d67d754fe8591b"
+    },
+    {
+      "path": "tests/v46-relations.test.mjs",
+      "source": "release receipt",
+      "sha256": "d2d4b747ed884d4d348e99e55711f7198e7a8a5349849c882f29c59b539bf62e"
+    },
+    {
+      "path": "tests/v47-clearance-review.test.mjs",
+      "source": "release receipt",
+      "sha256": "76138f709f3b0a11e3ecf4c0d280d9adfe4f19a31abbf5de2bec83c857e3b182"
+    },
+    {
+      "path": "tests/v48-docking.test.mjs",
+      "source": "release receipt",
+      "sha256": "efc85b8a938c3ca8940ad5489d243f9b06b96c80db5570cfcf228cee3e3ea360"
+    },
+    {
+      "path": "tests/v48-operations.test.mjs",
+      "source": "release receipt",
+      "sha256": "bdbf7f4ac3ae841307e6a2078ee404066b06967db2190ab3da422ca6bbf9696e"
+    },
+    {
+      "path": "tests/v48-planning.test.mjs",
+      "source": "release receipt",
+      "sha256": "2d09b97338b6d7fd15404fdcaa349380b8f9b48914e321267f8408f3f07dbf8e"
+    },
+    {
+      "path": "tests/v49-envelope.test.mjs",
+      "source": "release receipt",
+      "sha256": "8c32ba0b4d577979c18482864f3614c5d6e271e6a94eb78609e6e13898b4eefa"
+    },
+    {
+      "path": "tests/v49-relation-history.test.mjs",
+      "source": "release receipt",
+      "sha256": "4936281e7693694884c40b63fc18c0630ec7ffaf56f885fd20edf9240f60b4cf"
+    },
+    {
+      "path": "tests/industrial-browser.cjs",
+      "source": "dated source and tested distribution",
+      "sha256": "15f114e828eb504be40e135ddc933c24ae4050b594f68e47b786c2b7ec978439"
+    },
+    {
+      "path": "tests/industrial-planning-benchmark.mjs",
+      "source": "dated source and tested distribution",
+      "sha256": "2e6d28332cf0a7f6874aef483998d66e52323af00ff3acaf51c3ff8779689a2c"
+    },
+    {
+      "path": "tests/mission-benchmark.mjs",
+      "source": "archived release",
+      "sha256": "8956a0a7beb6f5e178f99482534cba46d9cc317b8ba67810cf373662ec4f5171"
+    },
+    {
+      "path": "tests/ordering-benchmark.mjs",
+      "source": "archived release",
+      "sha256": "70a0dd6a329b2c565de7a6bad0db9dc0a013f1f6d2f012b8c2fea1385d19cc39"
+    },
+    {
+      "path": "tests/research-evidence-benchmark.mjs",
+      "source": "archived release",
+      "sha256": "17ba024f68d0fc1472c543db425e0960147ad30bb339fdbb05d08f83845753a4"
+    },
+    {
+      "path": "tests/run-benchmark.mjs",
+      "source": "archived release",
+      "sha256": "83abb55796af85c3693d85db42771c3cede2c8584aa9c9b8d80daedf5ba88e58"
+    },
+    {
+      "path": "tests/v410-relation-browser.cjs",
+      "source": "release receipt",
+      "sha256": "ad467fb2d3860474df304cf5dbf1f9c6ec433a51c535829325f4a0bf183c800f"
+    },
+    {
+      "path": "tests/v411-handover-browser.cjs",
+      "source": "release receipt",
+      "sha256": "003a13d0010f0270521deb3b8c346fa6cb87c5c980aa88a21cabb736855fe891"
+    },
+    {
+      "path": "tests/v411-motion-legacy.json.gz",
+      "source": "release receipt",
+      "sha256": "2463c594432c5442798d63f2e35dd032d77111b16d7bbbbb229355ab1fd15aff"
+    },
+    {
+      "path": "tests/v411-relation-turn-benchmark.mjs",
+      "source": "release receipt",
+      "sha256": "686cd82b1f19705326fb2703fd2e585ce49f3f626d5611270777fc71bf4740c8"
+    },
+    {
+      "path": "tests/v411-rotation-browser.cjs",
+      "source": "release receipt",
+      "sha256": "08a2e282158c6d22e37c2f7491df789cdfc646ac9fdb52db2fad7431e26940f7"
+    },
+    {
+      "path": "tests/v411-upgrade-browser.cjs",
+      "source": "release receipt",
+      "sha256": "dae68563b762d9876f03710c5f256a642c862b6b79725d7ce1d6b0f356541f8f"
+    },
+    {
+      "path": "tests/v45-workflow-browser.cjs",
+      "source": "release receipt",
+      "sha256": "c03b8fc2a71726c2fe4010ccd3f60d32115d4c2e2e53af9780ea6ba9fc77bb3d"
+    },
+    {
+      "path": "tests/v46-workspaces-browser.cjs",
+      "source": "release receipt",
+      "sha256": "e537cf36542d8bb1193b1a3855df538bc81c274f0e34292081a2c18f6be3d506"
+    },
+    {
+      "path": "tests/v47-handoff-browser.cjs",
+      "source": "release receipt",
+      "sha256": "e92f7e71058f7a0cfb3870ad84f22ef49e27e0af1c5ed0b16c22107ae3b1df58"
+    },
+    {
+      "path": "tests/v47-relation-handoff-browser.cjs",
+      "source": "release receipt",
+      "sha256": "37644b91a47205e904c5cd9b8fa71d8f97de590da9e37837c4fdbd074ac85b4a"
+    },
+    {
+      "path": "tests/v47-rerun-browser.cjs",
+      "source": "release receipt",
+      "sha256": "b3d997425fea3d46ea9510c5d1ed6b5bd0313bd88e0413683d0f91b48d0051ec"
+    },
+    {
+      "path": "tests/v48-catalog-accuracy.mjs",
+      "source": "release receipt",
+      "sha256": "173f4fa626e29312cec341f5baf13bf2eaad96fb92dbbe81186363a51118bb1b"
+    },
+    {
+      "path": "tests/v48-docking-benchmark.mjs",
+      "source": "release receipt",
+      "sha256": "ee28a1c4dd4f50dda75ab96978e70cd2d95089da75017e874a46d0cf9d6d9a00"
+    },
+    {
+      "path": "tests/v48-docking-browser.cjs",
+      "source": "release receipt",
+      "sha256": "0a3e98139d807b00afbc1a928753ca1b94452e61daa4abfc7173fda221aaf45b"
+    },
+    {
+      "path": "tests/v49-relation-benchmark.mjs",
+      "source": "release receipt",
+      "sha256": "2c4ff9200d8bc0e437a64a5de5d8a059a047050870d93b7822990d484649c049"
+    },
+    {
+      "path": "tests/v49-route-benchmark.mjs",
+      "source": "release receipt",
+      "sha256": "98900d865b1fc045dd6e1a68f3ce0c0bd7e0192faeec4110c251e0bbc6abe449"
+    },
+    {
+      "path": "tests/v49-station-accuracy-browser.cjs",
+      "source": "release receipt",
+      "sha256": "d82c8fdff8ac85b8b749ba89d9049c9ab1f3a673c0089bc9ba2c673a869d887e"
+    }
+  ]
+}

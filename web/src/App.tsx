@@ -1,4 +1,9 @@
-import CoordinateInput from "./components/CoordinateInput";
+import { historicalConfig } from "./rerun-config";
+import { RerunDraft } from "./components/RerunEvidence";
+import { stableJSON, submitExperiment } from "./run-submission";
+import { comparisonOrderings, orderingLabel } from "../../dist/strategy-comparison.js";
+import StationSurvey from "./components/StationSurvey";
+import {inspectStations, type StationDrafts, type SurveyUnit} from "./station-survey";
 import {
   readSimulationDraft,
   writeSimulationDraft,
@@ -10,6 +15,7 @@ import "./industrial-scene.css";
 import {
   useState,
   useEffect,
+  useMemo,
   useRef,
   createContext,
   useContext,
@@ -27,6 +33,9 @@ import {
 } from "react-router-dom";
 import {
   LayoutDashboard,
+  ClipboardCheck,
+  CalendarCheck,
+  ListTree,
   FolderKanban,
   Box,
   Orbit,
@@ -83,24 +92,22 @@ import {
 import {
   DOMAINS,
   DEVICES,
-  makeWorld,
   Mission,
-  clearance,
-  armIK,
 } from "../../dist/mission-engine.js";
-import {
-  createScene,
-  mutateScenario,
-  parseQuery,
-  createSession,
-  chooseView,
-  advanceSession,
-  conclude,
-  VIEWS,
-  STRATEGIES,
-} from "../../dist/engine.js";
+import { MISSION_TASKS } from "../../dist/mission-catalog.js";
+import { FACILITIES } from "../../dist/scenario-config.js";
+import { TaskContext } from "./components/TaskContext";
+const ShiftTrials = lazy(() => import("./components/ShiftTrials"));
+const FieldPilot = lazy(() => import("./components/FieldPilot"));
+const TaskLibrary = lazy(() => import("./components/TaskLibrary"));
+const RelationWorkspace = lazy(() => import("./components/RelationWorkspace"));
 import { prepareReplay, replayStateAt } from "../../dist/replay.js";
 import ScenePlan from "./components/ScenePlan";
+import IndustrialOperationsPanel from "./components/IndustrialOperationsPanel";
+import { createSceneResources } from "../../dist/scene-resources.js";
+import { configuredWorld } from "../../dist/scenario-config.js";
+import { OPERATION_PROFILES, speedLimitAt } from "../../dist/industrial-operations.js";
+import pkg from "../../package.json";
 import ResearchOverview from "./components/ResearchOverview";
 import ExperimentWorkspace, {
   RunStatus,
@@ -108,6 +115,11 @@ import ExperimentWorkspace, {
 import RouteBoundary from "./components/RouteBoundary";
 import AnimatedContent from "./components/AnimatedContent";
 const CircularGallery = lazy(() => import("./components/CircularGallery"));
+const sceneResources = createSceneResources(async (file: string) => {
+  const response = await fetch("/data/" + file);
+  if (!response.ok) throw Error(`HTTP ${response.status}`);
+  return response.json();
+});
 const missionModulePath = "/legacy/mission-view.js",
   assetModulePath = "/legacy/platform-asset-view.js";
 import { animate, createScope } from "animejs";
@@ -366,10 +378,13 @@ export default function App() {
               <Route path="/" element={<Overview />} />
               <Route path="/projects" element={<Projects />} />
               <Route path="/projects/:id" element={<ProjectDetail />} />
+              <Route path="/tasks" element={<Suspense fallback={<Loading/>}><TaskLibrary/></Suspense>}/>
               <Route path="/scenes" element={<Scenes />} />
               <Route path="/simulate" element={<Simulation />} />
               <Route path="/verification" element={<Verification />} />
               <Route path="/experiments" element={<Experiments />} />
+              <Route path="/shift-trials" element={<Suspense fallback={<Loading/>}><ShiftTrialsRoute/></Suspense>} />
+              <Route path="/field-pilot" element={<Suspense fallback={<Loading/>}><FieldPilotRoute/></Suspense>} />
               <Route path="/assets" element={<Assets />} />
               <Route path="/data" element={<DataLab />} />
               <Route path="/settings" element={<SettingsPage />} />
@@ -561,11 +576,19 @@ function Auth({ setup, testEntry, onLogin }: Any) {
 }
 const navigation: Any[] = [
   {
-    group: "研究工作空间",
+    group: "项目与试点",
     items: [
-      ["/", "研究总览", LayoutDashboard],
+      ["/", "现场作业台", LayoutDashboard],
+      ["/field-pilot", "现场评估", ClipboardCheck],
+      ["/shift-trials", "班次验收", CalendarCheck],
       ["/projects", "项目空间", FolderKanban],
-      ["/scenes", "场景与任务", Box],
+      ["/tasks", "场景任务库", ListTree],
+    ],
+  },
+  {
+    group: "仿真与复核",
+    items: [
+      ["/scenes", "环境浏览", Box],
       ["/simulate", "三维仿真", Orbit],
       ["/verification", "空间关系复核", Waypoints],
     ],
@@ -627,18 +650,18 @@ function Shell({ children, onLogout }: Any) {
         e.preventDefault();
         setSearching((v) => !v);
       }
-      if (e.key === "Escape") setSearching(false);
+      if (e.key === "Escape") { setSearching(false); setOpen(false); }
     };
     window.addEventListener("keydown", fn);
     return () => window.removeEventListener("keydown", fn);
   }, []);
   return (
     <div className="app-shell">
-      <aside className={"sidebar " + (open ? "open" : "")}>
+      <aside id="platform-navigation" className={"sidebar " + (open ? "open" : "")}>
         <Link to="/" className="brand">
           <Orbit size={27} />
           <span>
-            RelVerify3D<small>空间智能研究平台</small>
+            RelVerify3D<small>工业空间仿真与评估</small>
           </span>
         </Link>
         <div className="workspace-name">
@@ -699,13 +722,13 @@ function Shell({ children, onLogout }: Any) {
         <header className="topbar">
           <button
             className="mobile-menu icon"
-            aria-label="打开导航"
+            aria-label="打开导航" aria-controls="platform-navigation" aria-expanded={open}
             onClick={() => setOpen(true)}
           >
             <Menu />
           </button>
           <div className="breadcrumb">
-            <span>研究工作空间</span>
+            <span>作业空间</span>
             <ChevronRight size={14} />
             <strong>{current?.[1] || "设置与帮助"}</strong>
           </div>
@@ -715,7 +738,7 @@ function Shell({ children, onLogout }: Any) {
               onClick={() => setSearching(true)}
             >
               <Search size={16} />
-              <span>搜索项目与页面</span>
+              <span>搜索项目、任务与页面</span>
               <kbd>⌘ K</kbd>
             </button>
             <span className="connection">
@@ -751,7 +774,7 @@ function Shell({ children, onLogout }: Any) {
           {children}
         </main>
         <footer className="app-footer">
-          <span>RelVerify3D 4.2 · 本地科研平台</span>
+          <span>RelVerify3D {pkg.version} · 工业仿真工作台</span>
           <span>仿真结果有适用边界，详情见方法说明。</span>
           <Link to="/help">方法与来源</Link>
         </footer>
@@ -770,7 +793,7 @@ function Shell({ children, onLogout }: Any) {
               <Search size={20} />
               <input
                 autoFocus
-                placeholder="搜索项目、三维仿真、数据…"
+                aria-label="搜索项目、任务与页面" placeholder="搜索项目、任务、页面…"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
@@ -779,6 +802,8 @@ function Shell({ children, onLogout }: Any) {
               </button>
             </div>
             <div className="search-results">
+              {search.trim() && <button onClick={()=>{nav("/tasks?"+new URLSearchParams({q:search.trim()}));setSearching(false);setSearch("")}}>
+                <ListTree size={18}/>在任务库搜索“{search.trim()}”<ArrowRight size={16}/></button>}
               {[
                 ...navigation
                   .flatMap((g) => g.items)
@@ -1148,9 +1173,10 @@ function Scenes() {
   return (
     <div className="page">
       <Heading
-        title="场景与任务"
-        description="六类尺度、四种具身设备。先选择环境，再进入统一仿真流程。"
+        title="环境浏览"
+        description="按设备查看基础环境，或从任务库直接载入带有工序和约束的配置。"
       >
+        <Link className="button primary" to="/tasks"><ListTree size={16}/>选择场景任务</Link>
         <button className="secondary" onClick={() => setGallery((v) => !v)}>
           <Orbit size={17} />
           {gallery ? "收起空间画廊" : "空间画廊"}
@@ -1302,6 +1328,7 @@ function RunTable({ runs }: Any) {
 const baseConfig = (domain = "warehouse"): Any => ({
   domain,
   layout: ["warehouse", "factory"].includes(domain) ? "industrial-v1" : "legacy",
+  operationProfile: ["warehouse", "factory"].includes(domain) ? "shift" : "baseline",
   device: DOMAINS[domain]?.device || "robot",
   speed: 1,
   margin: domain === "barn" ? 0.02 : 0.12,
@@ -1331,10 +1358,13 @@ function Simulation() {
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
     [configTab, setConfigTab] = useState("mission"),
+    [stationDrafts, setStationDrafts] = useState<StationDrafts>({}),
+    [stationUnit, setStationUnit] = useState<SurveyUnit>("m"),
     [layers, setLayers] = useState({
       labels: true,
       grid: false,
       envelope: false,
+      operations: true,
     }),
     [measure, setMeasure] = useState(false),
     [follow, setFollow] = useState(false),
@@ -1343,6 +1373,7 @@ function Simulation() {
     [speed, setSpeed] = useState(1),
     [savedName, setSavedName] = useState(""),
     [sourceScenario, setSourceScenario] = useState<Any>(null),
+    [sourceRun, setSourceRun] = useState<Any>(null),
     [routeLoading, setRouteLoading] = useState(true),
     [routeError, setRouteError] = useState(""),
     [operationError, setOperationError] = useState(""),
@@ -1356,27 +1387,26 @@ function Simulation() {
     speedRef = useRef(1),
     replay = useRef<Any>(null),
     [replayData, setReplayData] = useState<Any>(null),
-    resources = useRef<Promise<Any> | null>(null),
+    [replayCursor, setReplayCursor] = useState(0),
+    [mapOptions, setMapOptions] = useState<Any[]>([]),
+    [sceneRetry, setSceneRetry] = useState(0),
     hydratedRoute = useRef<string | null>(null),
     operationPending = useRef(false);
   const routeKey = params.toString(),
-    draftKey = simulationDraftKey(user.id),
+    rerunId = params.get("copyRun") || (params.has("scenario") ? params.get("fromRun") : null),
+    draftKey = simulationDraftKey(user.id) + (rerunId ? ".rerun." + encodeURIComponent(rerunId) + (params.get("scenario") ? ".scenario." + encodeURIComponent(params.get("scenario")!) : "") : ""),
+    sourceTask = MISSION_TASKS.find(t => t.id === c.templateId),
     currentProject = projects.find((p: Any) => p.id === projectId),
-    canEdit = user.role !== "viewer" && currentProject?.canEdit !== false,
+    wrongRerunProject = !!sourceRun && sourceRun.projectId !== projectId,
+    canEdit = user.role !== "viewer" && (!projectId || !!currentProject?.canEdit) && !wrongRerunProject,
     isReplay = !!params.get("replay"),
     canUpdate = !!sourceScenario && sourceScenario.projectId === projectId,
     configChanged =
       !sourceScenario ||
-      JSON.stringify(simulationConfigSnapshot(c)) !==
-        JSON.stringify(sourceScenario.config),
+      stableJSON(simulationConfigSnapshot(c)) !== stableJSON(sourceScenario.config),
     dirty =
       !canUpdate || configChanged || savedName.trim() !== sourceScenario.name,
-    groundDevice = ["robot", "car"].includes(c.device),
-    orderings =
-      c.domain === "barn"
-        ? ["euclidean", "exact", "optimal", "learned"]
-        : ["euclidean", "exact", "optimal"];
-  const { data: catalog } = useData("/catalog");
+    orderings = comparisonOrderings(c, c.goals ?? world?.goals);
   useEffect(() => {
     const changed = () => setExpanded(!!document.fullscreenElement);
     document.addEventListener("fullscreenchange", changed);
@@ -1393,6 +1423,7 @@ function Simulation() {
     setOperationError("");
     setReplayData(null);
     setSourceScenario(null);
+    setSourceRun(null);
     setDraftNotice("");
     setPendingAction(null);
     const request = async (path: string) =>
@@ -1415,33 +1446,37 @@ function Simulation() {
         const sid = params.get("scenario"),
           rid = params.get("replay"),
           copyId = params.get("copyRun");
-        if (rid || copyId) {
-          const r = await request("/runs/" + (rid || copyId));
+        if (rid) {
+          const r = await request("/runs/" + encodeURIComponent(rid));
           if (controller.signal.aborted) return;
-          if (rid && !r.result?.trajectory?.length)
+          if (!r.result?.trajectory?.length)
             throw Error("此实验尚无可回放轨迹，请返回实验记录查看状态。");
-          apply(r.config, copyId ? (r.name + " · 副本").slice(0, 80) : r.name);
+          apply(r.config, r.name);
           setProjectId(r.projectId);
-          if (rid) setReplayData(r.result);
-          else {
-            writeSimulationDraft(localStorage, draftKey, {
-              config: r.config,
-              name: (r.name + " · 副本").slice(0, 80),
-              projectId: r.projectId,
-              source: null,
-            });
-            nav("/simulate", { replace: true });
-            notify("已复制实验配置为可编辑草稿，原记录保留。");
-          }
-        } else if (sid) {
-          const source = await request("/scenarios/" + sid);
+          setReplayData(r.result);
+        } else if (copyId) {
+          const r = await request("/runs/" + encodeURIComponent(copyId) + "?view=comparison");
           if (controller.signal.aborted) return;
+          if (!r.config || !DOMAINS[r.config.domain]?.devices.includes(r.config.device))
+            throw Error("来源记录的场景或设备在此版本中不可用。可在实验详情导出原记录。");
+          const restore = validDraft && draft.projectId === r.projectId;
+          apply(restore ? draft.config : historicalConfig(r), restore ? draft.name : (r.name + " · 复跑").slice(0,80));
+          setSourceRun(r);
+          setProjectId(r.projectId);
+          if (restore) setDraftNotice("已恢复此来源实验的独立草稿。");
+        } else if (sid) {
+          const [source, origin] = await Promise.all([
+            request("/scenarios/" + encodeURIComponent(sid)),
+            rerunId ? request("/runs/" + encodeURIComponent(rerunId) + "?view=comparison") : null,
+          ]);
+          if (controller.signal.aborted) return;
+          if (origin && origin.projectId !== source.projectId) throw Error("来源实验与保存配置属于不同项目。");
+          setSourceRun(origin);
           const restore =
             validDraft &&
             draft.source?.id === sid &&
             draft.source?.name === source.name &&
-            JSON.stringify(draft.source?.config) ===
-              JSON.stringify(source.config);
+            stableJSON(draft.source?.config) === stableJSON(source.config);
           apply(
             restore ? draft.config : source.config,
             restore ? draft.name : source.name,
@@ -1450,10 +1485,16 @@ function Simulation() {
           setProjectId(source.projectId);
           if (
             restore &&
-            (JSON.stringify(draft.config) !== JSON.stringify(source.config) ||
+            (stableJSON(draft.config) !== stableJSON(source.config) ||
               draft.name !== source.name)
           )
             setDraftNotice("已恢复该配置尚未保存的本机修改。");
+        } else if (params.has("task")) {
+          const task = MISSION_TASKS.find(t => t.id === params.get("task"));
+          if (!task) throw Error("这个仿真任务不存在，请返回任务库重新选择。");
+          if (validDraft && !draft.source && draft.config.templateId === task.id && draft.projectId === projectId)
+            apply(draft.config, draft.name);
+          else apply({...task.config, templateId:task.id}, task.title);
         } else if (
           !params.get("domain") &&
           !params.has("fresh") &&
@@ -1495,6 +1536,7 @@ function Simulation() {
       routeLoading ||
       routeError ||
       isReplay ||
+      wrongRerunProject ||
       hydratedRoute.current !== routeKey
     )
       return;
@@ -1521,6 +1563,7 @@ function Simulation() {
       routeLoading ||
       routeError ||
       isReplay ||
+      sourceRun ||
       !sourceScenario ||
       !projectId ||
       sourceScenario.projectId === projectId ||
@@ -1538,8 +1581,42 @@ function Simulation() {
     nav("/simulate", { replace: true });
   }, [projectId, routeLoading]);
   const locked = state.status === "running" || state.status === "paused";
-  const controlsLocked =
-    locked || isReplay || routeLoading || !!routeError || busy;
+  function locateObstacle(index:number) {
+    const obstacle=world?.obstacles[index];
+    if (obstacle) {
+      view.current?.select({kind:"obstacle",id:obstacle.id,name:obstacle.id || "障碍 "+(index+1),obstacle});
+      view.current?.focusSelection();
+    }
+  }
+  const editingLocked = locked || isReplay || routeLoading || !!routeError || busy;
+  const stationPending = Object.keys(stationDrafts).length > 0;
+  const controlsLocked = editingLocked || stationPending;
+  const survey = useMemo(() => world ? inspectStations(world, c.margin, stationDrafts, stationUnit) : null,
+    [world, c.margin, stationDrafts, stationUnit]);
+  const stationBlocked = !isReplay && (stationPending || (!!c.goals && survey?.valid === false));
+  const stationFocus = useRef<{oldWorld:Any;id:string}|null>(null);
+  useEffect(()=>{
+    if(ready && world && !stationPending && stationFocus.current && world!==stationFocus.current.oldWorld && configTab==="goals"){
+      document.getElementById(stationFocus.current.id)?.focus();
+      stationFocus.current=null;
+    }
+  },[ready,world,stationPending,configTab]);
+  useEffect(() => { setStationDrafts({}); }, [routeKey, projectId]);
+  function editStation(id:string) {
+    setConfigTab("goals");
+    view.current?.select({kind:"goal",id});
+    view.current?.focusSelection();
+    requestAnimationFrame(()=>document.getElementById("survey-edit-"+id+"-X")?.focus());
+  }
+  function applyStations() {
+    if (editingLocked || !stationPending || !survey?.valid) return;
+    stationFocus.current = {oldWorld:world,id:document.activeElement?.id.startsWith("survey-edit-") ? document.activeElement.id : "survey-edit-"+Object.keys(stationDrafts)[0]+"-X"};
+    setStationDrafts({});
+    setWorld(null);
+    setReady(false);
+    setC((previous:Any)=>({...previous,goals:survey.goals}));
+    notify("已应用整组站点坐标，配置可保存或提交。");
+  }
   const readout = (m: Any) => ({
     status: m.status,
     pos: m.pos.slice(),
@@ -1555,47 +1632,40 @@ function Simulation() {
     joints: m.joints?.slice(),
     log: m.log.slice(-12),
     telemetry: m.telemetry.slice(-100),
+    operationPhase: m.operationPhase,
+    serviceRemaining_s: m.serviceRemaining_s,
+    serviceTime_s: m.serviceTime_s,
+    waitTime_s: m.waitTime_s,
+    zoneViolationCount: m.zoneViolationCount,
+    emergencyStops: m.emergencyStops,
   });
   useEffect(() => {
     let cancelled = false;
     setReady(false);
     setWorld(null);
+    setInspection(null);
+    mission.current = null;
+    replay.current = null;
     if (routeLoading || routeError) return;
 
     setError("");
     let v: Any = null;
-    if (!resources.current) {
-      const readJSON = async (url: string) => {
-        const response = await fetch(url);
-        if (!response.ok) throw Error("无法读取场景资源，请重试");
-        return response.json();
-      };
-      resources.current = Promise.all([
-        import(/* @vite-ignore */ missionModulePath),
-        readJSON("/data/barn-maps.json"),
-        readJSON("/data/cost-model.json"),
-      ]).catch((e) => {
-        resources.current = null;
-        throw e;
-      });
+    if (c.domain === "barn") {
+      sceneResources.maps().then((maps) => {
+        if (!cancelled) setMapOptions(maps);
+      }, () => {}); // The load below reports the map error and enables retry.
     }
-    resources.current
-      .then(([mod, maps, model]) => {
+    Promise.all([
+      import(/* @vite-ignore */ missionModulePath),
+      sceneResources.load(c, { geometryOnly: !!replayData }),
+    ])
+      .then(([mod, { map, model }]) => {
         if (cancelled || !canvas.current) return;
-        const map = maps.maps.find((m: Any) => m.id === c.mapId);
-        if (c.domain === "barn" && !map)
-          throw Error("所选 BARN 地图未安装，请重新选择地图");
-        const w = makeWorld(
-          c.domain,
-          c.device,
-          c.domain === "barn" ? map : null,
-          c.layout || "legacy",
-        );
-        if (c.goals) w.goals = structuredClone(c.goals);
-        w.dynamic.enabled = c.dynamic;
+        const w = configuredWorld(c, map, replayData?.world);
         const m = new Mission(w, {
           speed: c.speed,
           margin: c.margin,
+          arrivalTolerance_m: c.arrivalTolerance_m,
           ordering: c.ordering,
           model,
         });
@@ -1637,6 +1707,7 @@ function Simulation() {
             if (lastUi > 0.15) {
               lastUi = 0;
               setState(readout(m));
+              if (replay.current) setReplayCursor(Math.min(replay.current.time, replay.current.frames.at(-1)?.t || 0));
               setInspection(v.describeSelection());
             }
           },
@@ -1646,8 +1717,18 @@ function Simulation() {
         view.current = v;
         v.setWorld(w);
         setCutaway(true);
+        if (replay.current) {
+          const requested = Number(params.get("time") || 0);
+          replay.current.time = Number.isFinite(requested) ? Math.max(0, Math.min(requested, replay.current.frames.at(-1)?.t || 0)) : 0;
+          const initial = replayStateAt(replayData, replay.current.frames, replay.current.time, false);
+          if (initial) { Object.assign(m, initial); v.setRecordedTrace(replay.current.frames, initial.t); }
+          setReplayCursor(replay.current.time);
+        }
         v.update(m);
-        for (const [layer, on] of Object.entries(layers)) v.setLayer(layer, on);
+        for (const [layer, on] of Object.entries(layers)) {
+          if (layer === "operations") v.setOperationsVisible?.(on);
+          else v.setLayer(layer, on);
+        }
         setMeasure(false);
         setFollow(false);
         v.renderer.setPixelRatio(Math.min(devicePixelRatio, 1.6));
@@ -1659,7 +1740,7 @@ function Simulation() {
           setError(
             "三维视图加载失败：" +
               e.message +
-              "。可刷新重试，服务端实验仍可提交。",
+              "。仍可提交服务端实验。",
           );
       });
     return () => {
@@ -1667,12 +1748,27 @@ function Simulation() {
       v?.dispose();
       view.current = null;
     };
-  }, [JSON.stringify(c), replayData, routeLoading, routeError, retry]);
+  }, [JSON.stringify(c), replayData, routeLoading, routeError, retry, sceneRetry]);
   function configure(k: string, v: Any) {
     if (controlsLocked) return;
     setC((a: Any) => ({ ...a, [k]: v }));
   }
+  function seekReplay(time: number) {
+    const rp = replay.current, m = mission.current, v = view.current;
+    if (!rp || !m || !v || !replayData || !Number.isFinite(time)) return;
+    rp.time = Math.max(0, Math.min(time, rp.frames.at(-1)?.t || 0));
+    rp.playing = false;
+    setReplayCursor(rp.time);
+    const frame = replayStateAt(replayData, rp.frames, rp.time, false);
+    if (!frame) return;
+    Object.assign(m, frame);
+    v.setRecordedTrace(rp.frames, frame.t);
+    v.update(m);
+    setState(readout(m));
+    setInspection(v.describeSelection());
+  }
   function action(a: string) {
+    if (stationBlocked && ["start","step"].includes(a)) return;
     try {
       const m = mission.current;
       if (!m || !view.current) return;
@@ -1694,6 +1790,7 @@ function Simulation() {
         }
       }
       if (a === "reset") {
+        if (replay.current) { seekReplay(0); return; }
         setC((v: Any) => ({ ...v, reset: Date.now() }));
       }
       if (a === "overview") {view.current.overview();setCutaway(true);setFollow(false);}
@@ -1734,16 +1831,18 @@ function Simulation() {
     const config = cleanConfig(),
       name = savedName.trim() || DOMAINS[c.domain].name + "任务配置",
       linkedScenario =
-        sourceScenario?.projectId === pid && !configChanged
+        sourceScenario?.projectId === pid
           ? sourceScenario.id
           : undefined;
     if (action === "run" || action === "batch") {
-      const result = await post(
+      const result = await submitExperiment(
+        user.id,
         "/projects/" + pid + (action === "batch" ? "/runs/batch" : "/runs"),
         {
           name,
           config,
           ...(linkedScenario ? { scenarioId: linkedScenario } : {}),
+          ...(sourceRun ? { sourceRunId: sourceRun.id } : {}),
           ...(action === "batch" ? { orderings } : {}),
         },
       );
@@ -1764,26 +1863,27 @@ function Simulation() {
     const nextName = action === "copy" ? (name + " · 副本").slice(0, 80) : name;
     let saved;
     if (updating) {
-      await http.patch("/scenarios/" + sourceScenario.id, {
+      const updated = await http.patch("/scenarios/" + sourceScenario.id, {
         name: nextName,
         config,
       });
-      saved = { ...sourceScenario, name: nextName, config };
+      saved = { ...sourceScenario, name: nextName, config: updated.data.data.config };
     } else
       saved = await post("/projects/" + pid + "/scenarios", {
         name: nextName,
         config,
       });
+    setC(structuredClone(saved.config));
     setSourceScenario(saved);
     setSavedName(nextName);
     setDraftNotice("配置已保存到项目，本机草稿同步保留。");
     refresh();
     notify(updating ? "已更新原配置" : "已保存新配置");
-    nav("/simulate?scenario=" + saved.id, { replace: true });
+    nav("/simulate?scenario=" + saved.id + (sourceRun ? "&fromRun=" + encodeURIComponent(sourceRun.id) : ""), { replace: true });
   }
   async function persist(action: string) {
     if (
-      operationPending.current ||
+      stationBlocked || operationPending.current ||
       isReplay ||
       routeLoading ||
       routeError ||
@@ -1809,7 +1909,7 @@ function Simulation() {
   }
   async function createProject(e: Any) {
     e.preventDefault();
-    if (operationPending.current) return;
+    if (operationPending.current || stationBlocked) return;
     operationPending.current = true;
     setBusy(true);
     setOperationError("");
@@ -1848,7 +1948,7 @@ function Simulation() {
               <button
                 className="secondary"
                 disabled={
-                  busy ||
+                  stationBlocked || busy ||
                   !canEdit ||
                   routeLoading ||
                   !!routeError ||
@@ -1862,16 +1962,16 @@ function Simulation() {
               {canUpdate && (
                 <button
                   className="secondary"
-                  disabled={busy || !canEdit || routeLoading || !!routeError}
+                  disabled={stationBlocked || busy || !canEdit || routeLoading || !!routeError}
                   onClick={() => persist("copy")}
                 >
                   另存为
                 </button>
               )}
-              {["robot", "drone"].includes(c.device) && (
+              {c.device !== "arm" && (
                 <button
                   className="secondary"
-                  disabled={busy || !canEdit || routeLoading || !!routeError}
+                  disabled={orderings.length < 2 || stationBlocked || busy || !canEdit || routeLoading || !!routeError}
                   onClick={() => persist("batch")}
                 >
                   <Layers3 size={16} />
@@ -1880,7 +1980,7 @@ function Simulation() {
               )}
               <button
                 className="primary"
-                disabled={busy || !canEdit || routeLoading || !!routeError}
+                disabled={stationBlocked || busy || !canEdit || routeLoading || !!routeError}
                 onClick={() => persist("run")}
               >
                 <FlaskConical size={16} />
@@ -1900,15 +2000,34 @@ function Simulation() {
           )}
         </div>
       </div>
+      {stationPending && <div className="survey-pending" role="status">有 {Object.keys(stationDrafts).length} 个站点尚未应用。应用或撤回后可执行、保存与提交。
+        {configTab!=="goals" && <button type="button" className="table-link" onClick={()=>editStation(Object.keys(stationDrafts)[0])}>继续编辑坐标</button>}</div>}
+      {!stationPending && stationBlocked && configTab==="mission" && <div className="survey-pending" role="status">当前站点不满足所选约束。
+        <button type="button" className="table-link" onClick={()=>editStation(Object.keys(survey!.issues)[0]||world.goals[0].id)}>检查任务点</button></div>}
+      {!isReplay && sourceRun && !routeLoading && !routeError &&
+        <RerunDraft source={sourceRun} config={c} locked={controlsLocked || !canEdit}
+          onToggle={()=>configure("dynamic",!c.dynamic)}
+          onRestore={()=>setC(historicalConfig(sourceRun))}/>}
+      {!isReplay && !routeError && !routeLoading && <TaskContext kind="mission" task={sourceTask}
+        onReset={sourceTask && !controlsLocked ? () => {setC(structuredClone({...sourceTask.config,templateId:sourceTask.id}));setSavedName(sourceTask.title)} : undefined}/>}
       <ErrorLine error={operationError || routeError || error} />
+      {error && !routeError && !routeLoading && (
+        <div className="simulation-recovery">
+          <button className="secondary" onClick={() => setSceneRetry(n => n + 1)}>
+            重试三维视图
+          </button>
+        </div>
+      )}
       {routeError && (
         <div className="simulation-recovery">
           <button className="secondary" onClick={() => setRetry((n) => n + 1)}>
             重试加载
           </button>
+          {rerunId && <Link className="button secondary" to="/experiments">返回实验记录</Link>}
           <Link className="button secondary" to="/simulate?fresh=1">
             开始新配置
           </Link>
+          <Link className="button secondary" to="/tasks?kind=mission">返回仿真任务库</Link>
         </div>
       )}
       {!isReplay && !routeLoading && !routeError && (
@@ -1928,7 +2047,9 @@ function Simulation() {
               : "本机草稿"}
           </span>
           {draftNotice && <span>{draftNotice}</span>}
-          {!canEdit && (
+          {wrongRerunProject && <strong>复跑记录需要保存在来源项目。
+            <button className="quiet" onClick={()=>setProjectId(sourceRun.projectId)}>切回来源项目</button></strong>}
+          {!canEdit && !wrongRerunProject && (
             <strong>
               当前项目只读，可查看与预览；保存和提交需要编辑权限。
             </strong>
@@ -1967,7 +2088,7 @@ function Simulation() {
             </button>
             <button
               className="primary"
-              disabled={busy || !newProjectName.trim()}
+              disabled={busy || stationBlocked || !newProjectName.trim()}
             >
               {busy ? "正在处理…" : "创建并继续"}
             </button>
@@ -1990,6 +2111,7 @@ function Simulation() {
       )}
       <div className="workbench">
         <aside className="sim-controls">
+          <div className="sim-controls-heading">
           <div className="sim-pane-title">
             <SlidersHorizontal size={17} />
             <h2>场景与任务</h2>
@@ -2007,6 +2129,10 @@ function Simulation() {
             >
               任务点
             </button>
+            <button className={configTab === "operations" ? "active" : ""} onClick={() => setConfigTab("operations")}>
+              工况与校核
+            </button>
+          </div>
           </div>
           {configTab === "mission" ? (
             <>
@@ -2016,6 +2142,7 @@ function Simulation() {
                   disabled={controlsLocked}
                   onChange={(e) => {
                     setC(baseConfig(e.target.value));
+                    if(params.has("task"))nav("/simulate?domain="+e.target.value,{replace:true});
                     setMeasure(false);
                     setFollow(false);
                   }}
@@ -2030,13 +2157,19 @@ function Simulation() {
               {["warehouse", "factory"].includes(c.domain) && (
                 <Field label="场景布局">
                   <select aria-label="场景布局" value={c.layout || "legacy"} disabled={controlsLocked}
-                    onChange={(e) => setC((value: Any) => ({...value,layout:e.target.value,goals:undefined}))}>
+                    onChange={(e) => setC((value: Any) => ({...value,layout:e.target.value,facility:undefined,operationProfile:e.target.value === "industrial-v1" ? "shift" : "baseline",goals:undefined}))}>
                     <option value="industrial-v1">工业作业场景 · {c.domain === "warehouse" ? "42 × 30" : "44 × 32"} m</option>
                     <option value="legacy">基础布局 · 兼容历史实验</option>
                   </select>
                   <small>布局会随配置保存；旧实验保留原始几何。</small>
                 </Field>
               )}
+              {Object.values(FACILITIES).some((f:Any)=>f.domain===c.domain && f.layout===c.layout) && <Field label="设施布置">
+                <select disabled={controlsLocked} value={c.facility||""} onChange={e=>setC((prev:Any)=>({...prev,facility:e.target.value||undefined,goals:undefined}))}>
+                  <option value="">标准布置</option>
+                  {Object.entries(FACILITIES).filter(([,f]:Any)=>f.domain===c.domain && f.layout===c.layout).map(([id,f]:Any)=><option key={id} value={id}>{f.name}</option>)}
+                </select>
+              </Field>}
               <Field label="具身设备">
                 <select
                   disabled={controlsLocked}
@@ -2045,6 +2178,7 @@ function Simulation() {
                     setC((v: Any) => ({
                       ...v,
                       device: e.target.value,
+                      arrivalTolerance_m: ["robot","drone"].includes(e.target.value) ? v.arrivalTolerance_m : undefined,
                       goals: undefined,
                       ordering: ["car", "arm"].includes(e.target.value)
                         ? "exact" : e.target.value === "drone" ? "euclidean" : "optimal",
@@ -2065,7 +2199,7 @@ function Simulation() {
                     value={c.mapId}
                     onChange={(e) => configure("mapId", +e.target.value)}
                   >
-                    {catalog?.mapIds.map((id: number) => (
+                    {mapOptions.map(({ id }) => (
                       <option key={id} value={id}>
                         world_{id} · 官方合成地图
                       </option>
@@ -2089,8 +2223,9 @@ function Simulation() {
                   value={c.ordering}
                   onChange={(e) => configure("ordering", e.target.value)}
                 >
-                  <option value="exact">逐点精确成本</option>
-                  <option value="euclidean">直线距离贪心</option>
+                  {c.device!=="arm"&&<option value="listed">按工单顺序执行</option>}
+                  <option value="exact">{c.device==="arm"?"按机械臂工序执行":c.device==="car"?"直线成本与转向规划":"逐点精确成本"}</option>
+                  {c.device !== "arm" && <option value="euclidean">直线距离贪心</option>}
                   {!["car", "arm"].includes(c.device) && (
                     <option value="optimal">整体任务顺序优化</option>
                   )}
@@ -2118,13 +2253,21 @@ function Simulation() {
                   }
                 />
               </Field>
+              {["robot","drone"].includes(c.device) && <Field label="到站判定半径 / m"
+                hint="每段行程终点的到站控制阈值。中途路径点沿用导航步进规则，实际停靠偏差见实验记录。">
+                <select value={c.arrivalTolerance_m ?? 0.1} disabled={controlsLocked}
+                  onChange={e=>configure("arrivalTolerance_m", Number(e.target.value))}>
+                  {[...new Set([0.1,0.05,0.01,0.005,...(Number.isFinite(c.arrivalTolerance_m)?[c.arrivalTolerance_m]:[])])]
+                    .sort((a,b)=>b-a).map(value=><option key={value} value={value}>{value} m · {Number((value*1000).toPrecision(12))} mm{value===0.1?"（默认）":""}</option>)}
+                </select>
+              </Field>}
               <Field label="设备速度倍率">
                 <select
                   disabled={controlsLocked}
                   value={c.speed}
                   onChange={(e) => configure("speed", +e.target.value)}
                 >
-                  {[0.5, 0.75, 1, 1.25, 1.5].map((v) => (
+                  {[...new Set([0.25,0.5,0.75,1,1.25,1.5,...(Number.isFinite(c.speed)?[c.speed]:[])])].sort((a,b)=>a-b).map((v) => (
                     <option key={v} value={v}>
                       {v}×
                     </option>
@@ -2154,83 +2297,26 @@ function Simulation() {
               </Field>
               <small className="control-note">
                 实时预览运行于浏览器。提交实验后由服务端独立执行，结果存入数据库。
-                {["robot", "drone"].includes(c.device) &&
-                  `“提交策略对照”会保持当前条件一致，仅改变 ${orderings.length} 种任务顺序策略。`}
+                {c.device !== "arm" && (orderings.length > 1
+                  ? `本次对照包含${orderings.map(s => orderingLabel(s, c.device)).join("、")}。${c.device === "car" ? "车辆工单使用独立的接续控制，两组结果用于比较整套执行方案。" : ""}`
+                  : "工单对照需要每个前置站点都排在依赖它的站点之前。")}
               </small>
             </>
+          ) : configTab === "operations" ? (
+            <IndustrialOperationsPanel config={c} world={world} locked={controlsLocked} canAudit={user.role !== "viewer"}
+              stationIssues={stationPending ? {} : survey?.issues} onEditStation={editStation}
+              onChange={(value: string) => configure("operationProfile", value)}
+              onApplySpeed={(speed:number)=>{configure("speed",speed);notify("工单速度已设为 "+speed+"×，可保存或提交实验。");}}
+              onApplyOrder={(goals:Any[],margin:number)=>{if(controlsLocked)return;setC((prev:Any)=>({...prev,goals,margin,ordering:"listed"}));notify("已采用连续工单，可保存配置或提交服务端实验。");}}
+              onApplyMargin={(m:number)=>{configure("margin",m);notify("工作净距已设为 "+m+" m，可保存配置或提交实验。");}} onLocateObstacle={locateObstacle}
+              onInspect={(id: string) => { view.current?.select({kind:"operation",id});view.current?.focusSelection(); }} />
           ) : (
-            <div className="goal-editor">
-              {world?.goals.map((g: Any, i: number) => (
-                <div key={g.id}>
-                  <div className="goal-heading">
-                    <strong>{g.id}</strong>
-                    <span>{g.name}</span>
-                    <button
-                      className="icon"
-                      aria-label={"定位 " + g.id}
-                      onClick={() => {
-                        view.current?.select({ kind: "goal", id: g.id });
-                        view.current?.focusSelection();
-                      }}
-                    >
-                      <MapPin size={16} />
-                    </button>
-                  </div>
-                  <div className="coordinates">
-                    {["X", "Y", "Z"].map((a, k) => (
-                      <label key={a}>
-                        <span>{a} / m</span>
-                        <CoordinateInput
-                          label={g.id + " " + a + " 坐标"}
-                          disabled={controlsLocked || (groundDevice && k === 1)}
-                          title={
-                            groundDevice && k === 1
-                              ? "地面设备的 Y 坐标固定为运动平面高度"
-                              : undefined
-                          }
-                          value={g.pos[k]}
-                          onCommit={(value: number) => {
-                            const goals = structuredClone(world.goals);
-                            goals[i].pos[k] = value;
-                            if (!Number.isFinite(value)) return false;
-                            const valid =
-                              c.device === "arm"
-                                ? armIK(goals[i].pos)
-                                : clearance(
-                                    world,
-                                    goals[i].pos,
-                                    c.device,
-                                    0,
-                                    false,
-                                  ) >= c.margin;
-                            if (!valid) {
-                              notify("坐标不可达、位于障碍内或不满足间距。");
-                              return false;
-                            }
-                            configure("goals", goals);
-                            return true;
-                          }}
-                        />
-                      </label>
-                    ))}
-                  </div>
-                </div>
-              ))}
-              <button
-                className="secondary"
-                disabled={controlsLocked || !c.goals}
-                onClick={() => configure("goals", undefined)}
-              >
-                恢复默认任务点
-              </button>
-              <p className="control-note">
-                坐标采用 Y 向上的局部米制坐标系。
-                {groundDevice
-                  ? `当前地面设备的 Y 固定为 ${world?.start?.[1] ?? "—"} m，只编辑 X/Z；`
-                  : "可编辑三维目标位置；"}
-                输入后按回车或移出输入框应用，并检查可达性与间距；运行中锁定配置。
-              </p>
-            </div>
+            world && survey && <StationSurvey world={world} unit={stationUnit} setUnit={setStationUnit}
+              drafts={stationDrafts} setDrafts={setStationDrafts} locked={editingLocked} result={survey}
+              commit={(goals:Any[])=>configure("goals",goals)} apply={applyStations}
+              focus={(id:string)=>{view.current?.select({kind:"goal",id});view.current?.focusSelection();}}
+              inspectObstacle={locateObstacle}
+              canRestore={!!c.goals} restore={()=>configure("goals",undefined)}/>
           )}
         </aside>
         <section className="world-pane">
@@ -2267,13 +2353,14 @@ function Simulation() {
             </div>
           </div>
           <div className="industrial-view-options">
-            <span>{world?.layout === "industrial-v1" ? "工业作业场景" : "米制场景"}<small>{world?.obstacles.length ?? 0} 处规划障碍 · {world?.goals.length ?? 0} 个任务点</small></span>
+            <span>{FACILITIES[c.facility]?.name || (world?.layout === "industrial-v1" ? "工业作业场景" : "米制场景")}<small>{world?.obstacles.filter((o: Any) => !o.operationalKeepout).length ?? 0} 处实体障碍 · {world?.goals.length ?? 0} 个任务点 · {OPERATION_PROFILES[c.operationProfile || "baseline"].name}</small></span>
             <div>
               <button type="button" onClick={() => action("walkthrough")} disabled={!ready}><Eye size={15}/>现场视角</button>
               <label><input type="checkbox" checked={cutaway} disabled={!ready} onChange={e=>{setCutaway(e.target.checked);view.current?.setCutaway(e.target.checked);}}/>建筑剖切</label>
             </div>
           </div>
-          <div ref={canvas} className="world-canvas">
+          <div className="world-canvas">
+            <div ref={canvas} className="world-render-surface"/>
             {!ready && (
               <div className="canvas-loading">
                 <LoaderCircle className="spin" />
@@ -2296,7 +2383,7 @@ function Simulation() {
             <button
               className="primary"
               disabled={
-                !ready ||
+                stationBlocked || !ready ||
                 ["completed", "blocked", "timeout"].includes(state.status)
               }
               onClick={() =>
@@ -2320,7 +2407,7 @@ function Simulation() {
               className="secondary"
               aria-label="单步"
               disabled={
-                !ready ||
+                stationBlocked || !ready ||
                 ["running", "completed", "blocked", "timeout"].includes(
                   state.status,
                 )
@@ -2354,6 +2441,13 @@ function Simulation() {
               {number(state.t, 1)} <small>s</small>
             </span>
           </div>
+          {isReplay && replayData && <div className="replay-timeline">
+            <label htmlFor="replay-position">轨迹时间 <span>{number(replayCursor, 2)} / {number(replayData.trajectory.at(-1)?.t, 1)} s</span></label>
+            <input id="replay-position" type="range" min="0" max={replayData.trajectory.at(-1)?.t || 0} step="0.05" value={replayCursor} disabled={!ready} onChange={e => seekReplay(Number(e.target.value))}/>
+            <label>事件定位 <select aria-label="回放事件定位" value="" disabled={!ready} onChange={e=>{if(e.target.value!=="")seekReplay(Number(e.target.value));}}>
+              <option value="">选择事件跳转…</option>{replayData.events?.filter((e:Any)=>Number.isFinite(e.t)).map((e:Any,i:number)=><option key={i} value={e.t}>{number(e.t,1)} s · {e.text}</option>)}
+            </select></label><p>拖动或使用方向键移动游标，显示不晚于游标的最近记录帧。定位后暂停，原始指标不变。</p>
+          </div>}
           <div className="telemetry-strip">
             <div>
               <span>路程</span>
@@ -2384,6 +2478,12 @@ function Simulation() {
               </strong>
             </div>
           </div>
+          {world && (world.operations || state.operationPhase === "dispatch-wait" || state.operationPhase === "service" || world.goals.some((g:Any)=>g.service_s>0)) && <div className="operation-live" aria-label="作业执行状态">
+            <strong>{state.operationPhase === "dispatch-wait" ? "等待人员让行" : state.operationPhase === "service" ? `到站作业 · 剩余 ${number(state.serviceRemaining_s, 1)} s` : state.status === "completed" ? "本次任务结束" : world.operations ? "区域规则已启用" : "按工单前往下一站"}</strong>
+            <span>当前位置限速 {Number.isFinite(speedLimitAt(world, state.pos)) ? `${number(speedLimitAt(world, state.pos))} m/s` : "设备上限"}</span>
+            <span>作业 {number(state.serviceTime_s || 0, 1)} s · 等待 {number(state.waitTime_s || 0, 1)} s</span>
+            {!!state.zoneViolationCount && <em>记录到 {state.zoneViolationCount} 次限速违规</em>}
+          </div>}
         </section>
         <aside className="sim-inspector">
           <div className="sim-pane-title">
@@ -2406,18 +2506,21 @@ function Simulation() {
             </div>
             {inspection?.size && (
               <div className="inspection-row">
-                <span>渲染尺寸 X/Y/Z</span>
+                <span>{inspection?.operation ? "规则范围 X/Y/Z" : "渲染尺寸 X/Y/Z"}</span>
                 <strong>
                   {inspection.size.map((v: number) => number(v)).join(" / ")} m
                 </strong>
               </div>
             )}
+            {inspection?.operation && <div className="inspection-row">
+              <span>通行规则</span><strong>{inspection.operation.kind === "keepout" ? "全高度禁止进入" : `${number(inspection.operation.speedLimit)} m/s · 全高度`}</strong>
+            </div>}
             <div className="inspection-row">
               <span>模型来源</span>
               <strong>{inspection?.source || "读取模型中…"}</strong>
             </div>
             <div className="inspection-row">
-              <span>航向</span>
+              <span>设备航向</span>
               <strong>
                 {number(((state.heading || 0) * 180) / Math.PI, 1)}°
               </strong>
@@ -2449,6 +2552,7 @@ function Simulation() {
               ["labels", "坐标与实体标注"],
               ["grid", "米制参考网格"],
               ["envelope", "规划包络与间距"],
+              ...(world?.operations ? [["operations", "作业区标线与规则"]] : []),
             ].map(([k, n]) => (
               <label className="toggle-row" key={k}>
                 <span>{n}</span>
@@ -2457,7 +2561,8 @@ function Simulation() {
                   checked={(layers as Any)[k]}
                   onChange={(e) => {
                     setLayers((l) => ({ ...l, [k]: e.target.checked }));
-                    view.current?.setLayer(k, e.target.checked);
+                    if (k === "operations") view.current?.setOperationsVisible?.(e.target.checked);
+                    else view.current?.setLayer(k, e.target.checked);
                   }}
                 />
               </label>
@@ -2495,6 +2600,12 @@ function Simulation() {
       </div>
     </div>
   );
+}
+function ShiftTrialsRoute() {
+  return <ShiftTrials {...useApp()}/>;
+}
+function FieldPilotRoute() {
+  return <FieldPilot {...useApp()}/>;
 }
 function Experiments() {
   return <ExperimentWorkspace {...useApp()} TelemetryPlot={TelemetryPlot} />;
@@ -3666,7 +3777,7 @@ function Help() {
           <li>设置任务点、间距和任务顺序，先用浏览器预览检查。</li>
           <li>保存配置，再提交服务端实验。</li>
           <li>在实验记录中查看结果、回放轨迹，导出完整 JSON。</li>
-          <li>选择 2–4 次条件一致的实验，查看并导出对照。</li>
+          <li>选择 2–5 次条件一致的实验，查看并导出对照。</li>
         </ol>
       </section>
       <div className="help-columns">
@@ -3848,392 +3959,7 @@ function ProjectMembers({ project: p }: Any) {
   );
 }
 function Verification() {
-  const { projectId, projects, notify, revision, refresh, user } = useApp();
-  const [cfg, setCfg] = useState<Any>({
-      scene: "living",
-      change: "anchor-moved",
-      query: "找沙发和书柜之间的椅子",
-      strategy: "joint",
-      budget: 4,
-      seed: 2026,
-    }),
-    [session, setSession] = useState<Any>(null),
-    [mode, setMode] = useState("belief"),
-    [selected, setSelected] = useState("chair-a"),
-    [viewReady, setViewReady] = useState(false),
-    [error, setError] = useState(""),
-    [busy, setBusy] = useState(false);
-  const mount = useRef<HTMLDivElement>(null),
-    view = useRef<Any>(null);
-  const memory = createScene(cfg.scene),
-    world =
-      cfg.change === "none"
-        ? memory
-        : mutateScenario(memory, cfg.change, cfg.seed);
-  const result = session ? conclude(session) : null,
-    next = session ? chooseView(session) : null;
-  const { data: records } = useData(
-    projectId ? "/projects/" + projectId + "/relation-checks" : "/projects",
-    revision,
-  );
-  useEffect(() => {
-    const q = parseQuery(cfg.query);
-    if (q.error) {
-      setError(q.error);
-      setSession(null);
-      return;
-    }
-    setError("");
-    setSession(
-      createSession(
-        createScene(cfg.scene),
-        q,
-        cfg.strategy,
-        cfg.budget,
-        cfg.seed,
-      ),
-    );
-  }, [JSON.stringify(cfg)]);
-  useEffect(() => {
-    let gone = false,
-      r: Any;
-    const path = "/legacy/view.js";
-    import(/* @vite-ignore */ path)
-      .then((m) => {
-        if (gone || !mount.current) return;
-        r = new m.SpatialView(mount.current, {
-          onSelect: (id: string) => setSelected(id),
-          onError: (e: string) => setError(e),
-        });
-        view.current = r;
-        setViewReady(true);
-      })
-      .catch((e) => setError(errorText(e)));
-    return () => {
-      gone = true;
-      r?.destroy();
-      mount.current?.replaceChildren();
-      view.current = null;
-    };
-  }, []);
-  useEffect(() => {
-    if (!view.current || !session) return;
-    view.current.setObjects(
-      mode === "world"
-        ? world.objects
-        : mode === "memory"
-          ? memory.objects
-          : session.beliefs,
-      {
-        memory: mode === "memory",
-        fresh: result?.fresh,
-        targetId: result?.selected?.id,
-        anchorIds: session.beliefs
-          .filter((o: Any) => session.query.anchors.includes(o.category))
-          .map((o: Any) => o.id),
-        selectedId: selected,
-        changedIds: session.steps.flatMap((s: Any) =>
-          s.changes.map((c: Any) => c.id),
-        ),
-      },
-    );
-    view.current.setViews(
-      VIEWS,
-      session.used,
-      next?.view.id,
-      session.used.at(-1),
-    );
-  }, [session, mode, selected, viewReady]);
-  async function save() {
-    if (!projectId) {
-      notify("请先创建项目");
-      return;
-    }
-    setBusy(true);
-    try {
-      const r = await post("/projects/" + projectId + "/relation-checks", cfg);
-      refresh();
-      notify("完整复核回合已在服务端重新计算并保存：" + r.result.outcome);
-    } catch (e) {
-      notify(errorText(e));
-    } finally {
-      setBusy(false);
-    }
-  }
-  return (
-    <div className="page verification-page">
-      <Heading
-        title="空间关系复核"
-        description="在地图过期时，复核目标与参照物。观察决策只访问当前信念，不读取隐藏世界。"
-      >
-        <button
-          className="primary"
-          onClick={save}
-          disabled={
-            busy ||
-            !projectId ||
-            !!error ||
-            user.role === "viewer" ||
-            projects.find((p: Any) => p.id === projectId)?.canEdit === false
-          }
-        >
-          <Save size={16} />
-          运行并保存完整回合
-        </button>
-      </Heading>
-      <ErrorLine error={error} />
-      <div className="verification-layout">
-        <aside className="verification-controls">
-          <Field label="语义场景">
-            <select
-              value={cfg.scene}
-              onChange={(e) =>
-                setCfg((c: Any) => ({
-                  ...c,
-                  scene: e.target.value,
-                  query:
-                    e.target.value === "warehouse"
-                      ? "找两个货架之间的箱子"
-                      : e.target.value === "office"
-                        ? "找办公桌和书柜之间的椅子"
-                        : "找沙发和书柜之间的椅子",
-                }))
-              }
-            >
-              <option value="living">室内环境</option>
-              <option value="office">办公环境</option>
-              <option value="warehouse">仓储环境</option>
-            </select>
-          </Field>
-          <Field label="环境变化">
-            <select
-              value={cfg.change}
-              onChange={(e) =>
-                setCfg((c: Any) => ({ ...c, change: e.target.value }))
-              }
-            >
-              {[
-                ["none", "没有变化"],
-                ["target-moved", "目标移动"],
-                ["anchor-moved", "参照物移动"],
-                ["both-moved", "目标与参照物移动"],
-                ["occluded", "遮挡"],
-                ["removed", "目标移除"],
-                ["random", "随机变化"],
-              ].map(([k, n]) => (
-                <option key={k} value={k}>
-                  {n}
-                </option>
-              ))}
-            </select>
-          </Field>
-          <Field
-            label="关系查询"
-            hint="当前使用确定性中英关键词解析，没有接入 VLM。"
-          >
-            <textarea
-              value={cfg.query}
-              rows={3}
-              maxLength={200}
-              onChange={(e) =>
-                setCfg((c: Any) => ({ ...c, query: e.target.value }))
-              }
-            />
-          </Field>
-          <Field label="观察策略">
-            <select
-              value={cfg.strategy}
-              onChange={(e) =>
-                setCfg((c: Any) => ({ ...c, strategy: e.target.value }))
-              }
-            >
-              {Object.entries(STRATEGIES).map(([k, n]: Any) => (
-                <option key={k} value={k}>
-                  {n}
-                </option>
-              ))}
-            </select>
-          </Field>
-          <Field label="观察预算">
-            <input
-              type="number"
-              min={1}
-              max={12}
-              value={cfg.budget}
-              onChange={(e) =>
-                setCfg((c: Any) => ({
-                  ...c,
-                  budget: Math.min(12, Math.max(1, +e.target.value)),
-                }))
-              }
-            />
-          </Field>
-          <Field label="变化种子">
-            <input
-              type="number"
-              min={0}
-              value={cfg.seed}
-              onChange={(e) =>
-                setCfg((c: Any) => ({
-                  ...c,
-                  seed: Math.max(0, Math.floor(+e.target.value)),
-                }))
-              }
-            />
-          </Field>
-        </aside>
-        <section className="verification-world">
-          <div className="world-toolbar">
-            <span>空间信念与模拟观察</span>
-            <select
-              aria-label="显示空间状态"
-              value={mode}
-              onChange={(e) => setMode(e.target.value)}
-            >
-              <option value="belief">当前信念</option>
-              <option value="memory">旧地图</option>
-              <option value="world">隐藏世界（仅展示）</option>
-            </select>
-          </div>
-          <div ref={mount} className="verification-canvas" />
-          <div className="verification-actions">
-            <button
-              className="primary"
-              disabled={
-                !session ||
-                session.steps.length >= cfg.budget ||
-                cfg.strategy === "stale"
-              }
-              onClick={() => setSession((s: Any) => advanceSession(s, world))}
-            >
-              <Scan size={17} />
-              执行下一次观察
-            </button>
-            <button
-              className="secondary"
-              onClick={() => setCfg((c: Any) => ({ ...c, reset: Date.now() }))}
-            >
-              <RotateCcw size={16} />
-              重置回合
-            </button>
-            <span>
-              {session?.steps.length || 0} / {cfg.budget} 次观察
-            </span>
-          </div>
-          <div className="relation-outcome">
-            <ShieldCheck size={23} />
-            <div>
-              <h3>{result?.label || "等待查询"}</h3>
-              <p>{result?.note}</p>
-            </div>
-            <strong>
-              {number((result?.evidence || 0) * 100, 0)}%
-              <small>依赖对象已观察比例</small>
-            </strong>
-          </div>
-          <div className="next-observation">
-            <h3>下一观察视点</h3>
-            <p>
-              {next?.view?.name || "没有剩余视点"} ·{" "}
-              {next?.reasons?.join("、") ||
-                (cfg.strategy === "stale"
-                  ? "旧地图策略不执行观察"
-                  : result?.evidence === 1
-                    ? "依赖对象均已复核，可继续观察其他对象"
-                    : "按当前覆盖与移动成本选择")}
-            </p>
-            <span>
-              候选评分依据当前信念可见性、观察覆盖和移动成本。分数不是概率。
-            </span>
-          </div>
-        </section>
-      </div>
-      <section className="relation-evidence">
-        <h2>本回合观察证据</h2>
-        {session?.steps.length ? (
-          session.steps.map((s: Any) => (
-            <div key={s.index}>
-              <strong>
-                {s.index} · {s.view.name}
-              </strong>
-              <p>
-                观察到 {s.observedIds.join("、")}。
-                {s.changes.length
-                  ? "发现位置变化：" +
-                    s.changes.map((c: Any) => c.label).join("、")
-                  : "未发现已观测对象的位置变化。"}
-              </p>
-            </div>
-          ))
-        ) : (
-          <p className="muted">
-            先执行观察。未被模拟传感器接纳的对象不会获得新鲜证据。
-          </p>
-        )}
-      </section>
-      <section className="relation-records">
-        <div className="section-heading">
-          <h2>已保存的复核回合</h2>
-        </div>
-        <div className="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>查询</th>
-                <th>策略 / 变化</th>
-                <th>结果</th>
-                <th>观察次数</th>
-                <th>时间</th>
-                <th>记录</th>
-              </tr>
-            </thead>
-            <tbody>
-              {Array.isArray(records) &&
-                records
-                  .filter((r: Any) => r.result)
-                  .map((r: Any) => (
-                    <tr key={r.id}>
-                      <td>
-                        <strong>{r.name}</strong>
-                      </td>
-                      <td>
-                        {STRATEGIES[r.config.strategy]}
-                        <small>{r.config.change}</small>
-                      </td>
-                      <td>
-                        {r.result.outcome}
-                        <small>
-                          模拟真值比对：{r.result.correct ? "匹配" : "未匹配"}
-                        </small>
-                      </td>
-                      <td>{r.result.steps}</td>
-                      <td>{date(r.createdAt)}</td>
-                      <td>
-                        <button
-                          className="table-link"
-                          onClick={() =>
-                            downloadJSON(
-                              r,
-                              "RelVerify3D-relation-" + r.id + ".json",
-                            )
-                          }
-                        >
-                          <Download size={15} />
-                          导出
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-      <div className="boundary-note">
-        <ShieldCheck size={21} />
-        <p>
-          可见性与实例关联均为合成模拟，使用理想对象身份。隐藏世界展示不进入选择视点的算法。依赖对象均复核后才能宣称唯一关系；未观测到被移除的对象会保持证据不足。
-        </p>
-      </div>
-    </div>
-  );
+  const {projectId, setProjectId, projects, user, notify} = useApp();
+  const canEdit = user.role !== "viewer" && projects.some((p: Any) => p.id === projectId && p.canEdit);
+  return <Suspense fallback={<Loading/>}><RelationWorkspace projectId={projectId} setProjectId={setProjectId} canEdit={canEdit} notify={notify}/></Suspense>;
 }

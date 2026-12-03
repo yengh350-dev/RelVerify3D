@@ -1,0 +1,22 @@
+✔ blocked links recorded error, without inventing a cause (0.550208ms)
+✔ historical missing metrics do not become zero or fake events (0.066541ms)
+✔ operational evidence is independent of task completion (0.567292ms)
+✔ tasks use saved IDs and service requirements; input is unchanged (0.160084ms)
+✔ random forward and backward seeks match persisted-observation reference (4.972584ms)
+✔ seeking does not interpolate task completion, service state or clearance (0.132834ms)
+✔ duplicate timestamps select the last frame and include all equal-time events (0.084958ms)
+✔ empty and missing trajectories produce no replay state and zero duration (0.064875ms)
+✔ seek helpers clamp invalid, negative and beyond-end times (0.090125ms)
+✔ history keeps measured distance, estimates missing distance and does not invent targets (0.071208ms)
+✔ preparation and random seeks leave deeply frozen source evidence unchanged (0.128792ms)
+✔ out-of-order imported records are indexed chronologically without changing source order (0.092791ms)
+✔ repeated rendering within one event interval reuses the immutable event prefix (0.073042ms)
+✔ large trajectory selection reads logarithmically many timestamps after indexing (53.858292ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 99.319917

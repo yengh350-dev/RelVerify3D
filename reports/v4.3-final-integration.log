@@ -1,0 +1,30 @@
+✔ industrial rules survive API validation, worker execution, evidence analysis and replay (620.730583ms)
+✔ historical configuration without operations remains the same geometric baseline (1.134708ms)
+✔ applying maintenance twice and restoring baseline never accumulates or loses equipment (0.490292ms)
+✔ unsupported operating profile is rejected before mutating the input world (0.303833ms)
+✔ configured world clones user goals and normalizes unsupported dynamic domains (0.113375ms)
+✔ modern replay uses recorded geometry and rules without accepting unrelated snapshot fields (0.219417ms)
+✔ speed policy includes boundary contact, is full-height, and applies the strictest overlap (0.097833ms)
+✔ a segment crossing a thin speed zone is limited even when both endpoints are outside (0.136667ms)
+✔ maintenance keepout excludes the device footprint and cannot be flown over (0.29275ms)
+✔ summary reports only services attached to active goals and separates physical obstacles (0.111083ms)
+✔ preflight distinguishes endpoint clearance from disconnected static reachability (3.090792ms)
+✔ preflight reports blocked start and targets inside a maintenance keepout (0.186375ms)
+✔ preflight flags a person route through equipment without asserting dynamic navigation success (0.482875ms)
+✔ preflight does not certify vehicle curvature or arm collision with point reachability (0.128334ms)
+✔ changed operating profile is a controlled-condition difference even before ranking (0.474416ms)
+✔ completed operational runs need service and rule evidence before they can rank (0.401333ms)
+✔ operating profile mismatch and partial service cannot count as completed work (0.13475ms)
+✔ zero collision with recorded zone overspeed is ineligible for successful performance ranking (0.346292ms)
+✔ identical operation records rank but changed effective rules or metric versions do not (0.292291ms)
+✔ worker evidence fingerprints all executable modules and distinguishes identical geometry with different policies (56.238416ms)
+✔ replay reports the recorded per-frame distance, progress and events (0.549334ms)
+✔ legacy replay derives sampled distance and clearly identifies its source (0.074083ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3649.74925

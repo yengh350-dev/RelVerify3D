@@ -1,0 +1,379 @@
+{
+  "schema": "relverify3d.trial-scale.v1",
+  "protocol": "Synthetic fixed-seed ledger. Warm in-memory SQLite summary only; excludes HTTP, production storage, concurrent users and exports. Durations are descriptive observations on this machine.",
+  "seed": 5256211,
+  "asOf": "2026-11-30T12:00:00.000Z",
+  "generatedRows": 20000,
+  "projectCount": 3,
+  "inputSHA256": "960dd97d28f8c8cfbc4c3c285c85b96c9aa054d797105cd4553e37601739e17f",
+  "warmupQueriesPerScope": 4,
+  "measuredQueriesPerScopePerVariant": 17,
+  "comparison": "Alternating paired runs. Baseline uses the same SQL without AS MATERIALIZED. Both variants checked against the independent oracle on every run.",
+  "machine": {
+    "system": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64",
+    "cpu": "Apple M4 Pro",
+    "logicalCores": 14,
+    "node": "v24.12.0",
+    "sqlite": "3.50.4"
+  },
+  "scopes": [
+    {
+      "projectId": "demo-1",
+      "pilotId": null,
+      "summary": {
+        "asOf": "2026-11-30T12:00:00.000Z",
+        "total": 14000,
+        "open": 1562,
+        "overdue": 786,
+        "comparable": 6799,
+        "changed": 1776,
+        "demandLimited": 3863,
+        "model": {
+          "mae": 58.08413001912046,
+          "bias": 22.698043829974996,
+          "falsePass": 1922,
+          "falsePassDenominator": 3440
+        },
+        "baseline": {
+          "mae": 60.162376820120606,
+          "bias": 16.857479041035447,
+          "falsePass": 1882,
+          "falsePassDenominator": 3423
+        },
+        "modelBetter": 2839,
+        "ties": 1419,
+        "baselineBetter": 2541,
+        "allRecorded": {
+          "count": 12438,
+          "modelFalsePass": 3231,
+          "baselineFalsePass": 3241
+        }
+      },
+      "allMetricsMatched": true,
+      "oldAndNewSQLMatchIndependentTotals": true,
+      "queryMs": {
+        "median": 43.828,
+        "p95": 45.493,
+        "samples": [
+          45.338,
+          45.493,
+          42.828,
+          42.807,
+          43.384,
+          43.285,
+          43.828,
+          43.261,
+          45.297,
+          44.981,
+          44.5,
+          44.326,
+          43.946,
+          44.109,
+          42.721,
+          43.539,
+          42.912
+        ]
+      },
+      "baselineQueryMs": {
+        "median": 140.737,
+        "p95": 143.832,
+        "samples": [
+          140.93,
+          139.724,
+          137.965,
+          142.094,
+          143.153,
+          139.418,
+          139.996,
+          143.832,
+          140.988,
+          141.006,
+          141.161,
+          140.737,
+          139.946,
+          139.171,
+          138.742,
+          141.256,
+          139.368
+        ]
+      },
+      "medianSpeedup": 3.211,
+      "summarySHA256": "edf1be7671a16ff6a41a6c2b3d19c2a8b2b41c87bd888922d78d07e83f125071",
+      "csv": {
+        "dataRows": 14000,
+        "utf8Bytes": 4506880,
+        "sha256": "bca9f7096dd0e2949cda6ebfd9b9d16e0ec5e30d019b301336d1f5fac5a22181",
+        "identicalOnSecondExport": true
+      }
+    },
+    {
+      "projectId": "demo-1",
+      "pilotId": "demo-1-pilot-2",
+      "summary": {
+        "asOf": "2026-11-30T12:00:00.000Z",
+        "total": 3573,
+        "open": 404,
+        "overdue": 204,
+        "comparable": 1691,
+        "changed": 480,
+        "demandLimited": 998,
+        "model": {
+          "mae": 56.67888823181549,
+          "bias": 21.530455351862802,
+          "falsePass": 473,
+          "falsePassDenominator": 882
+        },
+        "baseline": {
+          "mae": 59.62862211709048,
+          "bias": 14.958013010053223,
+          "falsePass": 456,
+          "falsePassDenominator": 844
+        },
+        "modelBetter": 729,
+        "ties": 343,
+        "baselineBetter": 619,
+        "allRecorded": {
+          "count": 3169,
+          "modelFalsePass": 814,
+          "baselineFalsePass": 800
+        }
+      },
+      "allMetricsMatched": true,
+      "oldAndNewSQLMatchIndependentTotals": true,
+      "queryMs": {
+        "median": 10.912,
+        "p95": 11.622,
+        "samples": [
+          10.857,
+          11.16,
+          11.037,
+          10.681,
+          11.622,
+          11.139,
+          11.218,
+          11.403,
+          11.167,
+          10.912,
+          11.033,
+          10.797,
+          10.632,
+          10.358,
+          10.59,
+          10.148,
+          10.55
+        ]
+      },
+      "baselineQueryMs": {
+        "median": 35.299,
+        "p95": 35.936,
+        "samples": [
+          35.936,
+          35.554,
+          35.897,
+          35.675,
+          35.738,
+          35.607,
+          35.486,
+          35.172,
+          35.246,
+          35.287,
+          35.728,
+          35.153,
+          34.512,
+          34.617,
+          35.299,
+          34.504,
+          35.088
+        ]
+      },
+      "medianSpeedup": 3.235,
+      "summarySHA256": "8711843c44bf33c8f809da582a93fe217fbc019d682b28909e80b6f6e388ad45",
+      "csv": {
+        "dataRows": 3573,
+        "utf8Bytes": 1150838,
+        "sha256": "9d516ab1761b469d9fcba67acd11f24fda033e6d724e807edf457d86dc8ff14b",
+        "identicalOnSecondExport": true
+      }
+    },
+    {
+      "projectId": "demo-2",
+      "pilotId": null,
+      "summary": {
+        "asOf": "2026-11-30T12:00:00.000Z",
+        "total": 2000,
+        "open": 195,
+        "overdue": 94,
+        "comparable": 969,
+        "changed": 286,
+        "demandLimited": 550,
+        "model": {
+          "mae": 56.44478844169247,
+          "bias": 18.975232198142415,
+          "falsePass": 253,
+          "falsePassDenominator": 453
+        },
+        "baseline": {
+          "mae": 58.24561403508772,
+          "bias": 15.157894736842104,
+          "falsePass": 269,
+          "falsePassDenominator": 493
+        },
+        "modelBetter": 396,
+        "ties": 212,
+        "baselineBetter": 361,
+        "allRecorded": {
+          "count": 1805,
+          "modelFalsePass": 437,
+          "baselineFalsePass": 443
+        }
+      },
+      "allMetricsMatched": true,
+      "oldAndNewSQLMatchIndependentTotals": true,
+      "queryMs": {
+        "median": 5.809,
+        "p95": 6.179,
+        "samples": [
+          5.808,
+          5.673,
+          5.808,
+          5.789,
+          5.842,
+          5.708,
+          5.952,
+          5.809,
+          6.179,
+          5.821,
+          5.928,
+          5.787,
+          5.946,
+          5.858,
+          5.779,
+          5.744,
+          6.131
+        ]
+      },
+      "baselineQueryMs": {
+        "median": 19.734,
+        "p95": 20.264,
+        "samples": [
+          19.437,
+          19.311,
+          19.271,
+          19.345,
+          19.498,
+          19.439,
+          19.779,
+          19.858,
+          20.264,
+          19.832,
+          19.365,
+          19.453,
+          19.859,
+          19.734,
+          20.097,
+          20.244,
+          20.069
+        ]
+      },
+      "medianSpeedup": 3.397,
+      "summarySHA256": "177f17e927926ac84072abfb26b4f429942745f1d7c778b421f72ab2138bbc91",
+      "csv": {
+        "dataRows": 2000,
+        "utf8Bytes": 646826,
+        "sha256": "b4280e22d6cc5f1b56e16a534b872799ec94b7f2a6ec263316f52ff77b739e82",
+        "identicalOnSecondExport": true
+      }
+    },
+    {
+      "projectId": "demo-3",
+      "pilotId": "demo-3-pilot-0",
+      "summary": {
+        "asOf": "2026-11-30T12:00:00.000Z",
+        "total": 987,
+        "open": 111,
+        "overdue": 54,
+        "comparable": 467,
+        "changed": 125,
+        "demandLimited": 284,
+        "model": {
+          "mae": 58.901498929336185,
+          "bias": 25.582441113490365,
+          "falsePass": 142,
+          "falsePassDenominator": 240
+        },
+        "baseline": {
+          "mae": 63.22269807280514,
+          "bias": 17.1627408993576,
+          "falsePass": 140,
+          "falsePassDenominator": 229
+        },
+        "modelBetter": 195,
+        "ties": 105,
+        "baselineBetter": 167,
+        "allRecorded": {
+          "count": 876,
+          "modelFalsePass": 237,
+          "baselineFalsePass": 237
+        }
+      },
+      "allMetricsMatched": true,
+      "oldAndNewSQLMatchIndependentTotals": true,
+      "queryMs": {
+        "median": 2.819,
+        "p95": 3.031,
+        "samples": [
+          2.872,
+          2.811,
+          3.031,
+          2.83,
+          2.874,
+          2.886,
+          2.811,
+          2.783,
+          2.801,
+          2.799,
+          2.819,
+          2.828,
+          2.811,
+          2.864,
+          2.838,
+          2.764,
+          2.808
+        ]
+      },
+      "baselineQueryMs": {
+        "median": 9.477,
+        "p95": 9.849,
+        "samples": [
+          9.555,
+          9.849,
+          9.738,
+          9.391,
+          9.44,
+          9.536,
+          9.576,
+          9.582,
+          9.433,
+          9.32,
+          9.456,
+          9.475,
+          9.443,
+          9.303,
+          9.477,
+          9.514,
+          9.786
+        ]
+      },
+      "medianSpeedup": 3.362,
+      "summarySHA256": "5d3efe5cb7e0740c4703ea8325abb8de28dd2499291fbca228f6f258c50391c8",
+      "csv": {
+        "dataRows": 987,
+        "utf8Bytes": 318018,
+        "sha256": "d778ffb15db60e505e387429b14a88851cc1f58b6639e44f209bc159a79a87e4",
+        "identicalOnSecondExport": true
+      }
+    }
+  ]
+}

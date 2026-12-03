@@ -1,0 +1,688 @@
+{
+  "schema": "relverify3d.spatial-evaluation.v1",
+  "metadata": {
+    "current": {
+      "engine": "1.3.0",
+      "sensor": "oriented-first-hit-27-v1",
+      "policy": "budgeted-cover-route-v1",
+      "sources": {
+        "engine.js": "361c5c6411b679811f3e699f4b1d8411843b700bfc1b49c999fba2c028775413",
+        "relation-sensor.js": "7153275b86208456ca4016f5aa3e06c57a260209687912b1d4910f5c6b43d788",
+        "relation-view-plan.js": "5fd8dd8afc1df62f4dba631a49fd79a9011e229c8b978f31276439b6e5f3d781",
+        "relation-catalog.js": "8e037e5fcf463fe399cb3c81818ab710b555dac2b56238a80dfa4d96e2a7a455"
+      }
+    },
+    "previous": {
+      "engine": "1.2.0",
+      "sources": {
+        "engine.js": "dc1d229f4753bfc06afc2cad79a531ff16fe6a70239fa425a36798f49fabc9b0",
+        "relation-catalog.js": "8e037e5fcf463fe399cb3c81818ab710b555dac2b56238a80dfa4d96e2a7a455"
+      }
+    }
+  },
+  "protocol": "33 authored tasks, fixed task defaults; a budget sweep on the same tasks (1,2,4); a separate displacement stress set using three fixed seeds (14,72,216) and two budgets (1,2). A held-out family of 32 generated 8m work cells uses seeds 834840–834871, distinct equipment placements, 3 carts, 2 pumps and two rotated screens, budgets 2 and 3. Matching seeds and layouts across budgets are correlated. Prediction uses beliefs. Wrong definitive counts compare a complete known-object verdict with the full synthetic world, not real-world observations. Distances are straight lines between viewpoint centers. Source changes may alter visibility, and only the same-sensor comparison isolates the viewpoint policy.",
+  "sensorCases": [
+    {
+      "name": "thin_screen_at_eye",
+      "expectedVisible": false,
+      "measurements": {
+        "v47": {
+          "probeFraction": 0.8571428571428571,
+          "observed": true
+        },
+        "v48": {
+          "probeFraction": 0,
+          "observed": false
+        }
+      }
+    },
+    {
+      "name": "visible_above_barrier",
+      "expectedVisible": true,
+      "measurements": {
+        "v47": {
+          "probeFraction": 0,
+          "observed": false
+        },
+        "v48": {
+          "probeFraction": 0.3333333333333333,
+          "observed": true
+        }
+      }
+    }
+  ],
+  "results": {
+    "generatedHeldOut": {
+      "summary": {
+        "v47": {
+          "cases": 64,
+          "verified": 22,
+          "ambiguous": 18,
+          "no-match": 22,
+          "inconclusive": 2,
+          "definitive": 62,
+          "wrongDefinitive": 0,
+          "totalObservations": 83,
+          "meanStraightTravel_m": 6.9118
+        },
+        "v48_same_sensor_greedy": {
+          "cases": 64,
+          "verified": 20,
+          "ambiguous": 18,
+          "no-match": 22,
+          "inconclusive": 4,
+          "definitive": 60,
+          "wrongDefinitive": 0,
+          "totalObservations": 93,
+          "meanStraightTravel_m": 8.1644
+        },
+        "v48": {
+          "cases": 64,
+          "verified": 20,
+          "ambiguous": 18,
+          "no-match": 23,
+          "inconclusive": 3,
+          "definitive": 61,
+          "wrongDefinitive": 0,
+          "totalObservations": 82,
+          "meanStraightTravel_m": 6.7702
+        }
+      },
+      "changedConclusionsVsSameSensor": [
+        {
+          "id": "generated-834863",
+          "seed": 834863,
+          "budget": 2,
+          "change": "relocated",
+          "before": "inconclusive",
+          "after": "no-match",
+          "previousViews": [
+            "V02",
+            "V05"
+          ],
+          "views": [
+            "V01",
+            "V06"
+          ]
+        }
+      ],
+      "changedConclusionsVsPriorRelease": [
+        {
+          "id": "generated-834866",
+          "seed": 834866,
+          "budget": 2,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "generated-834866",
+          "seed": 834866,
+          "budget": 3,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "generated-834867",
+          "seed": 834867,
+          "budget": 3,
+          "before": "inconclusive",
+          "after": "no-match"
+        }
+      ]
+    },
+    "defaults": {
+      "summary": {
+        "v47": {
+          "cases": 33,
+          "verified": 24,
+          "ambiguous": 1,
+          "no-match": 6,
+          "inconclusive": 2,
+          "definitive": 31,
+          "wrongDefinitive": 0,
+          "totalObservations": 43,
+          "meanStraightTravel_m": 6.9868
+        },
+        "v48_same_sensor_greedy": {
+          "cases": 33,
+          "verified": 24,
+          "ambiguous": 1,
+          "no-match": 6,
+          "inconclusive": 2,
+          "definitive": 31,
+          "wrongDefinitive": 0,
+          "totalObservations": 46,
+          "meanStraightTravel_m": 7.0167
+        },
+        "v48": {
+          "cases": 33,
+          "verified": 24,
+          "ambiguous": 1,
+          "no-match": 6,
+          "inconclusive": 2,
+          "definitive": 31,
+          "wrongDefinitive": 0,
+          "totalObservations": 45,
+          "meanStraightTravel_m": 6.7543
+        }
+      },
+      "changedConclusionsVsSameSensor": [],
+      "changedConclusionsVsPriorRelease": []
+    },
+    "budgetSweep": {
+      "summary": {
+        "v47": {
+          "cases": 99,
+          "verified": 71,
+          "ambiguous": 3,
+          "no-match": 17,
+          "inconclusive": 8,
+          "definitive": 91,
+          "wrongDefinitive": 0,
+          "totalObservations": 111,
+          "meanStraightTravel_m": 6.4085
+        },
+        "v48_same_sensor_greedy": {
+          "cases": 99,
+          "verified": 70,
+          "ambiguous": 3,
+          "no-match": 15,
+          "inconclusive": 11,
+          "definitive": 88,
+          "wrongDefinitive": 0,
+          "totalObservations": 116,
+          "meanStraightTravel_m": 5.9767
+        },
+        "v48": {
+          "cases": 99,
+          "verified": 71,
+          "ambiguous": 3,
+          "no-match": 15,
+          "inconclusive": 10,
+          "definitive": 89,
+          "wrongDefinitive": 0,
+          "totalObservations": 114,
+          "meanStraightTravel_m": 5.8018
+        }
+      },
+      "changedConclusionsVsSameSensor": [
+        {
+          "id": "rel-baggage-transfer",
+          "seed": 2026,
+          "budget": 1,
+          "change": "none",
+          "before": "inconclusive",
+          "after": "verified",
+          "previousViews": [
+            "V07"
+          ],
+          "views": [
+            "V06"
+          ]
+        }
+      ],
+      "changedConclusionsVsPriorRelease": [
+        {
+          "id": "rel-coldstore-logger",
+          "seed": 2026,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-assembly-bench",
+          "seed": 2026,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-baggage-transfer",
+          "seed": 2026,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "verified"
+        },
+        {
+          "id": "rel-metrology-height",
+          "seed": 2026,
+          "budget": 1,
+          "before": "verified",
+          "after": "inconclusive"
+        }
+      ]
+    },
+    "movedStress": {
+      "summary": {
+        "v47": {
+          "cases": 198,
+          "verified": 23,
+          "ambiguous": 5,
+          "no-match": 61,
+          "inconclusive": 109,
+          "definitive": 89,
+          "wrongDefinitive": 0,
+          "totalObservations": 272,
+          "meanStraightTravel_m": 8.2503
+        },
+        "v48_same_sensor_greedy": {
+          "cases": 198,
+          "verified": 18,
+          "ambiguous": 6,
+          "no-match": 53,
+          "inconclusive": 121,
+          "definitive": 77,
+          "wrongDefinitive": 0,
+          "totalObservations": 277,
+          "meanStraightTravel_m": 7.3294
+        },
+        "v48": {
+          "cases": 198,
+          "verified": 18,
+          "ambiguous": 6,
+          "no-match": 53,
+          "inconclusive": 121,
+          "definitive": 77,
+          "wrongDefinitive": 0,
+          "totalObservations": 277,
+          "meanStraightTravel_m": 7.2759
+        }
+      },
+      "changedConclusionsVsSameSensor": [],
+      "changedConclusionsVsPriorRelease": [
+        {
+          "id": "rel-receiving-rollers",
+          "seed": 14,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-handoff",
+          "seed": 14,
+          "budget": 1,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-handoff",
+          "seed": 14,
+          "budget": 2,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-handoff",
+          "seed": 72,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-handoff",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-handoff",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-door",
+          "seed": 14,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-coldstore-door",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-logger",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-logger",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-recheck",
+          "seed": 14,
+          "budget": 1,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-recheck",
+          "seed": 14,
+          "budget": 2,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-recheck",
+          "seed": 72,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-recheck",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-coldstore-recheck",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-assembly-kit",
+          "seed": 216,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-assembly-feed",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-assembly-feed",
+          "seed": 216,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-gauge",
+          "seed": 14,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-gauge",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-gauge",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-boundary",
+          "seed": 14,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-pumpbay-boundary",
+          "seed": 72,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-pumpbay-boundary",
+          "seed": 216,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-pumpbay-remote",
+          "seed": 216,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "verified"
+        },
+        {
+          "id": "rel-pumpbay-blind",
+          "seed": 14,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-blind",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-blind",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-concourse-seating",
+          "seed": 72,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-seating",
+          "seed": 72,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-seating",
+          "seed": 216,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-access",
+          "seed": 14,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-access",
+          "seed": 72,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-concourse-access",
+          "seed": 216,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-concourse-posts",
+          "seed": 72,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-concourse-counter",
+          "seed": 72,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-counter",
+          "seed": 72,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-concourse-counter",
+          "seed": 216,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-baggage-transfer",
+          "seed": 14,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-baggage-distance",
+          "seed": 14,
+          "budget": 1,
+          "before": "ambiguous",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-baggage-distance",
+          "seed": 72,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "ambiguous"
+        },
+        {
+          "id": "rel-baggage-distance",
+          "seed": 216,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "ambiguous"
+        },
+        {
+          "id": "rel-metrology-datum",
+          "seed": 14,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-datum",
+          "seed": 72,
+          "budget": 2,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-datum",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-sample",
+          "seed": 72,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-metrology-sample",
+          "seed": 216,
+          "budget": 1,
+          "before": "no-match",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-height",
+          "seed": 14,
+          "budget": 2,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-height",
+          "seed": 72,
+          "budget": 2,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-metrology-height",
+          "seed": 216,
+          "budget": 1,
+          "before": "verified",
+          "after": "inconclusive"
+        },
+        {
+          "id": "rel-pumpbay-interlock",
+          "seed": 14,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-pumpbay-interlock",
+          "seed": 14,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-pumpbay-interlock",
+          "seed": 72,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-metrology-sample-clear",
+          "seed": 72,
+          "budget": 1,
+          "before": "inconclusive",
+          "after": "verified"
+        },
+        {
+          "id": "rel-metrology-cab",
+          "seed": 14,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        },
+        {
+          "id": "rel-metrology-cab",
+          "seed": 216,
+          "budget": 2,
+          "before": "inconclusive",
+          "after": "no-match"
+        }
+      ]
+    }
+  }
+}

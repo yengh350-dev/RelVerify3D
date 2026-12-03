@@ -1,0 +1,23 @@
+✔ exact ordering accounts for all candidate searches, including unselected paths (15.153667ms)
+✔ two shelves queries use distinct instances in Chinese and English (1.151042ms)
+✔ all observation strategies share the same evidence gate while retaining native decisions (7.442417ms)
+✔ warehouse benchmark uses the real parser and exports the common acceptance protocol (9.596791ms)
+✔ equal-condition completed runs rank distance and expose computation tradeoffs (1.125166ms)
+✔ changed controlled conditions never yield an algorithm ranking (0.365458ms)
+✔ effective geometry and engine metadata must match, not just scene names (0.43375ms)
+✔ BARN map changes are detected even with identical task coordinates (0.072042ms)
+✔ short failed trajectories cannot outrank completed missions (0.073166ms)
+✔ unmodelled arm collision fields are unknown, including legacy numeric zeroes (0.084917ms)
+✔ completed navigation must meet clearance and collision constraints (0.055833ms)
+✔ historical results remain inspectable but incomplete evidence is not ranked (0.096291ms)
+✔ goal labels do not change equivalence; pending, missing or partial records remain ineligible (0.085666ms)
+✔ replay reports the recorded per-frame distance, progress and events (0.555959ms)
+✔ legacy replay derives sampled distance and clearly identifies its source (0.073375ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 69.527459

@@ -1,0 +1,8 @@
+{
+  "fixture": "one real crossdock result replicated to 120 saved runs, 20 saved configurations, temporary local DB",
+  "metric": "UTF-8 bytes of JSON data property before transport compression",
+  "legacy": 551711,
+  "overview": 11394,
+  "reductionPercent": 97.93,
+  "recentVerdictsEqual": true
+}

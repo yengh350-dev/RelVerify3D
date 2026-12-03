@@ -1,47 +1,13 @@
-import { useEffect, useState } from "react";
-export default function CoordinateInput({
-  value,
-  disabled,
-  title,
-  label,
-  onCommit,
-}: {
-  value: number;
-  disabled: boolean;
-  title?: string;
-  label: string;
-  onCommit: (value: number) => boolean;
+export default function CoordinateInput({id,value,disabled,title,label,onChange,onCancel,onApply,invalid,describedBy}:{
+  id:string;value:string;disabled:boolean;title?:string;label:string;onChange:(value:string)=>void;
+  onCancel:()=>void;onApply:()=>void;invalid:boolean;describedBy?:string;
 }) {
-  const [draft, setDraft] = useState(String(value));
-  useEffect(() => setDraft(String(value)), [value]);
-  return (
-    <input
-      type="number"
-      step=".01"
-      value={draft}
-      disabled={disabled}
-      title={title}
-      aria-label={label}
-      onChange={(e) => setDraft(e.target.value)}
-      onBlur={() => {
-        const number = Number(draft);
-        if (
-          !draft.trim() ||
-          !Number.isFinite(number) ||
-          (number !== value && !onCommit(number))
-        )
-          setDraft(String(value));
-      }}
-      onKeyDown={(e) => {
-        if (e.key === "Enter") {
-          e.preventDefault();
-          e.currentTarget.blur();
-        }
-        if (e.key === "Escape") {
-          e.preventDefault();
-          setDraft(String(value));
-        }
-      }}
-    />
-  );
+  return <input id={id} type="text" inputMode="decimal" autoComplete="off" spellCheck={false}
+    value={value} disabled={disabled} title={title} aria-label={label} aria-invalid={invalid}
+    aria-describedby={describedBy} onChange={e=>onChange(e.currentTarget.value)}
+    onKeyDown={e=>{
+      if(e.nativeEvent.isComposing) return;
+      if(e.key==="Escape") {e.preventDefault();onCancel();}
+      if(e.key==="Enter") {e.preventDefault();onApply();}
+    }}/>;
 }

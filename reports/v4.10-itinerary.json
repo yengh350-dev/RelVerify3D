@@ -1,0 +1,3974 @@
+{
+  "schema": "relverify3d.itinerary-benchmark.v1",
+  "previousHash": "96e19f7337e1a66033cfbd078e6b42f7d4e5d22e126d89ad130e126f70d41adf",
+  "hashes": {
+    "mission-engine.js": "651b7d902ab66b0822d9d3e60b754e64a1936dab545ce254aa952640a3ae5dda",
+    "route-envelope.js": "209cedfc37bffc08f767456076b901ebd97c78d00d0d99fe33f54226cef77c07",
+    "itinerary-audit.js": "6834547b1b6463f699fe20d1881250d6bdb022b6173764592722035462972653",
+    "industrial-operations.js": "b0b15b37213806481b683544eb1e279e88a78739ae2e741e23aa19e34a8b285b"
+  },
+  "protocol": "32 held-back deterministic parameter sets in the same edge-transfer fixture family. Each uses an explicitly constrained T1→T2→T3 sequence, from the same initial pose/geometry and without personnel. 4.9 exact uses precedence to force identical order. Independent signed-circle/wall-distance oracle samples at most 1 mm apart. Catalog compares single-origin spokes with an ordered static traversal, at nominal and +150 mm radial allowance. No physical device performance inferred.",
+  "summary": {
+    "layouts": 32,
+    "previousCompleted": 0,
+    "currentCompleted": 32,
+    "completedLegs": 96,
+    "fullStops": 64,
+    "sampledPoses": 430005,
+    "maximumPoseResidual_m": 3.2652638748082427e-15,
+    "stock": [
+      {
+        "extraRadius_mm": 0,
+        "verifiedOrders": 28,
+        "verifiedLegs": 107,
+        "unverifiedOrders": 0,
+        "blockedOrders": 0
+      },
+      {
+        "extraRadius_mm": 150,
+        "verifiedOrders": 28,
+        "verifiedLegs": 107,
+        "unverifiedOrders": 0,
+        "blockedOrders": 0
+      }
+    ]
+  },
+  "catalog": [
+    {
+      "id": "wh-crossdock-merge",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 103.61319215569945,
+          "status": "verified",
+          "totalLength_m": 76.16012619372898,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.324555320336759,
+              "reason": "route",
+              "minimum_m": 0.6599999999999999,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 34.238096632246894,
+              "reason": "route",
+              "minimum_m": 0.15193495504995314,
+              "expanded": 663
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 17.61288673788182,
+              "reason": "route",
+              "minimum_m": 0.15193495504995513,
+              "expanded": 283
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 17.984587503263505,
+              "reason": "route",
+              "minimum_m": 0.2092266638319647,
+              "expanded": 274
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 103.41329719822745,
+          "status": "verified",
+          "totalLength_m": 76.70200365599055,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.324555320336759,
+              "reason": "route",
+              "minimum_m": 0.6599999999999999,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 34.49848450049413,
+              "reason": "route",
+              "minimum_m": 0.36000000000000104,
+              "expanded": 643
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 17.857881921730915,
+              "reason": "route",
+              "minimum_m": 0.41186043761263297,
+              "expanded": 277
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 18.02108191342875,
+              "reason": "route",
+              "minimum_m": 0.3310943652414507,
+              "expanded": 274
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-crossdock-divert",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 89.95137298283758,
+          "status": "verified",
+          "totalLength_m": 45.76353662148917,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 7.280109889280519,
+              "reason": "route",
+              "minimum_m": 0.6649875621120889,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 12.25678673518796,
+              "reason": "route",
+              "minimum_m": 0.319907673254409,
+              "expanded": 126
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.799999999999999,
+              "reason": "route",
+              "minimum_m": 0.15999999999999975,
+              "expanded": 147
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 14.426639997020695,
+              "reason": "route",
+              "minimum_m": 0.14536267169707695,
+              "expanded": 232
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 89.74684399609933,
+          "status": "verified",
+          "totalLength_m": 45.83958307401574,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 7.280109889280519,
+              "reason": "route",
+              "minimum_m": 0.6649875621120889,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 12.195978091360356,
+              "reason": "route",
+              "minimum_m": 0.3272036050078729,
+              "expanded": 125
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.866436778875658,
+              "reason": "route",
+              "minimum_m": 0.34277485809695324,
+              "expanded": 147
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 14.497058314499204,
+              "reason": "route",
+              "minimum_m": 0.3100000000000021,
+              "expanded": 232
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-crossdock-flight",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 100.09227778578878,
+          "status": "verified",
+          "totalLength_m": 45.81453944276456,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.324555320336759,
+              "reason": "route",
+              "minimum_m": 0.525362404707371,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 16.044936896105263,
+              "reason": "route",
+              "minimum_m": 0.15226932714124486,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 18.99578900704048,
+              "reason": "route",
+              "minimum_m": 0.5051951297751199,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 4.449258219282067,
+              "reason": "route",
+              "minimum_m": 0.34275534829989074,
+              "expanded": 21
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 100.12541152035575,
+          "status": "verified",
+          "totalLength_m": 45.9488898945849,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.324555320336759,
+              "reason": "route",
+              "minimum_m": 0.525362404707371,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 16.1792873479256,
+              "reason": "route",
+              "minimum_m": 0.32833522765984313,
+              "expanded": 40
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 18.99578900704048,
+              "reason": "route",
+              "minimum_m": 0.5051951297751199,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 4.449258219282067,
+              "reason": "route",
+              "minimum_m": 0.34275534829989074,
+              "expanded": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-returns-grade",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 87.19231933536733,
+          "status": "verified",
+          "totalLength_m": 61.64795089028479,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.708203932499369,
+              "reason": "route",
+              "minimum_m": 1.0600000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 13.68263146769942,
+              "reason": "route",
+              "minimum_m": 0.20968538977927748,
+              "expanded": 253
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 21.75732103477963,
+              "reason": "route",
+              "minimum_m": 0.13316571784640607,
+              "expanded": 362
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 19.499794455306372,
+              "reason": "route",
+              "minimum_m": 0.13302949810487225,
+              "expanded": 134
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 88.33464829718514,
+          "status": "verified",
+          "totalLength_m": 62.12585748277495,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 6.708203932499369,
+              "reason": "route",
+              "minimum_m": 1.0600000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 14.048611888704572,
+              "reason": "route",
+              "minimum_m": 0.3997954428741087,
+              "expanded": 266
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 22.112721940834465,
+              "reason": "route",
+              "minimum_m": 0.5202524318915613,
+              "expanded": 395
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 19.256319720736542,
+              "reason": "route",
+              "minimum_m": 0.27403821157825353,
+              "expanded": 163
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-quarantine-detour",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 56.69744903034144,
+          "status": "verified",
+          "totalLength_m": 72.47018228679171,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 15,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 35.4282787711869,
+              "reason": "route",
+              "minimum_m": 0.26288573790407227,
+              "expanded": 972
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 26.59811684878312,
+              "reason": "route",
+              "minimum_m": 0.2384986028368286,
+              "expanded": 509
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 10.44378666682169,
+              "reason": "route",
+              "minimum_m": 0.2711791614359684,
+              "expanded": 57
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 59.98441173941371,
+          "status": "verified",
+          "totalLength_m": 76.56195217068365,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 15,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 38.715241480259174,
+              "reason": "route",
+              "minimum_m": 0.38483660111658263,
+              "expanded": 1424
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 27.070261677597202,
+              "reason": "route",
+              "minimum_m": 0.38335554414357226,
+              "expanded": 430
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 10.776449012827282,
+              "reason": "route",
+              "minimum_m": 0.5291982616052158,
+              "expanded": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-rack-cycle",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 84.34752849156699,
+          "status": "verified",
+          "totalLength_m": 54.61781517861576,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 15,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 19.384064017819483,
+              "reason": "route",
+              "minimum_m": 0.24668144844644452,
+              "expanded": 413
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 24.418144965584005,
+              "reason": "route",
+              "minimum_m": 0.2679999999999993,
+              "expanded": 516
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 10.815606195212272,
+              "reason": "route",
+              "minimum_m": 0.250269625309486,
+              "expanded": 82
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 90.62449868291239,
+          "status": "verified",
+          "totalLength_m": 61.11282403958965,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 15,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 19.37694901678796,
+              "reason": "route",
+              "minimum_m": 0.3504353922908599,
+              "expanded": 448
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 24.76755891807474,
+              "reason": "route",
+              "minimum_m": 0.31958989040874003,
+              "expanded": 489
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 16.968316104726945,
+              "reason": "route",
+              "minimum_m": 0.34467546166404966,
+              "expanded": 232
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wh-handoff-window",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 88.64165817028722,
+          "status": "verified",
+          "totalLength_m": 96.03685536672019,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 9.055385138137417,
+              "reason": "route",
+              "minimum_m": 2.66,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 37.415964925309915,
+              "reason": "route",
+              "minimum_m": 0.12000662618195113,
+              "expanded": 764
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 38.20344537578692,
+              "reason": "route",
+              "minimum_m": 0.40965478780900016,
+              "expanded": 776
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 11.362059927485927,
+              "reason": "route",
+              "minimum_m": 0.40965478780900016,
+              "expanded": 141
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 89.63559239239834,
+          "status": "verified",
+          "totalLength_m": 96.37951523203424,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 9.055385138137417,
+              "reason": "route",
+              "minimum_m": 2.66,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 37.64406192470503,
+              "reason": "route",
+              "minimum_m": 0.3056462827290554,
+              "expanded": 739
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 38.20344537578692,
+              "reason": "route",
+              "minimum_m": 0.40965478780900016,
+              "expanded": 760
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 11.476622793404866,
+              "reason": "route",
+              "minimum_m": 0.28707446951514587,
+              "expanded": 156
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-kit-join",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 98.19344741167401,
+          "status": "verified",
+          "totalLength_m": 77.14057067042677,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 23.98445785547368,
+              "reason": "route",
+              "minimum_m": 0.1551364886056722,
+              "expanded": 174
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 24.17239069119298,
+              "reason": "route",
+              "minimum_m": 0.18501938709474858,
+              "expanded": 425
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.479151292117312,
+              "reason": "route",
+              "minimum_m": 0.1693248125762981,
+              "expanded": 223
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 17.504570831642802,
+              "reason": "route",
+              "minimum_m": 0.14387361686633743,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 98.62173067296982,
+          "status": "verified",
+          "totalLength_m": 77.76585249565036,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 24.05441473972429,
+              "reason": "route",
+              "minimum_m": 0.3797598895760557,
+              "expanded": 171
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 24.331868909689618,
+              "reason": "route",
+              "minimum_m": 0.3211695968151182,
+              "expanded": 453
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.862523236773496,
+              "reason": "route",
+              "minimum_m": 0.2847161517603591,
+              "expanded": 203
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 17.517045609462954,
+              "reason": "route",
+              "minimum_m": 0.36000000000000015,
+              "expanded": 260
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-line-clear",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 101.32460122038945,
+          "status": "verified",
+          "totalLength_m": 54.45911281073323,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 8.367197858303578,
+              "reason": "route",
+              "minimum_m": 0.8599999999999992,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 13.460118607536355,
+              "reason": "route",
+              "minimum_m": 0.1904159127160741,
+              "expanded": 170
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 24.815787133025644,
+              "reason": "route",
+              "minimum_m": 0.13087095579741947,
+              "expanded": 297
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7.8160092118676525,
+              "reason": "route",
+              "minimum_m": 1.0600000000000003,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 102.40729079190947,
+          "status": "verified",
+          "totalLength_m": 55.3374660946079,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 8.367197858303578,
+              "reason": "route",
+              "minimum_m": 0.8599999999999992,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 13.72960373430142,
+              "reason": "route",
+              "minimum_m": 0.4897318136428624,
+              "expanded": 164
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 25.42465529013525,
+              "reason": "route",
+              "minimum_m": 0.31759594922142903,
+              "expanded": 375
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7.8160092118676525,
+              "reason": "route",
+              "minimum_m": 1.0600000000000003,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-assembly-aerial",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 81.9944457570556,
+          "status": "verified",
+          "totalLength_m": 42.011910212594444,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 4.28485705712571,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 6.598165117546509,
+              "reason": "route",
+              "minimum_m": 0.2278549517943781,
+              "expanded": 24
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 22.000909072126998,
+              "reason": "route",
+              "minimum_m": 0.7799999999999997,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 9.127978965795222,
+              "reason": "route",
+              "minimum_m": 0.16679227877007152,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 82.8715684816615,
+          "status": "verified",
+          "totalLength_m": 42.31869547543768,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 4.28485705712571,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 6.765749874176789,
+              "reason": "route",
+              "minimum_m": 0.6215449864821926,
+              "expanded": 21
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 22.000909072126998,
+              "reason": "route",
+              "minimum_m": 0.7799999999999997,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 9.26717947200818,
+              "reason": "route",
+              "minimum_m": 0.3789279023427462,
+              "expanded": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-metrology-transfer",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 90.16747858823827,
+          "status": "verified",
+          "totalLength_m": 63.622608597155136,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 21.452903081031888,
+              "reason": "route",
+              "minimum_m": 0.20810016703468365,
+              "expanded": 268
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 5.717732175471985,
+              "reason": "route",
+              "minimum_m": 0.15923017660270838,
+              "expanded": 29
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 21.028154353509926,
+              "reason": "route",
+              "minimum_m": 0.3390997501017327,
+              "expanded": 269
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 15.423818987141336,
+              "reason": "route",
+              "minimum_m": 0.4143047194311446,
+              "expanded": 161
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 91.10699314961784,
+          "status": "verified",
+          "totalLength_m": 64.26013742055875,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 21.69952379872535,
+              "reason": "route",
+              "minimum_m": 0.4600362836474304,
+              "expanded": 251
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 6.007859003945628,
+              "reason": "route",
+              "minimum_m": 0.28609903369994244,
+              "expanded": 27
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 21.128935630746437,
+              "reason": "route",
+              "minimum_m": 0.3243638388299221,
+              "expanded": 281
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 15.423818987141336,
+              "reason": "route",
+              "minimum_m": 0.4143047194311446,
+              "expanded": 146
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-metrology-samples",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 99.24132856567445,
+          "status": "verified",
+          "totalLength_m": 71.8987846084671,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 7.6478755219995564,
+              "reason": "route",
+              "minimum_m": 0.7599999999999996,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 23.707856743320846,
+              "reason": "route",
+              "minimum_m": 0.3912890560920143,
+              "expanded": 698
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 14.889114478610344,
+              "reason": "route",
+              "minimum_m": 0.30677913524164063,
+              "expanded": 399
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 25.653937864536356,
+              "reason": "route",
+              "minimum_m": 0.25147558154282396,
+              "expanded": 408
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 100.12004054718203,
+          "status": "verified",
+          "totalLength_m": 72.81259666914184,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 7.6478755219995564,
+              "reason": "route",
+              "minimum_m": 0.7599999999999996,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 24.05142630018922,
+              "reason": "route",
+              "minimum_m": 0.3912890560920143,
+              "expanded": 667
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 15.256522443307588,
+              "reason": "route",
+              "minimum_m": 0.4600000000000007,
+              "expanded": 394
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 25.85677240364548,
+              "reason": "route",
+              "minimum_m": 0.4649844718999226,
+              "expanded": 465
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-staggered-supply",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 159.72572422272984,
+          "status": "verified",
+          "totalLength_m": 132.85540521520807,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 21,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 23.237842219347655,
+              "reason": "route",
+              "minimum_m": 0.32258915644908076,
+              "expanded": 520
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 15.41146729539722,
+              "reason": "route",
+              "minimum_m": 0.16990195135927938,
+              "expanded": 222
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 28.079753760490846,
+              "reason": "route",
+              "minimum_m": 0.13635794323221828,
+              "expanded": 493
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 50.55393043757491,
+              "reason": "route",
+              "minimum_m": 0.12173230481684544,
+              "expanded": 2861
+            },
+            {
+              "from": "T4",
+              "to": "T5",
+              "method": "direct-search",
+              "length_m": 15.572411502397438,
+              "reason": "route",
+              "minimum_m": 0.19620468472172597,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 160.23009296010596,
+          "status": "verified",
+          "totalLength_m": 133.5690859267643,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 21,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 23.33325469756912,
+              "reason": "route",
+              "minimum_m": 0.2730356790784258,
+              "expanded": 459
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 15.337176047336765,
+              "reason": "route",
+              "minimum_m": 0.31653216429861225,
+              "expanded": 184
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 28.324739237985078,
+              "reason": "route",
+              "minimum_m": 0.301323114184701,
+              "expanded": 411
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 50.99732047757666,
+              "reason": "route",
+              "minimum_m": 0.2770662777004224,
+              "expanded": 2479
+            },
+            {
+              "from": "T4",
+              "to": "T5",
+              "method": "direct-search",
+              "length_m": 15.576595466296684,
+              "reason": "route",
+              "minimum_m": 0.27416898311703314,
+              "expanded": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mf-maintenance-scan",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 115.29132559927858,
+          "status": "verified",
+          "totalLength_m": 92.10087682320825,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 4.614108798023731,
+              "reason": "route",
+              "minimum_m": 0.8806555615733698,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 21.53792402008342,
+              "reason": "route",
+              "minimum_m": 0.5566654385477177,
+              "expanded": 273
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 31.98717470167784,
+              "reason": "route",
+              "minimum_m": 0.3145462315457707,
+              "expanded": 1349
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 33.961669303423264,
+              "reason": "route",
+              "minimum_m": 0.30041635791168414,
+              "expanded": 371
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 115.8645918747168,
+          "status": "verified",
+          "totalLength_m": 92.6768498966951,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 19,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 4.614108798023731,
+              "reason": "route",
+              "minimum_m": 0.8806555615733698,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 21.53792402008342,
+              "reason": "route",
+              "minimum_m": 0.5566654385477177,
+              "expanded": 271
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 32.297079117845776,
+              "reason": "route",
+              "minimum_m": 0.4600000000000007,
+              "expanded": 1314
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 34.22773796074217,
+              "reason": "route",
+              "minimum_m": 0.453822301370937,
+              "expanded": 396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-south-road",
+      "device": "car",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 80.00000000000016,
+          "status": "verified",
+          "totalLength_m": 60.000000000000114,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 20.00000000000006,
+              "reason": "route",
+              "minimum_m": 4.4,
+              "expanded": 136
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 40.00000000000006,
+              "reason": "route",
+              "minimum_m": 4.4,
+              "expanded": 307
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 80.00000000000016,
+          "status": "verified",
+          "totalLength_m": 60.000000000000114,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 20.00000000000006,
+              "reason": "route",
+              "minimum_m": 4.4,
+              "expanded": 136
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 40.00000000000006,
+              "reason": "route",
+              "minimum_m": 4.4,
+              "expanded": 307
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-depot-dispatch",
+      "device": "car",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 242.38661403055548,
+          "status": "verified",
+          "totalLength_m": 132.11210515211883,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 25.395979893040412,
+              "reason": "route",
+              "minimum_m": 4.17377325507952,
+              "expanded": 243
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 37.216849062782394,
+              "reason": "route",
+              "minimum_m": 3.122622835565919,
+              "expanded": 460
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 46.12077190279338,
+              "reason": "route",
+              "minimum_m": 0.17021697898965618,
+              "expanded": 654
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 23.378504293502637,
+              "reason": "route",
+              "minimum_m": 2.398180087642329,
+              "expanded": 204
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 242.15374864273826,
+          "status": "verified",
+          "totalLength_m": 131.7708729173181,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 25.395979893040412,
+              "reason": "route",
+              "minimum_m": 4.17377325507952,
+              "expanded": 243
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 37.216849062782394,
+              "reason": "route",
+              "minimum_m": 3.122622835565919,
+              "expanded": 460
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 45.842511950855865,
+              "reason": "route",
+              "minimum_m": 0.35926378292791294,
+              "expanded": 784
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 23.315532010639423,
+              "reason": "route",
+              "minimum_m": 2.400000000000014,
+              "expanded": 102
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-gate-perimeter",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 218.2465326085167,
+          "status": "verified",
+          "totalLength_m": 105.24432726251234,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 12.083045973594572,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 46.97820428924136,
+              "reason": "route",
+              "minimum_m": 0.2339303728279355,
+              "expanded": 2175
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 33.46144188464501,
+              "reason": "route",
+              "minimum_m": 0.3470391522989281,
+              "expanded": 2391
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 12.721635115031402,
+              "reason": "route",
+              "minimum_m": 0.31001491213941723,
+              "expanded": 79
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 218.5151828060733,
+          "status": "verified",
+          "totalLength_m": 105.62876343398422,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 12.083045973594572,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 47.220777557407004,
+              "reason": "route",
+              "minimum_m": 0.68,
+              "expanded": 2026
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 33.60330478795124,
+              "reason": "route",
+              "minimum_m": 0.3470391522989281,
+              "expanded": 2235
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 12.721635115031402,
+              "reason": "route",
+              "minimum_m": 0.31001491213941723,
+              "expanded": 85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-counterflow",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 206.40849102251514,
+          "status": "verified",
+          "totalLength_m": 89.04088497436224,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 29,
+              "reason": "route",
+              "minimum_m": 4.16,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 22.671568097509265,
+              "reason": "route",
+              "minimum_m": 2.3726487120560695,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 25,
+              "reason": "route",
+              "minimum_m": 7.66,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 12.36931687685298,
+              "reason": "route",
+              "minimum_m": 4.66,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 207.05609575037957,
+          "status": "verified",
+          "totalLength_m": 89.04088497436224,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 29,
+              "reason": "route",
+              "minimum_m": 4.16,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 22.671568097509265,
+              "reason": "route",
+              "minimum_m": 2.3726487120560695,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 25,
+              "reason": "route",
+              "minimum_m": 7.66,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 12.36931687685298,
+              "reason": "route",
+              "minimum_m": 4.66,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-depot-dock",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 157.99076917618564,
+          "status": "verified",
+          "totalLength_m": 71.1658989377438,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 34.69433165131292,
+              "reason": "route",
+              "minimum_m": 0.45056941504209486,
+              "expanded": 266
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 20.47156728643089,
+              "reason": "route",
+              "minimum_m": 0.15999999999999998,
+              "expanded": 112
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 9,
+              "reason": "route",
+              "minimum_m": 2.16,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7,
+              "reason": "route",
+              "minimum_m": 3.565124837953327,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 161.32972455990802,
+          "status": "verified",
+          "totalLength_m": 73.46695102557302,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 35.17969078790234,
+              "reason": "route",
+              "minimum_m": 0.7444099531957333,
+              "expanded": 275
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 22.28726023767068,
+              "reason": "route",
+              "minimum_m": 0.34219104024064645,
+              "expanded": 158
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 9,
+              "reason": "route",
+              "minimum_m": 2.16,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7,
+              "reason": "route",
+              "minimum_m": 3.565124837953327,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-row-sweep",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 115.53731033744445,
+          "status": "verified",
+          "totalLength_m": 73.7400845095735,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 10.735455276791944,
+              "reason": "route",
+              "minimum_m": 1.0658860086802302,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.3800000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 27.004629232781557,
+              "reason": "route",
+              "minimum_m": 1.3800000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.8800000000000003,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 115.53731033744445,
+          "status": "verified",
+          "totalLength_m": 73.7400845095735,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 10.735455276791944,
+              "reason": "route",
+              "minimum_m": 1.0658860086802302,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.3800000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 27.004629232781557,
+              "reason": "route",
+              "minimum_m": 1.3800000000000003,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.8800000000000003,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-tower-height",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 159.34413092339045,
+          "status": "verified",
+          "totalLength_m": 59.14187488169597,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 34.49637662132068,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 9.367449380495648,
+              "reason": "route",
+              "minimum_m": 0.5097266215338082,
+              "expanded": 57
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 9.447096985034342,
+              "reason": "route",
+              "minimum_m": 0.4798673672393622,
+              "expanded": 34
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 5.8309518948453,
+              "reason": "route",
+              "minimum_m": 0.68,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 159.46895117547467,
+          "status": "verified",
+          "totalLength_m": 59.14187488169597,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 34.49637662132068,
+              "reason": "route",
+              "minimum_m": 1.1800000000000002,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 9.367449380495648,
+              "reason": "route",
+              "minimum_m": 0.5097266215338082,
+              "expanded": 93
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 9.447096985034342,
+              "reason": "route",
+              "minimum_m": 0.4798673672393622,
+              "expanded": 37
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 5.8309518948453,
+              "reason": "route",
+              "minimum_m": 0.68,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-inverter-round",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 161.4269079296742,
+          "status": "verified",
+          "totalLength_m": 70.50906241781021,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 28.022197372490822,
+              "reason": "route",
+              "minimum_m": 0.3876068751089981,
+              "expanded": 166
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 14.929376540877698,
+              "reason": "route",
+              "minimum_m": 0.39803056791096686,
+              "expanded": 74
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 10.793256734017813,
+              "reason": "route",
+              "minimum_m": 0.1797077581161876,
+              "expanded": 17
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 16.764231770423876,
+              "reason": "route",
+              "minimum_m": 0.43475802674125436,
+              "expanded": 48
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 166.10559794399165,
+          "status": "verified",
+          "totalLength_m": 73.34627054813734,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 28.578236265167885,
+              "reason": "route",
+              "minimum_m": 0.3980858850018532,
+              "expanded": 182
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 16.317406628984582,
+              "reason": "route",
+              "minimum_m": 0.4243477401099312,
+              "expanded": 69
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.686395883561,
+              "reason": "route",
+              "minimum_m": 0.4243477401099321,
+              "expanded": 22
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 16.764231770423876,
+              "reason": "route",
+              "minimum_m": 0.43475802674125436,
+              "expanded": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-storage-overflight",
+      "device": "drone",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 141.6921666283442,
+          "status": "verified",
+          "totalLength_m": 54.78759977305456,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 32.704892600343456,
+              "reason": "route",
+              "minimum_m": 0.49780234835116854,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 8,
+              "reason": "route",
+              "minimum_m": 0.7799999999999997,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 6.072713414910785,
+              "reason": "route",
+              "minimum_m": 0.46693434175951654,
+              "expanded": 11
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 8.009993757800315,
+              "reason": "route",
+              "minimum_m": 1.0800000000000005,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 141.23649236867175,
+          "status": "verified",
+          "totalLength_m": 54.78759977305456,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 32.704892600343456,
+              "reason": "route",
+              "minimum_m": 0.49780234835116854,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 8,
+              "reason": "route",
+              "minimum_m": 0.7799999999999997,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 6.072713414910785,
+              "reason": "route",
+              "minimum_m": 0.46693434175951654,
+              "expanded": 11
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 8.009993757800315,
+              "reason": "route",
+              "minimum_m": 1.0800000000000005,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-crossing-return",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 148.46446881209351,
+          "status": "verified",
+          "totalLength_m": 78.8589650609049,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 25.42879593051904,
+              "reason": "route",
+              "minimum_m": 0.20571469888386223,
+              "expanded": 169
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.16,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 11.43016913038585,
+              "reason": "route",
+              "minimum_m": 0.21785920853896884,
+              "expanded": 36
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 24,
+              "reason": "route",
+              "minimum_m": 2.16,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 152.70359945591332,
+          "status": "verified",
+          "totalLength_m": 80.41007926997762,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 26.08749953408247,
+              "reason": "route",
+              "minimum_m": 0.720660171779822,
+              "expanded": 169
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 18,
+              "reason": "route",
+              "minimum_m": 1.16,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 12.322579735895156,
+              "reason": "route",
+              "minimum_m": 0.9225234719566129,
+              "expanded": 36
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 24,
+              "reason": "route",
+              "minimum_m": 2.16,
+              "expanded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bn-portal",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 15.063656840612296,
+          "status": "verified",
+          "totalLength_m": 7.657426349918641,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 1.7000000000000002,
+              "reason": "route",
+              "minimum_m": 0.8099999999999993,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 4.123105625617661,
+              "reason": "route",
+              "minimum_m": 0.3316990566028306,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 1.8343207243009796,
+              "reason": "route",
+              "minimum_m": 0.09099672952467314,
+              "expanded": 18
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 15.573019383435504,
+          "status": "verified",
+          "totalLength_m": 11.250127498277834,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 1.7000000000000002,
+              "reason": "route",
+              "minimum_m": 0.8099999999999993,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 4.123105625617661,
+              "reason": "route",
+              "minimum_m": 0.3316990566028306,
+              "expanded": 0
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 5.427021872660173,
+              "reason": "route",
+              "minimum_m": 0.2087429162314579,
+              "expanded": 211
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bn-sequence",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 18.863142063940877,
+          "status": "verified",
+          "totalLength_m": 12.339606233741849,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 2.7459060435491964,
+              "reason": "route",
+              "minimum_m": 0.8099999999999993,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 2.672957214088268,
+              "reason": "route",
+              "minimum_m": 0.13733363767768408,
+              "expanded": 94
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 3.0969774367278773,
+              "reason": "route",
+              "minimum_m": 0.08912247292087577,
+              "expanded": 73
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 3.823765539376508,
+              "reason": "route",
+              "minimum_m": 0.06249581624536368,
+              "expanded": 43
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 19.17495091945718,
+          "status": "verified",
+          "totalLength_m": 16.240092334494015,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 2.7459060435491964,
+              "reason": "route",
+              "minimum_m": 0.8099999999999993,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 3.182809708048651,
+              "reason": "route",
+              "minimum_m": 0.21992894353839876,
+              "expanded": 184
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 6.487683578059591,
+              "reason": "route",
+              "minimum_m": 0.2349999999999997,
+              "expanded": 259
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 3.8236930048365787,
+              "reason": "route",
+              "minimum_m": 0.2138485277523826,
+              "expanded": 64
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bn-model-join",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 17.754635247358934,
+          "status": "verified",
+          "totalLength_m": 7.888438445001379,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 3.83275357934736,
+              "reason": "route",
+              "minimum_m": 0.46207972893961513,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 2.2836803509870833,
+              "reason": "route",
+              "minimum_m": 0.048754778079273337,
+              "expanded": 30
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 1.7720045146669354,
+              "reason": "route",
+              "minimum_m": 0.15909630343104308,
+              "expanded": 0
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 18.184642368763377,
+          "status": "verified",
+          "totalLength_m": 8.166434442769784,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 3.83275357934736,
+              "reason": "route",
+              "minimum_m": 0.46207972893961513,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 2.5265469560396694,
+              "reason": "route",
+              "minimum_m": 0.22698735033034978,
+              "expanded": 47
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 1.807133907382755,
+              "reason": "route",
+              "minimum_m": 0.20720675748082956,
+              "expanded": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bn-tight-loop",
+      "device": "robot",
+      "cases": [
+        {
+          "extraRadius_mm": 0,
+          "commonOriginSum_m": 17.50243582728911,
+          "status": "verified",
+          "totalLength_m": 16.17906906589723,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 3.7336309405188945,
+              "reason": "route",
+              "minimum_m": 0.6739410298049853,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 2.9208578061708845,
+              "reason": "route",
+              "minimum_m": 0.07387078970180971,
+              "expanded": 95
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 1.7720045146669354,
+              "reason": "route",
+              "minimum_m": 0.23245954766884602,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7.752575804540516,
+              "reason": "route",
+              "minimum_m": 0.06371716208567263,
+              "expanded": 520
+            }
+          ]
+        },
+        {
+          "extraRadius_mm": 150,
+          "commonOriginSum_m": 17.60719712701276,
+          "status": "verified",
+          "totalLength_m": 16.506821882322015,
+          "firstUnfinishedId": null,
+          "totalRequiredService_s": 0,
+          "legs": [
+            {
+              "from": null,
+              "to": "T1",
+              "method": "direct-search",
+              "length_m": 3.7336309405188945,
+              "reason": "route",
+              "minimum_m": 0.6739410298049853,
+              "expanded": 0
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "method": "direct-search",
+              "length_m": 3.158312420101093,
+              "reason": "route",
+              "minimum_m": 0.21768112270031748,
+              "expanded": 82
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "method": "direct-search",
+              "length_m": 1.7720045146669354,
+              "reason": "route",
+              "minimum_m": 0.23245954766884602,
+              "expanded": 0
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "method": "direct-search",
+              "length_m": 7.842874007035093,
+              "reason": "route",
+              "minimum_m": 0.21501942637473825,
+              "expanded": 347
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "seed": 100,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.9085921637798084,
+        "minimum_m": 0.0959959562336279,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 8.005932084973443e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.542960818879383,
+        "minimum_m": 0.09599986860055373,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.934704104358089e-12
+      },
+      "plannedLength_m": 14.542960818899044,
+      "plannedMinimum_m": 0.09534670521696008,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 8.881784197001252e-16,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.09600000000000053,
+        "samples": 14545
+      }
+    },
+    {
+      "seed": 101,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.243309726342871,
+        "minimum_m": 0.13299494391392752,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.168028744533541e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.216548631689827,
+        "minimum_m": 0.13299984030850162,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.903310097522917e-12
+      },
+      "plannedLength_m": 11.216548631714357,
+      "plannedMinimum_m": 0.13226204395638014,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.897149936107019e-15,
+        "maxHeadingError": 0,
+        "minimum": 0.13299999999999823,
+        "samples": 11220
+      }
+    },
+    {
+      "seed": 102,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.603380722107296,
+        "minimum_m": 0.14899621664158821,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.3732700395566711e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.016903603891762,
+        "minimum_m": 0.14899984981225994,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.3289482525810743e-9
+      },
+      "plannedLength_m": 13.016903610536481,
+      "plannedMinimum_m": 0.1483142880722655,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 6.661338147750939e-16,
+        "maxHeadingError": 1.1102230246251565e-16,
+        "minimum": 0.14900000000000002,
+        "samples": 13020
+      }
+    },
+    {
+      "seed": 103,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.9642185411608053,
+        "minimum_m": 0.18599470245425412,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.965068306494546e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.821092673497175,
+        "minimum_m": 0.18599985883464004,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 6.461365869713932e-9
+      },
+      "plannedLength_m": 14.821092705804027,
+      "plannedMinimum_m": 0.18527736738715625,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 2.482534153247273e-15,
+        "maxHeadingError": 0,
+        "minimum": 0.18599999999999817,
+        "samples": 14825
+      }
+    },
+    {
+      "seed": 104,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.2982530325864414,
+        "minimum_m": 0.2229950823378319,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.965068306494546e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.49126516293192,
+        "minimum_m": 0.22299982559144346,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.8495273725283185e-14
+      },
+      "plannedLength_m": 11.491265162932208,
+      "plannedMinimum_m": 0.22215406777080673,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 8.881784197001252e-16,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.22299999999999942,
+        "samples": 11495
+      }
+    },
+    {
+      "seed": 105,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.659367399538306,
+        "minimum_m": 0.08899479968071604,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 5.551115123125783e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.296836997576447,
+        "minimum_m": 0.08899983956553946,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.3018815703527534e-11
+      },
+      "plannedLength_m": 13.29683699769153,
+      "plannedMinimum_m": 0.08823454370199561,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.4895204919483639e-15,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.0890000000000013,
+        "samples": 13300
+      }
+    },
+    {
+      "seed": 106,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.9521764058430424,
+        "minimum_m": 0.12599659942460223,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 8.005932084973443e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.76088202068949,
+        "minimum_m": 0.12599990590201315,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.7051425648393246e-9
+      },
+      "plannedLength_m": 14.760882029215212,
+      "plannedMinimum_m": 0.12551877979654702,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 6.280369834735101e-16,
+        "maxHeadingError": 0,
+        "minimum": 0.12599999999999945,
+        "samples": 14765
+      }
+    },
+    {
+      "seed": 107,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.3546923091199568,
+        "minimum_m": 0.16299526335642325,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.831026719408895e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.773461541533461,
+        "minimum_m": 0.16299981230855107,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 8.132669680967645e-10
+      },
+      "plannedLength_m": 11.773461545599783,
+      "plannedMinimum_m": 0.16204526772362918,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 2.845724904160528e-15,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.16300000000000203,
+        "samples": 11775
+      }
+    },
+    {
+      "seed": 108,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.6467288150506385,
+        "minimum_m": 0.17899682651628315,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.3334236103572998e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.233644075238802,
+        "minimum_m": 0.17899989672405064,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.8830396605295225e-12
+      },
+      "plannedLength_m": 13.233644075253192,
+      "plannedMinimum_m": 0.1785119148036999,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 4.47545209131181e-16,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.17900000000000071,
+        "samples": 13235
+      }
+    },
+    {
+      "seed": 109,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 3.0039639702883294,
+        "minimum_m": 0.21599675231783255,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.3306690738754696e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 15.01981985139224,
+        "minimum_m": 0.2159998964042042,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 9.876249743691466e-12
+      },
+      "plannedLength_m": 15.019819851441648,
+      "plannedMinimum_m": 0.2155171394142331,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.6992216372873033e-15,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.21599999999999975,
+        "samples": 15020
+      }
+    },
+    {
+      "seed": 110,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.412533309906412,
+        "minimum_m": 0.10299343458051088,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 9.930136612989092e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 12.062666549376457,
+        "minimum_m": 0.10299980084271425,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.129355865997696e-11
+      },
+      "plannedLength_m": 12.06266654953206,
+      "plannedMinimum_m": 0.10209307037991945,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 9.930136612989092e-16,
+        "maxHeadingError": 3.3306690738754696e-16,
+        "minimum": 0.1030000000000002,
+        "samples": 12065
+      }
+    },
+    {
+      "seed": 111,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.698438985847226,
+        "minimum_m": 0.11899693907080648,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.6737711109153337e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.49219490755999,
+        "minimum_m": 0.11899988425435196,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.335228386355932e-9
+      },
+      "plannedLength_m": 13.492194929236131,
+      "plannedMinimum_m": 0.11843368342046486,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.790180836524724e-15,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.11899999999999888,
+        "samples": 13495
+      }
+    },
+    {
+      "seed": 112,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 3.0569971109121177,
+        "minimum_m": 0.15599569563395643,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.220446049250313e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 15.28498551462598,
+        "minimum_m": 0.15599988644885734,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 7.986923113206512e-9
+      },
+      "plannedLength_m": 15.284985554560588,
+      "plannedMinimum_m": 0.15545692647499845,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 9.930136612989092e-16,
+        "maxHeadingError": 3.885780586188048e-16,
+        "minimum": 0.1559999999999997,
+        "samples": 15285
+      }
+    },
+    {
+      "seed": 113,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.392914018967555,
+        "minimum_m": 0.1929960681503004,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.4432899320127035e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.964570094831288,
+        "minimum_m": 0.19299987006232522,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.0240905178348885e-12
+      },
+      "plannedLength_m": 11.964570094837775,
+      "plannedMinimum_m": 0.1923167792339955,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.0778315928076987e-15,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.19299999999999873,
+        "samples": 11965
+      }
+    },
+    {
+      "seed": 114,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.7515359721409416,
+        "minimum_m": 0.20899580086444725,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.7342238036525472e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.757679860376626,
+        "minimum_m": 0.2089998737155428,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 6.562164620817994e-11
+      },
+      "plannedLength_m": 13.757679860704707,
+      "plannedMinimum_m": 0.20835501634747505,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 8.95090418262362e-16,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.20900000000000052,
+        "samples": 13760
+      }
+    },
+    {
+      "seed": 115,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 3.1112178248930054,
+        "minimum_m": 0.09599597472713048,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.2644195468014707e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 15.556089123935598,
+        "minimum_m": 0.09599987925899421,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.0588350462564745e-10
+      },
+      "plannedLength_m": 15.556089124465027,
+      "plannedMinimum_m": 0.09539639762869907,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 9.485749680535094e-16,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.0959999999999992,
+        "samples": 15560
+      }
+    },
+    {
+      "seed": 116,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.446090830117084,
+        "minimum_m": 0.1329962038638465,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.742874840267547e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 12.230454132774787,
+        "minimum_m": 0.13299985566791817,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.5621271229508626e-9
+      },
+      "plannedLength_m": 12.23045415058542,
+      "plannedMinimum_m": 0.1323265806395016,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 4.965068306494546e-16,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.133,
+        "samples": 12235
+      }
+    },
+    {
+      "seed": 117,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.8059480835715993,
+        "minimum_m": 0.1489960545700517,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.220446049250313e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.029740417855923,
+        "minimum_m": 0.14899986367727885,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 3.495771985768289e-13
+      },
+      "plannedLength_m": 14.029740417857996,
+      "plannedMinimum_m": 0.1483692177939845,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.6011864169946886e-15,
+        "maxHeadingError": 0,
+        "minimum": 0.1490000000000009,
+        "samples": 14030
+      }
+    },
+    {
+      "seed": 118,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 3.1046277250103347,
+        "minimum_m": 0.18599743358333812,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 9.305364597889227e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 15.523138624838621,
+        "minimum_m": 0.18599992109700608,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.261214797739979e-11
+      },
+      "plannedLength_m": 15.523138625051672,
+      "plannedMinimum_m": 0.18560718188118017,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.2994827337208943e-15,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.1859999999999995,
+        "samples": 15525
+      }
+    },
+    {
+      "seed": 119,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.5007409714904245,
+        "minimum_m": 0.22299471789683648,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.845724904160528e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 12.503704857034133,
+        "minimum_m": 0.22299984358382346,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 8.359668606999131e-11
+      },
+      "plannedLength_m": 12.503704857452123,
+      "plannedMinimum_m": 0.222234706863685,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.3732700395566711e-15,
+        "maxHeadingError": 0,
+        "minimum": 0.2229999999999981,
+        "samples": 12505
+      }
+    },
+    {
+      "seed": 120,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.861607436916971,
+        "minimum_m": 0.08899473074027922,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.542371118540254e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.308037178239754,
+        "minimum_m": 0.0889998542764029,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.2690193895046909e-9
+      },
+      "plannedLength_m": 14.308037184584855,
+      "plannedMinimum_m": 0.08829986827455463,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.7798229048217483e-15,
+        "maxHeadingError": 2.7755575615628914e-16,
+        "minimum": 0.08900000000000041,
+        "samples": 14310
+      }
+    },
+    {
+      "seed": 121,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 3.155162428060551,
+        "minimum_m": 0.12599657766355604,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.237726045655905e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 15.775812140302447,
+        "minimum_m": 0.12599991200789779,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.846883303472627e-14
+      },
+      "plannedLength_m": 15.775812140302754,
+      "plannedMinimum_m": 0.1255475383617905,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.3334236103572998e-15,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.12600000000000033,
+        "samples": 15780
+      }
+    },
+    {
+      "seed": 122,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.556779013727474,
+        "minimum_m": 0.16299495023768368,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.440892098500626e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 12.783895068630583,
+        "minimum_m": 0.16299983229208798,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.1460636543288803e-12
+      },
+      "plannedLength_m": 12.78389506863737,
+      "plannedMinimum_m": 0.16214219743337002,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.3322676295501878e-15,
+        "maxHeadingError": 1.6653345369377348e-16,
+        "minimum": 0.16299999999999892,
+        "samples": 12785
+      }
+    },
+    {
+      "seed": 123,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.8497131004022886,
+        "minimum_m": 0.1789966733333175,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.3714374201337737e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.248565500575626,
+        "minimum_m": 0.17899990385291417,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.871658876246437e-10
+      },
+      "plannedLength_m": 14.248565502011443,
+      "plannedMinimum_m": 0.17854124338993393,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.961830370053296e-15,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.1789999999999985,
+        "samples": 14250
+      }
+    },
+    {
+      "seed": 124,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.252140899225474,
+        "minimum_m": 0.2159934973861046,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.4895204919483639e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.260704496008056,
+        "minimum_m": 0.2159998025524043,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.386434460325039e-11
+      },
+      "plannedLength_m": 11.26070449612737,
+      "plannedMinimum_m": 0.21508039000643933,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 8.95090418262362e-16,
+        "maxHeadingError": 1.1102230246251565e-16,
+        "minimum": 0.21600000000000108,
+        "samples": 11265
+      }
+    },
+    {
+      "seed": 125,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.6141247321018493,
+        "minimum_m": 0.10299527801028752,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.482534153247273e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.070623636368875,
+        "minimum_m": 0.10299982100062781,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.828072339233576e-9
+      },
+      "plannedLength_m": 13.070623660509245,
+      "plannedMinimum_m": 0.10218003219678769,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.4432899320127035e-15,
+        "maxHeadingError": 5.551115123125783e-17,
+        "minimum": 0.10300000000000065,
+        "samples": 13075
+      }
+    },
+    {
+      "seed": 126,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.9013946840570073,
+        "minimum_m": 0.11899681685646535,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.965068306494546e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.506973420279277,
+        "minimum_m": 0.11899989349727834,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.1500915363588818e-12
+      },
+      "plannedLength_m": 14.506973420285037,
+      "plannedMinimum_m": 0.11847310278211184,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.3788683915077173e-15,
+        "maxHeadingError": 2.220446049250313e-16,
+        "minimum": 0.1190000000000011,
+        "samples": 14510
+      }
+    },
+    {
+      "seed": 127,
+      "required_m": 0.14,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.31011998769678,
+        "minimum_m": 0.15599373343187756,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.1102230246251565e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.55059993848036,
+        "minimum_m": 0.1559997899505408,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 6.280623497675257e-13
+      },
+      "plannedLength_m": 11.550599938483902,
+      "plannedMinimum_m": 0.15497065138257668,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 1.4043333874306805e-15,
+        "maxHeadingError": 3.3306690738754696e-16,
+        "minimum": 0.15600000000000014,
+        "samples": 11555
+      }
+    },
+    {
+      "seed": 128,
+      "required_m": 0.16999999999999998,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.5958702968848812,
+        "minimum_m": 0.19299579088148672,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 1.1443916996305594e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 12.979351481919402,
+        "minimum_m": 0.19299988105586122,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 5.010026146897747e-10
+      },
+      "plannedLength_m": 12.979351484424406,
+      "plannedMinimum_m": 0.1923731499980238,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 4.47545209131181e-16,
+        "maxHeadingError": 0,
+        "minimum": 0.1930000000000005,
+        "samples": 12980
+      }
+    },
+    {
+      "seed": 129,
+      "required_m": 0.2,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.9543684603824976,
+        "minimum_m": 0.20899576405322803,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.148135544450461e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 14.77184229094071,
+        "minimum_m": 0.20899988364452643,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 2.1943555813817357e-9
+      },
+      "plannedLength_m": 14.77184230191249,
+      "plannedMinimum_m": 0.20840461082282938,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 3.2652638748082427e-15,
+        "maxHeadingError": 2.7755575615628914e-16,
+        "minimum": 0.20899999999999785,
+        "samples": 14775
+      }
+    },
+    {
+      "seed": 130,
+      "required_m": 0.08,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.3694642859978288,
+        "minimum_m": 0.09599399695725261,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 5.551115123125783e-16
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 11.847321402305662,
+        "minimum_m": 0.09599977722057655,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 6.0591717101403575e-9
+      },
+      "plannedLength_m": 11.847321429989144,
+      "plannedMinimum_m": 0.0948600027609517,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 4.577566798522237e-16,
+        "maxHeadingError": 0,
+        "minimum": 0.09600000000000009,
+        "samples": 11850
+      }
+    },
+    {
+      "seed": 131,
+      "required_m": 0.11,
+      "allReachableFromOrigin": true,
+      "old": {
+        "status": "blocked",
+        "completed": [
+          "T1"
+        ],
+        "distance_m": 2.648903519599167,
+        "minimum_m": 0.13299594337483384,
+        "collisions": 0,
+        "gearStops": 0,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.106699810919974e-15
+      },
+      "current": {
+        "status": "completed",
+        "completed": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "distance_m": 13.244517597974925,
+        "minimum_m": 0.13299986920748566,
+        "collisions": 0,
+        "gearStops": 2,
+        "uninterruptedSignChanges": 0,
+        "largestArrivalError_m": 4.183785964541432e-12
+      },
+      "plannedLength_m": 13.244517597995834,
+      "plannedMinimum_m": 0.1323808557231365,
+      "expanded": 2,
+      "oracle": {
+        "maxPosError": 2.908381734874007e-15,
+        "maxHeadingError": 1.1102230246251565e-16,
+        "minimum": 0.1329999999999969,
+        "samples": 13245
+      }
+    }
+  ]
+}

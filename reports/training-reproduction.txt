@@ -32,15 +32,15 @@ Labels 50 6084
     0.19997881629696349
   ]
 }
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: divide by zero encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: divide by zero encountered in matmul
   a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: overflow encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: overflow encountered in matmul
   a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: invalid value encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:75: RuntimeWarning: invalid value encountered in matmul
   a=np.tanh(x@params[0]+params[1]);b=np.tanh(a@params[2]+params[3]);y=b@params[4]+params[5];return a,b,y
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: divide by zero encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: divide by zero encountered in matmul
   a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: overflow encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: overflow encountered in matmul
   a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)
-/Users/heyanfeng/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: invalid value encountered in matmul
+~/Documents/Codex/2026-10-07/new-chat/outputs/relverify3d-v2/training/train_cost_model.py:80: RuntimeWarning: invalid value encountered in matmul
   a,b,y=forward(X[tr]);dy=2*(y-Y[tr])/tr.sum();g3=b.T@dy;gb3=dy.sum(0,keepdims=True);db=(dy@params[4].T)*(1-b*b);g2=a.T@db;gb2=db.sum(0,keepdims=True);da=(db@params[2].T)*(1-a*a);g1=X[tr].T@da;gb1=da.sum(0,keepdims=True)

@@ -1,0 +1,26 @@
+{
+  "version": "4.4.0",
+  "date": "2026-11-13",
+  "tests": {
+    "passed": 171,
+    "failed": 0,
+    "log": "reports/v4.4-full-test-final.log"
+  },
+  "typecheck": "passed",
+  "build": "passed with existing large entry chunk advisory",
+  "algorithm": "reports/v4.4-algorithm-benchmark.json",
+  "replay": "reports/v4.4-replay-benchmark.json",
+  "browser": {
+    "workflow": "reports/v4.4-ui/checks.json",
+    "keyboardCorrection": "reports/v4.4-ui/round2/checks.json",
+    "finalMobileConfirmation": "reports/v4.4-ui/navigation-check.json",
+    "notes": "Initial mobile-transition and keyboard issues were found, fixed and confirmed; retain failed-round evidence."
+  },
+  "limitations": "docs/UPGRADE_V4_4.md",
+  "buildAssets": [
+    "CircularGallery-ODlpu93C.js",
+    "CircularGallery-DJvpLW0a.css",
+    "index-CAQbxp38.js",
+    "index-B93_yQ5x.css"
+  ]
+}

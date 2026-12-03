@@ -1,0 +1,37 @@
+✔ historical configuration without operations remains the same geometric baseline (1.0875ms)
+✔ applying maintenance twice and restoring baseline never accumulates or loses equipment (0.475125ms)
+✔ unsupported operating profile is rejected before mutating the input world (0.391834ms)
+✔ configured world clones user goals and normalizes unsupported dynamic domains (0.160125ms)
+✔ modern replay uses recorded geometry and rules without accepting unrelated snapshot fields (0.254167ms)
+✔ speed policy includes boundary contact, is full-height, and applies the strictest overlap (0.133291ms)
+✔ a segment crossing a thin speed zone is limited even when both endpoints are outside (0.140375ms)
+✔ maintenance keepout excludes the device footprint and cannot be flown over (0.3125ms)
+✔ summary reports only services attached to active goals and separates physical obstacles (0.115041ms)
+✔ preflight distinguishes endpoint clearance from disconnected static reachability (3.348ms)
+✔ preflight reports blocked start and targets inside a maintenance keepout (0.214625ms)
+✔ preflight flags a person route through equipment without asserting dynamic navigation success (0.312667ms)
+✔ preflight does not certify vehicle curvature or arm collision with point reachability (0.137791ms)
+✔ changed operating profile is a controlled-condition difference even before ranking (0.516541ms)
+✔ completed operational runs need service and rule evidence before they can rank (0.58325ms)
+✔ operating profile mismatch and partial service cannot count as completed work (0.198584ms)
+✔ zero collision with recorded zone overspeed is ineligible for successful performance ranking (0.393125ms)
+✔ identical operation records rank but changed effective rules or metric versions do not (0.348167ms)
+✔ worker evidence fingerprints all executable modules and distinguishes identical geometry with different policies (48.123542ms)
+✔ lattice heuristic is the exact obstacle-free 8/26-neighbour cost (0.401833ms)
+✔ grid heuristic preserves the reference grid objective and reduces aggregate expansions (129.509834ms)
+✔ continuous actor sweep detects a crossing missed by both endpoint checks (0.689ms)
+✔ moving actor clearance lower bound contains densely sampled closest approach (2.280166ms)
+✔ industrial walking speed is bounded while geometric baseline keeps legacy phase (0.265208ms)
+✔ anticipatory speed envelope brakes before a zone without ideal-stop intervention (2.785792ms)
+✔ warehouse/shift dynamic industrial tasks complete with continuous clearance and service evidence (336.726708ms)
+✔ warehouse/maintenance dynamic industrial tasks complete with continuous clearance and service evidence (407.191333ms)
+✔ factory/shift dynamic industrial tasks complete with continuous clearance and service evidence (181.807333ms)
+✔ factory/maintenance dynamic industrial tasks complete with continuous clearance and service evidence (417.6855ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1519.035625

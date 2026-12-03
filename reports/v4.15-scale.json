@@ -1,0 +1,245 @@
+{
+  "synthetic": true,
+  "seed": 4151201,
+  "rows": 12000,
+  "measuredProjectRows": 9000,
+  "asOf": "2026-12-01T00:00:00.000Z",
+  "platform": "darwin",
+  "cpu": "Apple M4 Pro",
+  "node": "v24.12.0",
+  "sqlite": "3.50.4",
+  "protocol": "In-memory SQLite, same database before/after exception indexes; 3 warmups then median of 7 first-page queries (count + 12 rows). All filtered CSV IDs and versions and boundary/middle pages compared with an independent JS reference.",
+  "beforeMs": {
+    "modelFalsePass": 20.985,
+    "baselineFalsePass": 21.299,
+    "modelDeliveryMiss": 19.159,
+    "baselineDeliveryMiss": 18.034,
+    "overdue": 4.391
+  },
+  "afterMs": {
+    "modelFalsePass": 2.249,
+    "baselineFalsePass": 1.764,
+    "modelDeliveryMiss": 0.085,
+    "baselineDeliveryMiss": 0.071,
+    "overdue": 0.04
+  },
+  "scopesChecked": 36,
+  "checks": [
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "all",
+      "matched": 9000
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "comparable",
+      "matched": 3916
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "modelFalsePass",
+      "matched": 1264
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "baselineFalsePass",
+      "matched": 1111
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "modelDeliveryMiss",
+      "matched": 2507
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "baselineDeliveryMiss",
+      "matched": 2169
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "overdue",
+      "matched": 658
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "changed",
+      "matched": 1257
+    },
+    {
+      "project": "A",
+      "pilot": null,
+      "group": "demandLimited",
+      "matched": 2687
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "all",
+      "matched": 2274
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "comparable",
+      "matched": 994
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "modelFalsePass",
+      "matched": 308
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "baselineFalsePass",
+      "matched": 282
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "modelDeliveryMiss",
+      "matched": 610
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "baselineDeliveryMiss",
+      "matched": 537
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "overdue",
+      "matched": 157
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "changed",
+      "matched": 323
+    },
+    {
+      "project": "A",
+      "pilot": "A-1",
+      "group": "demandLimited",
+      "matched": 672
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "all",
+      "matched": 3000
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "comparable",
+      "matched": 1245
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "modelFalsePass",
+      "matched": 416
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "baselineFalsePass",
+      "matched": 339
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "modelDeliveryMiss",
+      "matched": 888
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "baselineDeliveryMiss",
+      "matched": 706
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "overdue",
+      "matched": 225
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "changed",
+      "matched": 454
+    },
+    {
+      "project": "B",
+      "pilot": null,
+      "group": "demandLimited",
+      "matched": 920
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "all",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "comparable",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "modelFalsePass",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "baselineFalsePass",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "modelDeliveryMiss",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "baselineDeliveryMiss",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "overdue",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "changed",
+      "matched": 0
+    },
+    {
+      "project": "B",
+      "pilot": "absent",
+      "group": "demandLimited",
+      "matched": 0
+    }
+  ]
+}

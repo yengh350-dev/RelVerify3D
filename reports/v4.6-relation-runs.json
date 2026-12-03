@@ -1,0 +1,3333 @@
+{
+  "schema": "relverify3d.verification-catalog-validation.v1",
+  "engineVersion": "1.2.0",
+  "generatedAt": "2026-11-20T03:06:28.743Z",
+  "sourceHashes": {
+    "dist/engine.js": "7caa5becc8e767a464ca9288bff06304b5559480d31fc8890fe89e820e458c7d",
+    "dist/relation-catalog.js": "8e037e5fcf463fe399cb3c81818ab710b555dac2b56238a80dfa4d96e2a7a455"
+  },
+  "basis": "逐项执行随包受控合成场景及任务默认种子。测量单位为米，位置使用世界 X/Z。结论来自模拟观察更新后的信念；evaluatorTruthIds 仅用于独立核验。未观测齐全时保留候选预测，verifiedId 仅在唯一复核成立时赋值。",
+  "summary": {
+    "taskCount": 33,
+    "workcellCount": 7,
+    "compoundTasks": 4,
+    "outcomes": {
+      "verified": 24,
+      "no-match": 6,
+      "ambiguous": 1,
+      "inconclusive": 2
+    }
+  },
+  "records": [
+    {
+      "templateId": "rel-receiving-intake",
+      "title": "到货托盘收线",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找完全位于标线区内的托盘",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 10,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bay",
+            "p1",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock2",
+            "bin"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "p1",
+        "matchingBeliefIds": [
+          "p1"
+        ],
+        "freshDependencies": [
+          "bay",
+          "p1",
+          "p2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "p1",
+          "label": "冷件托盘",
+          "positionXZ": [
+            -1.6,
+            -1.45
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "p2",
+          "label": "越线托盘",
+          "positionXZ": [
+            -0.14,
+            -0.9
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "p1"
+      ]
+    },
+    {
+      "templateId": "rel-receiving-encroach",
+      "title": "验收区越线盘点",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找与标线区部分重叠的托盘",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 10,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bay",
+            "p1",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock2",
+            "bin"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "p2",
+        "matchingBeliefIds": [
+          "p2"
+        ],
+        "freshDependencies": [
+          "bay",
+          "p1",
+          "p2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "p1",
+          "label": "冷件托盘",
+          "positionXZ": [
+            -1.6,
+            -1.45
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "p2",
+          "label": "越线托盘",
+          "positionXZ": [
+            -0.14,
+            -0.9
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "p2"
+      ]
+    },
+    {
+      "templateId": "rel-receiving-rollers",
+      "title": "辊道旁最小间隔",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找与输送机净距不足 0.3 米的料车",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 10,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "bay",
+            "p1",
+            "belt",
+            "c1",
+            "c2",
+            "dock1",
+            "dock2",
+            "bin",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "c1",
+        "matchingBeliefIds": [
+          "c1"
+        ],
+        "freshDependencies": [
+          "belt",
+          "c1",
+          "c2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "验收料车",
+          "positionXZ": [
+            1.05,
+            -1.4
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "belt"
+          ],
+          "measurement": "外廓净距 0.115 m · 阈值 0.3 m"
+        },
+        {
+          "id": "c2",
+          "label": "返空料车",
+          "positionXZ": [
+            1.7,
+            1.5
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "belt"
+          ],
+          "measurement": "外廓净距 1.120 m · 阈值 0.3 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "c1"
+      ]
+    },
+    {
+      "templateId": "rel-receiving-bollards",
+      "title": "防撞柱间物料复核",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找两个防撞柱之间的周转箱",
+        "change": "occluded",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 11,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              -1.044,
+              2.1256
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "bay",
+            "p1",
+            "belt",
+            "c1",
+            "c2",
+            "dock1",
+            "dock2",
+            "bin",
+            "terminal",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin",
+        "matchingBeliefIds": [
+          "bin"
+        ],
+        "freshDependencies": [
+          "dock1",
+          "dock2",
+          "bin"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin",
+          "label": "周转箱",
+          "positionXZ": [
+            -1.45,
+            1.63
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "dock1",
+            "dock2"
+          ],
+          "measurement": "投影 t=0.50 · 离中轴 0.12 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin"
+      ]
+    },
+    {
+      "templateId": "rel-receiving-lost",
+      "title": "撤走托盘后的库存依据",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找完全位于标线区内的托盘",
+        "change": "removed",
+        "budget": 6,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "p1",
+            "label": "冷件托盘",
+            "category": "pallet",
+            "change": "removed",
+            "lastKnownXZ": [
+              -1.6,
+              -1.45
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 6,
+      "viewIds": [
+        "V07",
+        "V04",
+        "V12",
+        "V09",
+        "V01",
+        "V11"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock2",
+            "bin"
+          ]
+        },
+        {
+          "step": 2,
+          "view": "V04",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock1",
+            "dock2",
+            "bin",
+            "terminal"
+          ]
+        },
+        {
+          "step": 3,
+          "view": "V12",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1"
+          ]
+        },
+        {
+          "step": 4,
+          "view": "V09",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1"
+          ]
+        },
+        {
+          "step": 5,
+          "view": "V01",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock2",
+            "bin",
+            "terminal"
+          ]
+        },
+        {
+          "step": 6,
+          "view": "V11",
+          "seen": [
+            "bay",
+            "p2",
+            "belt",
+            "c1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "inconclusive",
+        "label": "证据仍不完整",
+        "verifiedId": null,
+        "matchingBeliefIds": [
+          "p1"
+        ],
+        "freshDependencies": [
+          "bay",
+          "p2"
+        ],
+        "unseenDependencies": [
+          "p1"
+        ],
+        "reason": "仍未复核：冷件托盘"
+      },
+      "candidates": [
+        {
+          "id": "p1",
+          "label": "冷件托盘",
+          "positionXZ": [
+            -1.6,
+            -1.45
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "p2",
+          "label": "越线托盘",
+          "positionXZ": [
+            -0.14,
+            -0.9
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "bay"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-coldstore-handoff",
+      "title": "冷链箱交接边界",
+      "workspace": "冷链交接间",
+      "config": {
+        "scene": "coldstore",
+        "query": "找完全位于标线区内的周转箱",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V08"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V08",
+          "seen": [
+            "zone",
+            "b1",
+            "b2",
+            "c1",
+            "c2",
+            "desk",
+            "logger"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "b1",
+        "matchingBeliefIds": [
+          "b1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "b1",
+          "b2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "b1",
+          "label": "已复温周转箱",
+          "positionXZ": [
+            0.35,
+            -1.7
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "b2",
+          "label": "候检周转箱",
+          "positionXZ": [
+            1.15,
+            1.5
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "b1"
+      ]
+    },
+    {
+      "templateId": "rel-coldstore-door",
+      "title": "保温柜前通道",
+      "workspace": "冷链交接间",
+      "config": {
+        "scene": "coldstore",
+        "query": "找与储物柜净距不足 0.25 米的料车",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V02"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V02",
+          "seen": [
+            "zone",
+            "b1",
+            "b2",
+            "cold",
+            "c1",
+            "c2",
+            "desk",
+            "rack",
+            "logger"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "c1",
+        "matchingBeliefIds": [
+          "c1"
+        ],
+        "freshDependencies": [
+          "cold",
+          "c1",
+          "c2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "接驳料车",
+          "positionXZ": [
+            -1.05,
+            -1.55
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "cold"
+          ],
+          "measurement": "外廓净距 0.095 m · 阈值 0.25 m"
+        },
+        {
+          "id": "c2",
+          "label": "清洗料车",
+          "positionXZ": [
+            2.65,
+            0.25
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "cold"
+          ],
+          "measurement": "外廓净距 3.881 m · 阈值 0.25 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "c1"
+      ]
+    },
+    {
+      "templateId": "rel-coldstore-logger",
+      "title": "温度记录仪视线",
+      "workspace": "冷链交接间",
+      "config": {
+        "scene": "coldstore",
+        "query": "找储物柜和货架之间的仪表",
+        "change": "occluded",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 10,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              -0.0645,
+              2.11
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V03"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "zone",
+            "b1",
+            "b2",
+            "cold",
+            "c1",
+            "c2",
+            "desk",
+            "rack",
+            "logger",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "cold",
+          "rack",
+          "logger"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "logger",
+          "label": "温度记录仪",
+          "positionXZ": [
+            -0.15,
+            0.4
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "cold",
+            "rack"
+          ],
+          "measurement": "投影 t=0.36 · 离中轴 2.20 m"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-coldstore-recheck",
+      "title": "交接箱调位复核",
+      "workspace": "冷链交接间",
+      "config": {
+        "scene": "coldstore",
+        "query": "找完全位于标线区内的周转箱",
+        "change": "target-moved",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "b1",
+            "label": "已复温周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              0.35,
+              -1.7
+            ],
+            "toXZ": [
+              1.15,
+              1.5
+            ]
+          },
+          {
+            "id": "b2",
+            "label": "候检周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              1.15,
+              1.5
+            ],
+            "toXZ": [
+              0.35,
+              -1.7
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V08"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V08",
+          "seen": [
+            "zone",
+            "b1",
+            "b2",
+            "c1",
+            "c2",
+            "desk",
+            "logger"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "b2",
+        "matchingBeliefIds": [
+          "b2"
+        ],
+        "freshDependencies": [
+          "zone",
+          "b1",
+          "b2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "b1",
+          "label": "已复温周转箱",
+          "positionXZ": [
+            1.15,
+            1.5
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        },
+        {
+          "id": "b2",
+          "label": "候检周转箱",
+          "positionXZ": [
+            0.35,
+            -1.7
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "b2"
+      ]
+    },
+    {
+      "templateId": "rel-assembly-kit",
+      "title": "配套工位收料",
+      "workspace": "装配备料岛",
+      "config": {
+        "scene": "assembly",
+        "query": "找完全位于标线区内的周转箱",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V03"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "line",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart1",
+            "cart2",
+            "table",
+            "cab",
+            "met"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin1",
+        "matchingBeliefIds": [
+          "bin1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "bin1",
+          "bin2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "紧固件周转箱",
+          "positionXZ": [
+            -0.75,
+            -1.25
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "bin2",
+          "label": "退料周转箱",
+          "positionXZ": [
+            -2.65,
+            0.85
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin1"
+      ]
+    },
+    {
+      "templateId": "rel-assembly-feed",
+      "title": "供料车移位复查",
+      "workspace": "装配备料岛",
+      "config": {
+        "scene": "assembly",
+        "query": "找与输送机净距不足 0.25 米的料车",
+        "change": "target-moved",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "cart1",
+            "label": "上线料车",
+            "category": "cart",
+            "change": "moved",
+            "fromXZ": [
+              1.12,
+              -1
+            ],
+            "toXZ": [
+              -0.4,
+              1.6
+            ]
+          },
+          {
+            "id": "cart2",
+            "label": "工具料车",
+            "category": "cart",
+            "change": "moved",
+            "fromXZ": [
+              -0.4,
+              1.6
+            ],
+            "toXZ": [
+              1.12,
+              -1
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V01"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V01",
+          "seen": [
+            "line",
+            "cart1",
+            "cart2",
+            "table",
+            "met"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "cart2",
+        "matchingBeliefIds": [
+          "cart2"
+        ],
+        "freshDependencies": [
+          "line",
+          "cart1",
+          "cart2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "cart1",
+          "label": "上线料车",
+          "positionXZ": [
+            -0.4,
+            1.6
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "line"
+          ],
+          "measurement": "外廓净距 1.728 m · 阈值 0.25 m"
+        },
+        {
+          "id": "cart2",
+          "label": "工具料车",
+          "positionXZ": [
+            1.12,
+            -1
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "line"
+          ],
+          "measurement": "外廓净距 0.020 m · 阈值 0.25 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "cart2"
+      ]
+    },
+    {
+      "templateId": "rel-assembly-height",
+      "title": "工作台与料车顶高",
+      "workspace": "装配备料岛",
+      "config": {
+        "scene": "assembly",
+        "query": "找顶部高于工作台的料车",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "line",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart1",
+            "cart2",
+            "table",
+            "cab",
+            "met"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "ambiguous",
+        "label": "存在多个符合对象",
+        "verifiedId": null,
+        "matchingBeliefIds": [
+          "cart1",
+          "cart2"
+        ],
+        "freshDependencies": [
+          "cart1",
+          "cart2",
+          "table"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "cart1",
+          "label": "上线料车",
+          "positionXZ": [
+            1.12,
+            -1
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "table"
+          ],
+          "measurement": "顶面 1.18 m / 0.90 m · 高差 0.28 m"
+        },
+        {
+          "id": "cart2",
+          "label": "工具料车",
+          "positionXZ": [
+            -0.4,
+            1.6
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "table"
+          ],
+          "measurement": "顶面 0.94 m / 0.90 m · 高差 0.04 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "cart1",
+        "cart2"
+      ]
+    },
+    {
+      "templateId": "rel-assembly-bench",
+      "title": "退料通道方位",
+      "workspace": "装配备料岛",
+      "config": {
+        "scene": "assembly",
+        "query": "找工作台右侧的周转箱",
+        "change": "both-moved",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "bin1",
+            "label": "紧固件周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              -0.75,
+              -1.25
+            ],
+            "toXZ": [
+              -2.65,
+              0.85
+            ]
+          },
+          {
+            "id": "bin2",
+            "label": "退料周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              -2.65,
+              0.85
+            ],
+            "toXZ": [
+              -0.75,
+              -1.25
+            ]
+          },
+          {
+            "id": "table",
+            "label": "装配工作台",
+            "category": "desk",
+            "change": "moved",
+            "fromXZ": [
+              -2.6,
+              -1.55
+            ],
+            "toXZ": [
+              2.85,
+              -2.6
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 2,
+      "viewIds": [
+        "V03",
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "line",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart1",
+            "cart2",
+            "cab",
+            "met"
+          ]
+        },
+        {
+          "step": 2,
+          "view": "V07",
+          "seen": [
+            "line",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart1",
+            "cart2",
+            "table",
+            "cab",
+            "met"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "bin1",
+          "bin2",
+          "table"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "紧固件周转箱",
+          "positionXZ": [
+            -2.65,
+            0.85
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "table"
+          ],
+          "measurement": "距离 6.49 m · ΔX -5.50 · ΔZ 3.45"
+        },
+        {
+          "id": "bin2",
+          "label": "退料周转箱",
+          "positionXZ": [
+            -0.75,
+            -1.25
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "table"
+          ],
+          "measurement": "距离 3.84 m · ΔX -3.60 · ΔZ 1.35"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-pumpbay-gauge",
+      "title": "双泵之间的压差表",
+      "workspace": "泵房检修单元",
+      "config": {
+        "scene": "pumpbay",
+        "query": "找两个水泵之间的仪表",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "pump1",
+            "pump2",
+            "instrument",
+            "c1",
+            "c2",
+            "cab",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "instrument",
+        "matchingBeliefIds": [
+          "instrument"
+        ],
+        "freshDependencies": [
+          "pump1",
+          "pump2",
+          "instrument"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "instrument",
+          "label": "压差仪",
+          "positionXZ": [
+            -0.45,
+            -1.35
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "pump1",
+            "pump2"
+          ],
+          "measurement": "投影 t=0.50 · 离中轴 0.05 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "instrument"
+      ]
+    },
+    {
+      "templateId": "rel-pumpbay-boundary",
+      "title": "检修边界侵入",
+      "workspace": "泵房检修单元",
+      "config": {
+        "scene": "pumpbay",
+        "query": "找与标线区部分重叠的料车",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "pump1",
+            "pump2",
+            "instrument",
+            "zone",
+            "c1",
+            "c2",
+            "cab",
+            "bin",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "c1",
+        "matchingBeliefIds": [
+          "c1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "c1",
+          "c2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "检修料车",
+          "positionXZ": [
+            0.47,
+            1.3
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        },
+        {
+          "id": "c2",
+          "label": "清洁料车",
+          "positionXZ": [
+            -2.15,
+            0.85
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "c1"
+      ]
+    },
+    {
+      "templateId": "rel-pumpbay-remote",
+      "title": "备件运输空间",
+      "workspace": "泵房检修单元",
+      "config": {
+        "scene": "pumpbay",
+        "query": "找与储物柜净距至少 1.0 米的周转箱",
+        "change": "occluded",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 10,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              1.692,
+              0.664
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "pump1",
+            "pump2",
+            "instrument",
+            "zone",
+            "c1",
+            "c2",
+            "cab",
+            "bin",
+            "post",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin",
+        "matchingBeliefIds": [
+          "bin"
+        ],
+        "freshDependencies": [
+          "cab",
+          "bin"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin",
+          "label": "备件周转箱",
+          "positionXZ": [
+            2.35,
+            -0.4
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "cab"
+          ],
+          "measurement": "外廓净距 3.739 m · 阈值 1 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin"
+      ]
+    },
+    {
+      "templateId": "rel-pumpbay-blind",
+      "title": "仪表缺失核验",
+      "workspace": "泵房检修单元",
+      "config": {
+        "scene": "pumpbay",
+        "query": "找两个水泵之间的仪表",
+        "change": "removed",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 8,
+        "changes": [
+          {
+            "id": "instrument",
+            "label": "压差仪",
+            "category": "instrument",
+            "change": "removed",
+            "lastKnownXZ": [
+              -0.45,
+              -1.35
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 4,
+      "viewIds": [
+        "V07",
+        "V04",
+        "V12",
+        "V09"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "pump1",
+            "pump2",
+            "c1",
+            "c2",
+            "cab",
+            "post"
+          ]
+        },
+        {
+          "step": 2,
+          "view": "V04",
+          "seen": [
+            "pump1",
+            "pump2",
+            "zone",
+            "c1",
+            "c2",
+            "cab",
+            "bin"
+          ]
+        },
+        {
+          "step": 3,
+          "view": "V12",
+          "seen": [
+            "pump1",
+            "pump2",
+            "zone",
+            "bin",
+            "post"
+          ]
+        },
+        {
+          "step": 4,
+          "view": "V09",
+          "seen": [
+            "pump1",
+            "pump2",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "inconclusive",
+        "label": "证据仍不完整",
+        "verifiedId": null,
+        "matchingBeliefIds": [
+          "instrument"
+        ],
+        "freshDependencies": [
+          "pump1",
+          "pump2"
+        ],
+        "unseenDependencies": [
+          "instrument"
+        ],
+        "reason": "仍未复核：压差仪"
+      },
+      "candidates": [
+        {
+          "id": "instrument",
+          "label": "压差仪",
+          "positionXZ": [
+            -0.45,
+            -1.35
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "pump1",
+            "pump2"
+          ],
+          "measurement": "投影 t=0.50 · 离中轴 0.05 m"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-concourse-seating",
+      "title": "终端之间的等候座位",
+      "workspace": "车站服务前厅",
+      "config": {
+        "scene": "concourse",
+        "query": "找两个自助终端之间的长凳",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "k1",
+            "k2",
+            "bench",
+            "post1",
+            "cab"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bench",
+        "matchingBeliefIds": [
+          "bench"
+        ],
+        "freshDependencies": [
+          "k1",
+          "k2",
+          "bench"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bench",
+          "label": "候乘长凳",
+          "positionXZ": [
+            -0.1,
+            -1.62
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "k1",
+            "k2"
+          ],
+          "measurement": "投影 t=0.50 · 离中轴 0.03 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bench"
+      ]
+    },
+    {
+      "templateId": "rel-concourse-access",
+      "title": "无障碍区边线检查",
+      "workspace": "车站服务前厅",
+      "config": {
+        "scene": "concourse",
+        "query": "找与标线区部分重叠的料车",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V03"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "k2",
+            "bench",
+            "zone",
+            "c1",
+            "c2",
+            "post1",
+            "post2",
+            "cab"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "c1",
+        "matchingBeliefIds": [
+          "c1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "c1",
+          "c2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "服务料车",
+          "positionXZ": [
+            2.39,
+            1.48
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        },
+        {
+          "id": "c2",
+          "label": "清洁料车",
+          "positionXZ": [
+            -2.25,
+            1.05
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "c1"
+      ]
+    },
+    {
+      "templateId": "rel-concourse-posts",
+      "title": "导流柱与服务车间距",
+      "workspace": "车站服务前厅",
+      "config": {
+        "scene": "concourse",
+        "query": "找与防撞柱净距不足 0.2 米的料车",
+        "change": "none",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V02"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V02",
+          "seen": [
+            "k1",
+            "k2",
+            "bench",
+            "zone",
+            "c1",
+            "c2",
+            "post1",
+            "post2",
+            "cab"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "c1",
+          "c2",
+          "post1",
+          "post2"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "服务料车",
+          "positionXZ": [
+            2.39,
+            1.48
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "post2"
+          ],
+          "measurement": "外廓净距 1.653 m · 阈值 0.2 m"
+        },
+        {
+          "id": "c2",
+          "label": "清洁料车",
+          "positionXZ": [
+            -2.25,
+            1.05
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "post1"
+          ],
+          "measurement": "外廓净距 0.885 m · 阈值 0.2 m"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-concourse-counter",
+      "title": "终端移动后的等候区",
+      "workspace": "车站服务前厅",
+      "config": {
+        "scene": "concourse",
+        "query": "找两个自助终端之间的长凳",
+        "change": "anchor-moved",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "k2",
+            "label": "东侧自助终端",
+            "category": "kiosk",
+            "change": "moved",
+            "fromXZ": [
+              1.8,
+              -1.65
+            ],
+            "toXZ": [
+              0.4,
+              2.8
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "k1",
+            "k2",
+            "bench",
+            "post1",
+            "cab"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "k1",
+          "k2",
+          "bench"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "bench",
+          "label": "候乘长凳",
+          "positionXZ": [
+            -0.1,
+            -1.62
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "k1",
+            "k2"
+          ],
+          "measurement": "投影 t=0.18 · 离中轴 1.66 m"
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-baggage-transfer",
+      "title": "两段输送带间交接箱",
+      "workspace": "行李分拣单元",
+      "config": {
+        "scene": "baggage",
+        "query": "找两个输送机之间的周转箱",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 2,
+      "viewIds": [
+        "V07",
+        "V02"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "b1",
+            "b2",
+            "bin1",
+            "cart1",
+            "cart2",
+            "station",
+            "post"
+          ]
+        },
+        {
+          "step": 2,
+          "view": "V02",
+          "seen": [
+            "b2",
+            "bin2",
+            "zone",
+            "cart1",
+            "cart2",
+            "station"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin1",
+        "matchingBeliefIds": [
+          "bin1"
+        ],
+        "freshDependencies": [
+          "b1",
+          "b2",
+          "bin1",
+          "bin2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "转运周转箱",
+          "positionXZ": [
+            -0.05,
+            -1.25
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "b1",
+            "b2"
+          ],
+          "measurement": "投影 t=0.51 · 离中轴 0.07 m"
+        },
+        {
+          "id": "bin2",
+          "label": "空周转箱",
+          "positionXZ": [
+            2.62,
+            1.45
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "b1",
+            "b2"
+          ],
+          "measurement": "投影 t=1.18 · 离中轴 2.59 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin1"
+      ]
+    },
+    {
+      "templateId": "rel-baggage-manual",
+      "title": "人工复核区车辆",
+      "workspace": "行李分拣单元",
+      "config": {
+        "scene": "baggage",
+        "query": "找完全位于标线区内的料车",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V08"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V08",
+          "seen": [
+            "b1",
+            "b2",
+            "bin1",
+            "zone",
+            "cart1",
+            "cart2",
+            "station",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "cart1",
+        "matchingBeliefIds": [
+          "cart1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "cart1",
+          "cart2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "cart1",
+          "label": "复核料车",
+          "positionXZ": [
+            -0.55,
+            1.6
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "cart2",
+          "label": "取件料车",
+          "positionXZ": [
+            -1.25,
+            -0.4
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "cart1"
+      ]
+    },
+    {
+      "templateId": "rel-baggage-distance",
+      "title": "输送机与空车缓冲",
+      "workspace": "行李分拣单元",
+      "config": {
+        "scene": "baggage",
+        "query": "找与自助终端净距至少 1.8 米的料车",
+        "change": "occluded",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 10,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              -0.3135,
+              2.374
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "b1",
+            "b2",
+            "bin1",
+            "bin2",
+            "zone",
+            "cart1",
+            "cart2",
+            "station",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "cart2",
+        "matchingBeliefIds": [
+          "cart2"
+        ],
+        "freshDependencies": [
+          "cart1",
+          "cart2",
+          "station"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "cart1",
+          "label": "复核料车",
+          "positionXZ": [
+            -0.55,
+            1.6
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "station"
+          ],
+          "measurement": "外廓净距 1.516 m · 阈值 1.8 m"
+        },
+        {
+          "id": "cart2",
+          "label": "取件料车",
+          "positionXZ": [
+            -1.25,
+            -0.4
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "station"
+          ],
+          "measurement": "外廓净距 2.164 m · 阈值 1.8 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "cart2"
+      ]
+    },
+    {
+      "templateId": "rel-baggage-moved",
+      "title": "复核区调车后的定位",
+      "workspace": "行李分拣单元",
+      "config": {
+        "scene": "baggage",
+        "query": "找完全位于标线区内的料车",
+        "change": "target-moved",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "cart1",
+            "label": "复核料车",
+            "category": "cart",
+            "change": "moved",
+            "fromXZ": [
+              -0.55,
+              1.6
+            ],
+            "toXZ": [
+              -1.25,
+              -0.4
+            ]
+          },
+          {
+            "id": "cart2",
+            "label": "取件料车",
+            "category": "cart",
+            "change": "moved",
+            "fromXZ": [
+              -1.25,
+              -0.4
+            ],
+            "toXZ": [
+              -0.55,
+              1.6
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V08"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V08",
+          "seen": [
+            "b1",
+            "b2",
+            "bin1",
+            "zone",
+            "cart1",
+            "cart2",
+            "station",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "cart2",
+        "matchingBeliefIds": [
+          "cart2"
+        ],
+        "freshDependencies": [
+          "zone",
+          "cart1",
+          "cart2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "cart1",
+          "label": "复核料车",
+          "positionXZ": [
+            -1.25,
+            -0.4
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "未发生面积重叠"
+        },
+        {
+          "id": "cart2",
+          "label": "取件料车",
+          "positionXZ": [
+            -0.55,
+            1.6
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "cart2"
+      ]
+    },
+    {
+      "templateId": "rel-metrology-datum",
+      "title": "双台基准量仪位置",
+      "workspace": "精密计量室",
+      "config": {
+        "scene": "metrology",
+        "query": "找两个工作台之间的仪表",
+        "change": "none",
+        "budget": 3,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bench1",
+            "bench2",
+            "gauge",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart",
+            "cab",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "gauge",
+        "matchingBeliefIds": [
+          "gauge"
+        ],
+        "freshDependencies": [
+          "bench1",
+          "bench2",
+          "gauge"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "gauge",
+          "label": "立柱量仪",
+          "positionXZ": [
+            -0.15,
+            -1.65
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bench1",
+            "bench2"
+          ],
+          "measurement": "投影 t=0.48 · 离中轴 0.03 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "gauge"
+      ]
+    },
+    {
+      "templateId": "rel-metrology-sample",
+      "title": "样品交接箱越线",
+      "workspace": "精密计量室",
+      "config": {
+        "scene": "metrology",
+        "query": "找与标线区部分重叠的周转箱",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bench1",
+            "bench2",
+            "gauge",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart",
+            "cab",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin2",
+        "matchingBeliefIds": [
+          "bin2"
+        ],
+        "freshDependencies": [
+          "zone",
+          "bin1",
+          "bin2"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "送检周转箱",
+          "positionXZ": [
+            -0.8,
+            1.5
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "目标四角全部入区"
+        },
+        {
+          "id": "bin2",
+          "label": "留样周转箱",
+          "positionXZ": [
+            0.13,
+            1.65
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone"
+          ],
+          "measurement": "边界交叉，有正面积交集"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin2"
+      ]
+    },
+    {
+      "templateId": "rel-metrology-height",
+      "title": "量仪顶高复核",
+      "workspace": "精密计量室",
+      "config": {
+        "scene": "metrology",
+        "query": "找顶部高于工作台的仪表",
+        "change": "occluded",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 10,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              -0.10799999999999998,
+              -0.23599999999999977
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bench1",
+            "bench2",
+            "gauge",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart",
+            "terminal",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "gauge",
+        "matchingBeliefIds": [
+          "gauge"
+        ],
+        "freshDependencies": [
+          "bench1",
+          "bench2",
+          "gauge"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "gauge",
+          "label": "立柱量仪",
+          "positionXZ": [
+            -0.15,
+            -1.65
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bench1"
+          ],
+          "measurement": "顶面 1.52 m / 0.92 m · 高差 0.60 m"
+        }
+      ],
+      "evaluatorTruthIds": [
+        "gauge"
+      ]
+    },
+    {
+      "templateId": "rel-receiving-buffer",
+      "title": "托盘双项放行复核",
+      "workspace": "收货与验收月台",
+      "config": {
+        "scene": "receiving",
+        "query": "找完全位于标线区内且与输送机净距至少 1.2 米的托盘",
+        "change": "none",
+        "budget": 4,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 10,
+        "presentCount": 10,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V01"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V01",
+          "seen": [
+            "bay",
+            "p1",
+            "p2",
+            "belt",
+            "c1",
+            "c2",
+            "dock2",
+            "bin",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "p1",
+        "matchingBeliefIds": [
+          "p1"
+        ],
+        "freshDependencies": [
+          "bay",
+          "p1",
+          "p2",
+          "belt"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "p1",
+          "label": "冷件托盘",
+          "positionXZ": [
+            -1.6,
+            -1.45
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "bay",
+            "belt"
+          ],
+          "measurement": "满足 · 目标四角全部入区 / 满足 · 外廓净距 2.493 m · 阈值 1.2 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": true,
+              "detail": "目标四角全部入区",
+              "anchorIds": [
+                "bay"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": true,
+              "detail": "外廓净距 2.493 m · 阈值 1.2 m",
+              "anchorIds": [
+                "belt"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "越线托盘",
+          "positionXZ": [
+            -0.14,
+            -0.9
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "bay",
+            "belt"
+          ],
+          "measurement": "未满足 · 边界交叉，有正面积交集 / 未满足 · 外廓净距 1.078 m · 阈值 1.2 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": false,
+              "detail": "边界交叉，有正面积交集",
+              "anchorIds": [
+                "bay"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": false,
+              "detail": "外廓净距 1.078 m · 阈值 1.2 m",
+              "anchorIds": [
+                "belt"
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluatorTruthIds": [
+        "p1"
+      ]
+    },
+    {
+      "templateId": "rel-assembly-staged-clear",
+      "title": "周转箱上线双条件",
+      "workspace": "装配备料岛",
+      "config": {
+        "scene": "assembly",
+        "query": "找完全位于标线区内且与工作台净距至少 0.5 米的周转箱",
+        "change": "occluded",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 10,
+        "changes": [
+          {
+            "id": "screen-1",
+            "label": "移动隔板",
+            "category": "screen",
+            "change": "introduced",
+            "positionXZ": [
+              -0.54,
+              0.05200000000000027
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V03"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "line",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart2",
+            "table",
+            "cab",
+            "met",
+            "screen-1"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin1",
+        "matchingBeliefIds": [
+          "bin1"
+        ],
+        "freshDependencies": [
+          "zone",
+          "bin1",
+          "bin2",
+          "table"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "紧固件周转箱",
+          "positionXZ": [
+            -0.75,
+            -1.25
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone",
+            "table"
+          ],
+          "measurement": "满足 · 目标四角全部入区 / 满足 · 外廓净距 0.770 m · 阈值 0.5 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": true,
+              "detail": "目标四角全部入区",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": true,
+              "detail": "外廓净距 0.770 m · 阈值 0.5 m",
+              "anchorIds": [
+                "table"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bin2",
+          "label": "退料周转箱",
+          "positionXZ": [
+            -2.65,
+            0.85
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone",
+            "table"
+          ],
+          "measurement": "未满足 · 未发生面积重叠 / 满足 · 外廓净距 1.690 m · 阈值 0.5 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": false,
+              "detail": "未发生面积重叠",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": true,
+              "detail": "外廓净距 1.690 m · 阈值 0.5 m",
+              "anchorIds": [
+                "table"
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin1"
+      ]
+    },
+    {
+      "templateId": "rel-pumpbay-interlock",
+      "title": "检修车边界与柜前净距",
+      "workspace": "泵房检修单元",
+      "config": {
+        "scene": "pumpbay",
+        "query": "找与标线区部分重叠且与储物柜净距不足 0.35 米的料车",
+        "change": "none",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V06"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V06",
+          "seen": [
+            "pump1",
+            "pump2",
+            "instrument",
+            "zone",
+            "c1",
+            "c2",
+            "cab",
+            "bin",
+            "post"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "zone",
+          "c1",
+          "c2",
+          "cab"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "c1",
+          "label": "检修料车",
+          "positionXZ": [
+            0.47,
+            1.3
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone",
+            "cab"
+          ],
+          "measurement": "满足 · 边界交叉，有正面积交集 / 未满足 · 外廓净距 1.090 m · 阈值 0.35 m",
+          "clauses": [
+            {
+              "relation": "overlap",
+              "match": true,
+              "detail": "边界交叉，有正面积交集",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapBelow",
+              "match": false,
+              "detail": "外廓净距 1.090 m · 阈值 0.35 m",
+              "anchorIds": [
+                "cab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "label": "清洁料车",
+          "positionXZ": [
+            -2.15,
+            0.85
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone",
+            "cab"
+          ],
+          "measurement": "未满足 · 未发生面积重叠 / 未满足 · 外廓净距 1.164 m · 阈值 0.35 m",
+          "clauses": [
+            {
+              "relation": "overlap",
+              "match": false,
+              "detail": "未发生面积重叠",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapBelow",
+              "match": false,
+              "detail": "外廓净距 1.164 m · 阈值 0.35 m",
+              "anchorIds": [
+                "cab"
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluatorTruthIds": []
+    },
+    {
+      "templateId": "rel-metrology-sample-clear",
+      "title": "样品收件双项复核",
+      "workspace": "精密计量室",
+      "config": {
+        "scene": "metrology",
+        "query": "找完全位于标线区内且与储物柜净距至少 1.5 米的周转箱",
+        "change": "target-moved",
+        "budget": 5,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": [
+          {
+            "id": "bin1",
+            "label": "送检周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              -0.8,
+              1.5
+            ],
+            "toXZ": [
+              0.13,
+              1.65
+            ]
+          },
+          {
+            "id": "bin2",
+            "label": "留样周转箱",
+            "category": "bin",
+            "change": "moved",
+            "fromXZ": [
+              0.13,
+              1.65
+            ],
+            "toXZ": [
+              -0.8,
+              1.5
+            ]
+          }
+        ]
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V07"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V07",
+          "seen": [
+            "bench1",
+            "bench2",
+            "gauge",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart",
+            "cab",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "verified",
+        "label": "关系已复核",
+        "verifiedId": "bin2",
+        "matchingBeliefIds": [
+          "bin2"
+        ],
+        "freshDependencies": [
+          "zone",
+          "bin1",
+          "bin2",
+          "cab"
+        ],
+        "unseenDependencies": [],
+        "reason": "已知候选与参照物均有本次模拟观察。"
+      },
+      "candidates": [
+        {
+          "id": "bin1",
+          "label": "送检周转箱",
+          "positionXZ": [
+            0.13,
+            1.65
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "zone",
+            "cab"
+          ],
+          "measurement": "未满足 · 边界交叉，有正面积交集 / 满足 · 外廓净距 1.725 m · 阈值 1.5 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": false,
+              "detail": "边界交叉，有正面积交集",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": true,
+              "detail": "外廓净距 1.725 m · 阈值 1.5 m",
+              "anchorIds": [
+                "cab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bin2",
+          "label": "留样周转箱",
+          "positionXZ": [
+            -0.8,
+            1.5
+          ],
+          "matchInBelief": true,
+          "anchorIds": [
+            "zone",
+            "cab"
+          ],
+          "measurement": "满足 · 目标四角全部入区 / 满足 · 外廓净距 2.592 m · 阈值 1.5 m",
+          "clauses": [
+            {
+              "relation": "inside",
+              "match": true,
+              "detail": "目标四角全部入区",
+              "anchorIds": [
+                "zone"
+              ]
+            },
+            {
+              "relation": "gapAtLeast",
+              "match": true,
+              "detail": "外廓净距 2.592 m · 阈值 1.5 m",
+              "anchorIds": [
+                "cab"
+              ]
+            }
+          ]
+        }
+      ],
+      "evaluatorTruthIds": [
+        "bin2"
+      ]
+    },
+    {
+      "templateId": "rel-metrology-cab",
+      "title": "精密柜防碰缓冲",
+      "workspace": "精密计量室",
+      "config": {
+        "scene": "metrology",
+        "query": "找与储物柜净距不足 0.25 米的料车",
+        "change": "none",
+        "budget": 1,
+        "strategy": "joint",
+        "seed": 2026
+      },
+      "effectiveWorld": {
+        "roomMetres": {
+          "width": 8,
+          "depth": 8
+        },
+        "priorCount": 9,
+        "presentCount": 9,
+        "changes": []
+      },
+      "stepsUsed": 1,
+      "viewIds": [
+        "V03"
+      ],
+      "observationHistory": [
+        {
+          "step": 1,
+          "view": "V03",
+          "seen": [
+            "bench2",
+            "gauge",
+            "zone",
+            "bin1",
+            "bin2",
+            "cart",
+            "cab",
+            "terminal"
+          ]
+        }
+      ],
+      "conclusion": {
+        "status": "no-match",
+        "label": "已观察对象中无匹配",
+        "verifiedId": null,
+        "matchingBeliefIds": [],
+        "freshDependencies": [
+          "cart",
+          "cab"
+        ],
+        "unseenDependencies": [],
+        "reason": "仅限地图中已知实例，不构成全空间不存在证明。"
+      },
+      "candidates": [
+        {
+          "id": "cart",
+          "label": "防振料车",
+          "positionXZ": [
+            1.33,
+            -0.52
+          ],
+          "matchInBelief": false,
+          "anchorIds": [
+            "cab"
+          ],
+          "measurement": "外廓净距 1.459 m · 阈值 0.25 m"
+        }
+      ],
+      "evaluatorTruthIds": []
+    }
+  ]
+}

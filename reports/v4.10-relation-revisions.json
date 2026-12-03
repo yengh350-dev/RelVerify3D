@@ -1,0 +1,40 @@
+{
+  "schema": "relverify3d.revision-evidence-benchmark.v1",
+  "previousHash": "e17e22873c8f2083ce3c084c0c95c1f4c66c2b0a3fad5c53b7ced4b0be144419",
+  "currentHash": "82c5b5cc7fec6ea4662a283271a92a905db4f5448e48ac3c3d3bc2f478abffed",
+  "protocol": "Two prescribed captures. The site publishes a revision between captures. The 4.9 camera/evidence API receives the same two worlds and views. Catalog uses all ordered distinct view pairs for each authored task (correlated) and full-scene geometry. Held-out uses a separate analytic rotated-rectangle containment oracle and one pair per seeded layout. Counts are controlled simulation, not field accuracy or change detection.",
+  "seed": 410762,
+  "heldOutLayouts": 64,
+  "catalog": {
+    "previous": {
+      "rounds": 4356,
+      "definitive": 3183,
+      "wrongDefinitive": 993,
+      "withheld": 1173
+    },
+    "current": {
+      "rounds": 4356,
+      "definitive": 1078,
+      "wrongDefinitive": 0,
+      "withheld": 3278
+    }
+  },
+  "heldOut": {
+    "previous": {
+      "rounds": 64,
+      "definitive": 60,
+      "wrongDefinitive": 20,
+      "withheld": 4
+    },
+    "current": {
+      "rounds": 64,
+      "definitive": 36,
+      "wrongDefinitive": 0,
+      "withheld": 28
+    }
+  },
+  "staticControls": {
+    "tasks": 33,
+    "matchingOutcomesAnswersViews": 33
+  }
+}
