@@ -8,7 +8,9 @@
 
 ## 在本机运行
 
-使用 Node.js 22.13 或更高版本。4.15.0 已在 Node.js 24.12.0 上验证。
+macOS 可直接下载完整运行包，解压后双击 `启动软件.command`。[4.15.0 下载与 SHA-256 校验](https://github.com/yengh350-dev/RelVerify3D/releases/tag/v4.15.0)
+
+从源码运行时，使用 Node.js 22.13 或更高版本。4.15.0 已在 Node.js 24.12.0 上验证。
 
 ```sh
 git clone https://github.com/yengh350-dev/RelVerify3D.git
